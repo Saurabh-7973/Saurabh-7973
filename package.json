@@ -1,0 +1,26 @@
+{
+  "name": "saurabh-7973-profile",
+  "version": "4.0.0",
+  "private": true,
+  "description": "Builds the GitHub profile README, banner, resume.json, llms.txt and recruiter brief for Saurabh Upadhyay from profile.yml and live Google Play, pub.dev, GitHub and Medium data.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:offline": "node src/build.mjs --offline",
+    "test": "node --test \"test/*.test.mjs\"",
+    "social": "node src/social.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "google-play-scraper": "10.1.4",
+    "opentype.js": "2.0.0",
+    "yaml": "2.9.1"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "sharp": "0.34.5"
+  }
+}

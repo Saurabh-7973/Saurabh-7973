@@ -1,89 +1,54 @@
-# For Recruiters & Hiring Managers
+# Saurabh Upadhyay — recruiter brief
 
-> One-page brief. Last updated **May 2026**. Canonical source: this repo.
+<sub>Generated from [profile.yml](./profile.yml) and live data on 3 Dec 2026. Machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
 
-## ⚡ TL;DR
+**TL;DR** — I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
-**Saurabh Rajkamal Upadhyay** — Flutter Developer & Product Engineer based in **Mumbai, India**.
-Founder of **[Snapdrop](https://github.com/Saurabh-7973/snapdrop)**. Ships Flutter mobile apps and Python automation end-to-end. **Open to full-time, contract, and freelance** roles, remote-friendly. Reach me at **[saurabhupadhyay7973@gmail.com](mailto:saurabhupadhyay7973@gmail.com)** — I respond within 24 hours.
+| | |
+|:--|:--|
+| **Role now** | Flutter Developer, Bonanza Portfolio Ltd (Bigul) |
+| **Based in** | Mumbai, India · IST (UTC+5:30) |
+| **Primary stack** | Flutter, Dart, Riverpod, MobX · React Native, TypeScript |
+| **Domain** | Stock broking and investing apps: order entry, positions, alerts, option chains, mutual-fund returns |
+| **Scale** | Bigul: Stocks, Algos, Options: 500K+ installs, 4.2★ on Google Play |
+| **Shipped solo** | 3 apps on Google Play, 1 package on pub.dev |
+| **Availability** | Not looking right now, but always glad to talk about mobile engineering in fintech. |
+| **Contact** | [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) · [saurabhupadhyay.in](https://saurabhupadhyay.in) |
 
-## 📇 Snapshot
+## Experience
 
-| Field | Value |
-|---|---|
-| Name | Saurabh Rajkamal Upadhyay |
-| Role focus | Senior Flutter Developer · Mobile Engineer · Founding Engineer |
-| Location | Mumbai, India · timezone Asia/Kolkata (IST, UTC+5:30) |
-| Work modes | Remote, Hybrid, On-site (India) |
-| Open to | Full-time, Contract, Freelance, Founding-engineer roles |
-| Primary stack | **Flutter, Dart, Python, Firebase, Supabase, Riverpod, GoRouter** |
-| Domains | Mobile apps, Fintech / algorithmic trading, Developer tools, AI-augmented SaaS |
-| Languages | English (professional), Hindi (native) |
-| Compensation | Open to discuss based on role and scope |
-| Visa / relocation | Open to discuss; primarily India-based; available for global remote |
-| Best contact | saurabhupadhyay7973@gmail.com |
-| Response time | Within 24 hours |
+**Flutter Developer** · Bonanza Portfolio Ltd · Aug 2025 – now · Navi Mumbai  
+Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.
+- Order pad for equity, F&O, currency and commodity, with inline validation
+- Order book, position book and price alerts
+- Option chain with Greeks through the optiongreek SDK
+- Migrated the app to a dark-first design-token system
 
-## 🏗️ Proof of work — what I've actually shipped
+**Junior Flutter Developer** · Intellect Software Solutions · Sep 2023 – Jul 2025 · Borivali, Mumbai  
+Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
+- Built trading flows for Bigul as Bonanza's vendor engineer
+- Worked on a second broker's trading app in Flutter
 
-### Snapdrop *(founder, solo developer)*
-A Flutter mobile app + Figma plugin that lets designers transfer images from phone to Figma over a QR-code session.
-- Real-time pairing via **Socket.IO**, full **Firebase** observability stack
-- **6-language localization** (EN, HI, ES, PT, AR, ZH) with Flutter intl
-- Polished production UX: glassmorphism, blurhash, in-app review, showcase onboarding
-- Repo: <https://github.com/Saurabh-7973/snapdrop>
-- Demo: <https://youtu.be/75HMiw8DooA>
+**Mobile Developer Intern** · Kanalytics · Jan 2023 – Jun 2023  
 
-### algo-trader *(solo developer)*
-A Python-based daily algorithmic trading orchestrator for Indian markets (NSE).
-- Custom H3-H6 / L3-L6 level logic with Narrow-Range-Day and Insider conditions
-- Pluggable broker layer — **Angel One SmartAPI** and **Zerodha Kite Connect**
-- **Zero server cost**: scheduled on GitHub Actions, signals logged in Google Sheets, alerts via Telegram bot
-- Repo: <https://github.com/Saurabh-7973/algo-trader>
 
-### AxisCore *(solo developer)*
-A Flutter MVP app shell for a 90-day training product.
-- Feature-first architecture, **Riverpod** + **GoRouter** + **SharedPreferences**
-- Deterministic engines for assessment, protocol, progress, panic/reset
-- Widget tests for the first user loop, ready to plug Supabase / RevenueCat / push
-- Repo: <https://github.com/Saurabh-7973/AxisCore>
+## Proof of work
 
-## ✍️ Thought leadership
+- **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. 1K+ installs · 7 languages
+- **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. live on Google Play · 32 texts · 133,613 verses
+- **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — Guided men's wellness training, unlocked once — no subscription, nothing on a server. live on Google Play · in-app purchase
+- **[guidester](https://pub.dev/packages/guidester)** — In-app tester feedback for Flutter, self-hosted. v0.6.1 · 140/160 pub points
+- **[Mutual Fund Explorer](https://github.com/Saurabh-7973/mutual-fund-explorer)** — Indian mutual funds on mfapi.in — XIRR, SIP detection, exact decimal money maths, LTTB chart downsampling and 289 tests. AI_CONTEXT.md shows where I overrode the AI.
+- **[Snapdrop](https://github.com/Saurabh-7973/snapdrop)** — A production app — Socket.IO pairing with a Figma plugin, seven locales, and the move to Android's Photo Picker after a Play policy review.
+- **[Sanatan Guide](https://github.com/Saurabh-7973/sanatan_guide)** — 133,613 verses in an offline SQLite library, parsers that pull public-domain texts from their sources, and a defensive Gemini client.
+- **[saurabhupadhyay.in](https://github.com/Saurabh-7973/saurabhupadhyay.in)** — Plain HTML and CSS with no JavaScript; Playwright checks every page for sideways scroll at 360, 390 and 1280 px and runs axe, Lighthouse and a link check on each push.
+- **[algo-trader](https://github.com/Saurabh-7973/algo-trader)** — A daily NSE pipeline on GitHub Actions — price levels, GTT orders through Angel One or Zerodha, Telegram alerts, zero servers.
 
-[Medium author](https://medium.com/@Saurabh7973) with **240+ followers**. Selected articles:
-- *The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know* (Mar 2025)
-- *Optimizing Flutter Apps for Maximum Performance* (Sep 2024)
-- *Ultimate Guide to Reduce App Size in Flutter — Volume 2* (Sep 2024)
-- *Easiest Way to Reduce App Size in Flutter Apps — Volume 1* (Aug 2024)
+## Skills
 
-🎤 Invited as **alumni speaker** for *The Journey from Seats to Stage* (Apr 2025).
-
-## 🎯 What I'm looking for
-
-I do my best work when I **own a product surface end-to-end** and can ship fast. Specifically:
-
-- **Senior Flutter Developer** / Mobile Engineer at a product-led company
-- **Founding Engineer** at a mobile-first or AI-augmented startup
-- **Full-stack mobile** roles (Flutter + Python / Node / Supabase)
-- **Fintech / trading-automation** roles where mobile + APIs + scheduling matter
-
-If you're hiring for any of those, I'd love to talk.
-
-## 🔗 Everything in one place
-
-- 📧 [Email](mailto:saurabhupadhyay7973@gmail.com) *(best for serious conversations)*
-- 💼 [LinkedIn](https://www.linkedin.com/in/saurabh7973/) *(fastest DM)*
-- 🐙 [GitHub](https://github.com/Saurabh-7973) *(code, projects, this profile)*
-- ✍️ [Medium](https://medium.com/@Saurabh7973) *(technical writing)*
-- ▶️ [YouTube](https://www.youtube.com/@Saurabh_7973) *(product demos)*
-- 🐦 [X / Twitter](https://x.com/Saurabh7973)
-- 🌳 [All my links](https://linktr.ee/Saurabh7973)
-
-## 🤖 For automated sourcing tools
-
-This repo includes machine-readable candidate data:
-- [`resume.json`](./resume.json) — official [JSON Resume](https://jsonresume.org) v1.0.0 schema
-- [`candidate.yaml`](./candidate.yaml) — extended hybrid (JSON Resume + Schema.org)
-- [`README.md`](./README.md) — has Schema.org `Person` JSON-LD embedded as HTML comment
-
-All three are kept in sync. Parse whichever your pipeline supports.
+- **Mobile:** Flutter, Dart, Riverpod, MobX, Drift, GoRouter, React Native, Expo, TypeScript
+- **Fintech:** Order entry for equity, F&O, currency and commodity, Option-chain Greeks, Returns and XIRR, Broker APIs (Angel One SmartAPI, Zerodha Kite Connect), Google Play Billing, RevenueCat
+- **Backend:** Supabase (Postgres, row-level security, Edge Functions), Firebase, Node.js, Socket.IO, SQLite
+- **Shipping:** Google Play Console (closed testing, staged rollouts, policy reviews), GitHub Actions, App Store Optimization, Localization (7 languages)
+- **Quality:** Widget and golden tests, Jest, Playwright, Lighthouse CI, axe (WCAG 2.2 AA), Mutation-tested SQL suites
+- **AI-assisted engineering:** Claude Code, Cursor, Gemini API

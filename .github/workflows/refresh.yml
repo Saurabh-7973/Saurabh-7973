@@ -1,0 +1,66 @@
+name: Refresh profile
+
+# Rebuilds README.md, the banners, resume.json, llms.txt and RECRUITERS.md from
+# profile.yml plus live Google Play, pub.dev, GitHub and Medium data.
+on:
+  schedule:
+    - cron: "23 1 * * *"          # 06:53 IST, every day
+  workflow_dispatch:               # Actions tab → Run workflow, or: gh workflow run refresh.yml
+  repository_dispatch:
+    types: [profile-refresh]       # other repos / scripts can ping this after a release
+  push:
+    branches: [main]
+    paths:
+      - profile.yml
+      - README.md
+      - src/**
+      - assets/fonts/**
+      - package.json
+      - package-lock.json
+      - .github/workflows/refresh.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci --omit=dev
+
+      - name: Test
+        run: npm test
+
+      - name: Build from live data
+        run: node src/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "chore(profile): refresh live data" -m "Built by .github/workflows/refresh.yml"
+          for attempt in 1 2 3; do
+            git pull --rebase --autostash origin main && git push origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          echo "Could not push after 3 attempts" >&2
+          exit 1

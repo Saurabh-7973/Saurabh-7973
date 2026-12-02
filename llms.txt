@@ -1,0 +1,58 @@
+# Saurabh Upadhyay
+
+> I'm Saurabh, a mobile engineer in Mumbai. By day I build Bigul, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
+
+Also written as Saurabh Rajkamal Upadhyay. GitHub: Saurabh-7973. Based in Mumbai, India (Asia/Kolkata). Contact: hello@saurabhupadhyay.in. Site: https://saurabhupadhyay.in.
+
+Facts as of 3 Dec 2026, rebuilt daily from live sources.
+
+Availability: Not looking right now, but always glad to talk about mobile engineering in fintech.
+
+## Experience
+
+- Flutter Developer, Bonanza Portfolio Ltd (Aug 2025 – now): Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks. Bigul: Stocks, Algos, Options has 500K+ installs on Google Play (4.2★).
+- Junior Flutter Developer, Intellect Software Solutions (Sep 2023 – Jul 2025): Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
+- Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)
+
+## Apps on Google Play (sole developer)
+
+- [Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app): Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. (1K+ installs; 7 languages) Android app + Figma plugin over a Socket.IO relay. Built with Flutter, Socket.IO, Node.js, Firebase. Source: https://github.com/Saurabh-7973/snapdrop
+- [Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide): The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. (32 texts; 133,613 verses) Offline SQLite; Gemini Q&A behind a circuit breaker. Built with Flutter, Riverpod, Drift, Gemini API. Source: https://github.com/Saurabh-7973/sanatan_guide
+- [Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj): Guided men's wellness training, unlocked once — no subscription, nothing on a server. (in-app purchase) Play Billing + RevenueCat; data stays on the phone. Built with Flutter, in_app_purchase, RevenueCat.
+- Dhara Kosh (in closed testing): IPC→BNS converter and the new criminal-law bare acts, offline, in English and Hindi. https://saurabhupadhyay.in/dhara-kosh
+- QSO Ready (testing next): US ham-radio licence prep with a Koch-method Morse trainer. https://saurabhupadhyay.in/qso-ready
+
+## Open source on pub.dev
+
+- [guidester](https://pub.dev/packages/guidester): In-app tester feedback for Flutter, self-hosted. Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend. v0.6.1; 140/160 pub points; Android, iOS, web, macOS, Windows, Linux. Source: https://github.com/Saurabh-7973/guidester
+
+## Code worth reading
+
+- [Mutual Fund Explorer](https://github.com/Saurabh-7973/mutual-fund-explorer): Indian mutual funds on mfapi.in — XIRR, SIP detection, exact decimal money maths, LTTB chart downsampling and 289 tests. AI_CONTEXT.md shows where I overrode the AI. Stack: React Native, Expo, TypeScript, TanStack Query, Zustand.
+- [Snapdrop](https://github.com/Saurabh-7973/snapdrop): A production app — Socket.IO pairing with a Figma plugin, seven locales, and the move to Android's Photo Picker after a Play policy review. Stack: Flutter, Node.js, Socket.IO, Firebase.
+- [Sanatan Guide](https://github.com/Saurabh-7973/sanatan_guide): 133,613 verses in an offline SQLite library, parsers that pull public-domain texts from their sources, and a defensive Gemini client. Stack: Flutter, Riverpod, Drift, Python.
+- [saurabhupadhyay.in](https://github.com/Saurabh-7973/saurabhupadhyay.in): Plain HTML and CSS with no JavaScript; Playwright checks every page for sideways scroll at 360, 390 and 1280 px and runs axe, Lighthouse and a link check on each push. Stack: HTML, CSS, Playwright, Lighthouse CI, Cloudflare.
+- [algo-trader](https://github.com/Saurabh-7973/algo-trader): A daily NSE pipeline on GitHub Actions — price levels, GTT orders through Angel One or Zerodha, Telegram alerts, zero servers. Stack: Python, GitHub Actions, Broker APIs.
+
+## Skills
+
+- Mobile: Flutter, Dart, Riverpod, MobX, Drift, GoRouter, React Native, Expo, TypeScript
+- Fintech: Order entry for equity, F&O, currency and commodity, Option-chain Greeks, Returns and XIRR, Broker APIs (Angel One SmartAPI, Zerodha Kite Connect), Google Play Billing, RevenueCat
+- Backend: Supabase (Postgres, row-level security, Edge Functions), Firebase, Node.js, Socket.IO, SQLite
+- Shipping: Google Play Console (closed testing, staged rollouts, policy reviews), GitHub Actions, App Store Optimization, Localization (7 languages)
+- Quality: Widget and golden tests, Jest, Playwright, Lighthouse CI, axe (WCAG 2.2 AA), Mutation-tested SQL suites
+- AI-assisted engineering: Claude Code, Cursor, Gemini API
+
+## Writing
+
+- [The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now.](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d) (May 2026)
+- [The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know](https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac) (Mar 2025)
+- [Optimizing Flutter Apps for Maximum Performance](https://medium.com/@Saurabh7973/optimizing-flutter-apps-for-maximum-performance-97f6bd90bca2) (Sep 2024)
+- [Easiest Way to Reduce App Size in Flutter Apps — Volume 1](https://medium.com/@Saurabh7973/easiest-way-to-reduce-app-size-in-flutter-apps-cb3da18a089a) (Aug 2024)
+- Talk: [Alumni talk: The Journey from Seats to Stage](https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89) (Apr 2025)
+
+## Machine-readable
+
+- [resume.json](https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/resume.json): JSON Resume 1.0.0
+- [RECRUITERS.md](https://github.com/Saurabh-7973/Saurabh-7973/blob/main/RECRUITERS.md): one-page brief
+- [profile.yml](https://github.com/Saurabh-7973/Saurabh-7973/blob/main/profile.yml): the source all of this is built from

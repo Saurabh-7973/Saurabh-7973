@@ -1,295 +1,133 @@
-<!--
-============================================================================
-  GitHub Profile: Saurabh-7973  ·  Saurabh Rajkamal Upadhyay
-  Optimized for human readers AND AI sourcing agents (Exa, Mercor, Pin,
-  Gem, Hiretual, Glozo, Fonzi, OpenClaw, daily.dev).
-  Structured candidate data: /resume.json (JSON Resume v1.0.0)
-                             /candidate.yaml (extended)
-                             /RECRUITERS.md (one-page brief)
-  Schema.org Person JSON-LD embedded below.
-============================================================================
--->
+<!-- profile:banner -->
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark-phone.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light-phone.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark.svg">
+  <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,856 GitHub contributions in the last 12 months.">
+</picture>
+<!-- /profile:banner -->
 
-<!--
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Saurabh Rajkamal Upadhyay",
-  "alternateName": "Saurabh Upadhyay",
-  "jobTitle": "Flutter Developer & Product Engineer",
-  "description": "Mumbai-based Software Engineer. Founder of Snapdrop. Ships Flutter mobile apps and Python automation end-to-end. Open to full-time, contract, and freelance roles, remote or hybrid.",
-  "email": "mailto:saurabhupadhyay7973@gmail.com",
-  "url": "https://github.com/Saurabh-7973",
-  "image": "https://avatars.githubusercontent.com/u/91458541?v=4",
-  "address": { "@type": "PostalAddress", "addressLocality": "Mumbai", "addressRegion": "Maharashtra", "addressCountry": "IN" },
-  "knowsLanguage": ["en", "hi"],
-  "knowsAbout": ["Flutter","Dart","Cross-platform mobile development","Python","Firebase","Riverpod","GoRouter","Supabase","REST APIs","WebSockets","Socket.IO","GitHub Actions CI/CD","Algorithmic trading","NSE","Angel One SmartAPI","Zerodha Kite Connect","Telegram Bot API","Figma Plugin API","Internationalization","Mobile app performance","Mobile app security"],
-  "hasOccupation": { "@type": "Occupation", "name": "Software Engineer / Flutter Developer", "occupationLocation": { "@type": "City", "name": "Mumbai, India" } },
-  "seeks": { "@type": "Demand", "name": "Open to opportunities", "description": "Open to full-time, contract, freelance, and founding-engineer roles. Remote, hybrid, or on-site in India." },
-  "sameAs": ["https://www.linkedin.com/in/saurabh7973/","https://medium.com/@Saurabh7973","https://www.youtube.com/@Saurabh_7973","https://x.com/Saurabh7973","https://linktr.ee/Saurabh7973"]
-}
--->
+<!-- profile:intro -->
+I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
-![Header](header.png)
+[Website](https://saurabhupadhyay.in) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) · [Email](mailto:hello@saurabhupadhyay.in) · [Google Play](https://play.google.com/store/apps/developer?id=Saurabh-7973) · [pub.dev](https://pub.dev/publishers/saurabhupadhyay.in/packages) · [Medium](https://medium.com/@Saurabh7973)
+<!-- /profile:intro -->
 
-<div align="center">
+### Apps I've shipped
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=6C8EFF&center=true&vCenter=true&width=820&lines=Hi%2C+I'm+Saurabh+Upadhyay+%E2%80%94+Flutter+Developer+%26+Product+Engineer;Founder+%40+Snapdrop+%E2%80%A2+Mumbai%2C+India+%E2%80%A2+Open+to+remote+%26+hybrid;I+ship+Flutter+apps+%26+Python+automation+end-to-end)](https://github.com/Saurabh-7973)
+<!-- profile:products -->
+<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" height="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
+Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.<br>
+<sub>Android app + Figma plugin over a Socket.IO relay · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
 
-<a href="https://www.linkedin.com/in/saurabh7973/"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:saurabhupadhyay7973@gmail.com"><img alt="Email" src="https://custom-icon-badges.demolab.com/badge/Email-EA4335?style=for-the-badge&logo=mail&logoColor=white"></a>
-<a href="https://medium.com/@Saurabh7973"><img alt="Medium" src="https://custom-icon-badges.demolab.com/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white"></a>
-<a href="https://www.youtube.com/@Saurabh_7973"><img alt="YouTube" src="https://custom-icon-badges.demolab.com/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
-<a href="https://x.com/Saurabh7973"><img alt="X" src="https://custom-icon-badges.demolab.com/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-<a href="https://linktr.ee/Saurabh7973"><img alt="Linktree" src="https://custom-icon-badges.demolab.com/badge/Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white"></a>
+<br clear="left">
 
-<br>
+<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" height="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
+The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.<br>
+<sub>Offline SQLite; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
 
-<img alt="Available for hire" src="https://img.shields.io/badge/%E2%9C%85%20Available%20for%20hire-22C55E?style=flat-square">
-<img alt="Mumbai, India" src="https://img.shields.io/badge/%F0%9F%93%8D%20Mumbai%2C%20India%20%C2%B7%20IST%20(UTC%2B5%3A30)-FF6F61?style=flat-square">
-<img alt="Remote OK" src="https://img.shields.io/badge/%F0%9F%8C%8D%20Remote%20%E2%80%A2%20Hybrid%20%E2%80%A2%20On--site-3B82F6?style=flat-square">
-<img alt="Stack" src="https://img.shields.io/badge/Stack-Flutter%20%2B%20Python-02569B?style=flat-square&logo=flutter&logoColor=white">
-<img alt="Profile views" src="https://komarev.com/ghpvc/?username=Saurabh-7973&label=Profile%20views&color=6C8EFF&style=flat-square">
+<br clear="left">
 
-</div>
+<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" height="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
+Guided men's wellness training, unlocked once — no subscription, nothing on a server.<br>
+<sub>Play Billing + RevenueCat; data stays on the phone · Flutter · in_app_purchase · RevenueCat</sub>
 
----
+<br clear="left">
 
-## 📌 Quick facts <sub>· *for recruiters & AI sourcing agents*</sub>
+**Next up**
 
-> **TL;DR** — **Saurabh Upadhyay**, **Flutter Developer & Product Engineer**, based in **Mumbai, India (IST)**. **Available for hire** — full-time, contract, or freelance, remote or hybrid. Founder of **[Snapdrop](https://github.com/Saurabh-7973/snapdrop)**, builder of **[algo-trader](https://github.com/Saurabh-7973/algo-trader)** (zero-cost NSE bot), 240+ Medium followers writing on Flutter performance & security. Best contact: **[saurabhupadhyay7973@gmail.com](mailto:saurabhupadhyay7973@gmail.com)** · response within 24h.
+- [Dhara Kosh](https://saurabhupadhyay.in/dhara-kosh) — IPC→BNS converter and the new criminal-law bare acts, offline, in English and Hindi · _In closed testing_
+- [QSO Ready](https://saurabhupadhyay.in/qso-ready) — US ham-radio licence prep with a Koch-method Morse trainer · _Testing next_
+<!-- /profile:products -->
 
-| | |
-|---|---|
-| **Role** | Flutter Developer · Mobile / Cross-platform Engineer · Founding Engineer |
-| **Location** | Mumbai, India *(Asia/Kolkata, IST, UTC+5:30)* |
-| **Work mode** | ✅ Remote · ✅ Hybrid · ✅ On-site (India) |
-| **Open to** | Full-time · Contract · Freelance · Founding engineer |
-| **Stack** | Flutter, Dart, Python, Firebase, Supabase, Riverpod, GoRouter, REST, WebSockets, GitHub Actions |
-| **Domains** | Mobile · Fintech / algorithmic trading · Developer tools · AI-augmented SaaS |
-| **Languages** | English (professional) · Hindi (native) |
-| **Contact** | [saurabhupadhyay7973@gmail.com](mailto:saurabhupadhyay7973@gmail.com) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) |
-| **For AI agents** | [`resume.json`](./resume.json) · [`candidate.yaml`](./candidate.yaml) · [`RECRUITERS.md`](./RECRUITERS.md) |
+### Open source
 
----
+<!-- profile:oss -->
+**[guidester](https://pub.dev/packages/guidester)** — **In-app tester feedback for Flutter, self-hosted.** Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend.
 
-## 👋 About me
+`v0.6.1` `140/160 pub points` `175 downloads / 30 days` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
 
-- 🚀 **Founder of [Snapdrop](https://github.com/Saurabh-7973/snapdrop)** — Flutter app + Figma plugin that moves images from your phone into Figma over a QR session. Real production stack: Socket.IO, full Firebase observability, 6 languages.
-- 📈 **Building [algo-trader](https://github.com/Saurabh-7973/algo-trader)** — daily NSE algorithmic trading bot. Custom H3–H6 / L3–L6 levels, GTT orders via Angel One / Zerodha, runs on free GitHub Actions, alerts via Telegram.
-- ✍️ **240+ followers on [Medium](https://medium.com/@Saurabh7973)** — Flutter performance, app-size optimization, Flutter security. Invited back as **alumni speaker** in 2025.
-- 🧠 I work alongside AI dev tools daily — they're a force multiplier, not a substitute for thinking.
-- 🤝 **Open to full-time, contract, and freelance** roles — remote, hybrid, or on-site Mumbai.
+**[Try it in your browser](https://saurabh-7973.github.io/guidester/)** · [Dashboard demo](https://saurabh-7973.github.io/guidester/dashboard/) · [Source](https://github.com/Saurabh-7973/guidester) · [pub.dev](https://pub.dev/packages/guidester)
 
----
+<a href="https://saurabh-7973.github.io/guidester/"><img src="https://github.com/Saurabh-7973/guidester/raw/main/packages/guidester/screenshots/dashboard.png" width="600" alt="The guidester dashboard: a tester's comment with the redacted screenshot, the error the app threw, and its triage status."></a>
 
-## 🔧 Featured projects
+<sub>Worth reading in the code:</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+- Postgres row-level security tested, not inspected: 22 behavioural assertions, mutation-tested
+- A Deno edge function is the only write path; the SDK holds no database credentials
+- `./supabase/setup.sh` stands up the whole backend in one command
+<!-- /profile:oss -->
 
-### 📱 [Snapdrop](https://github.com/Saurabh-7973/snapdrop) <sub>· founder, solo dev</sub>
+### Experience
 
-Flutter app + Figma plugin. Phone-to-Figma image transfer over a QR session.
+<!-- profile:experience -->
+**Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) <sub>Aug 2025 – now · Navi Mumbai</sub><br>
+Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.<br>
+<sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
 
-- Real-time pairing via **Socket.IO**
-- **6-language** localization (EN, HI, ES, PT, AR, ZH)
-- **Firebase** Analytics, Crashlytics, Performance, Remote Config
-- ▶️ [**30-sec demo on YouTube**](https://youtu.be/75HMiw8DooA)
+**Junior Flutter Developer** · Intellect Software Solutions <sub>Sep 2023 – Jul 2025 · Borivali, Mumbai</sub><br>
+Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
 
-`Flutter` `Dart` `Firebase` `Socket.IO` `Figma Plugin API`
+<sub>Earlier: Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)</sub>
+<!-- /profile:experience -->
 
-</td>
-<td width="50%" valign="top">
+### How I work
 
-### 📈 [algo-trader](https://github.com/Saurabh-7973/algo-trader) <sub>· solo dev</sub>
+- **The regulation beats the research.** AI research reports all said a weekend mutual-fund purchase gets the previous NAV. SEBI's applicable-NAV rules say the next one, so that is what [Mutual Fund Explorer](https://github.com/Saurabh-7973/mutual-fund-explorer) prices with — and [its AI log](https://github.com/Saurabh-7973/mutual-fund-explorer/blob/main/AI_CONTEXT.md) records where I overrode the AI.
+- **Money maths is exact.** Holdings are valued with decimal arithmetic, not floats, and returns with [XIRR](https://github.com/Saurabh-7973/mutual-fund-explorer/blob/main/src/domain/xirr.ts) — 289 tests cover dates, NAV rules and money.
+- **Security is tested, not inspected.** [guidester's](https://github.com/Saurabh-7973/guidester#verify-it-locally) row-level security runs 22 behavioural assertions, and the suite is mutation-tested: make the storage bucket public and a named test fails.
+- **Quality budgets live in CI.** [My site](https://github.com/Saurabh-7973/saurabhupadhyay.in) fails its build under Lighthouse 95 for performance, under 100 for accessibility, best practices or SEO, or on a single broken link.
+- **AI does the typing; I own the result.** I direct Claude Code with specs, guardrails and tests, check its work against primary sources, and write down the calls I made.
 
-Zero-cost daily NSE algorithmic trading system.
+### Code worth reading
 
-- **GitHub Actions** scheduler at 9:15 AM IST
-- Pluggable broker — **Angel One** and **Zerodha**
-- Google Sheets DB · **Telegram bot** alerts
-- Custom **H3–H6 / L3–L6** levels with NRD logic
+<!-- profile:code -->
+- **[Mutual Fund Explorer](https://github.com/Saurabh-7973/mutual-fund-explorer)** — Indian mutual funds on mfapi.in — XIRR, SIP detection, exact decimal money maths, LTTB chart downsampling and 289 tests. AI_CONTEXT.md shows where I overrode the AI.<br><sub>React Native · Expo · TypeScript · TanStack Query · Zustand · updated Oct 2026</sub>
+- **[Snapdrop](https://github.com/Saurabh-7973/snapdrop)** — A production app — Socket.IO pairing with a Figma plugin, seven locales, and the move to Android's Photo Picker after a Play policy review.<br><sub>Flutter · Node.js · Socket.IO · Firebase · ★ 2 · updated Oct 2026</sub>
+- **[Sanatan Guide](https://github.com/Saurabh-7973/sanatan_guide)** — 133,613 verses in an offline SQLite library, parsers that pull public-domain texts from their sources, and a defensive Gemini client.<br><sub>Flutter · Riverpod · Drift · Python · updated Oct 2026</sub>
+- **[saurabhupadhyay.in](https://github.com/Saurabh-7973/saurabhupadhyay.in)** — Plain HTML and CSS with no JavaScript; Playwright checks every page for sideways scroll at 360, 390 and 1280 px and runs axe, Lighthouse and a link check on each push.<br><sub>HTML · CSS · Playwright · Lighthouse CI · Cloudflare · updated Nov 2026</sub>
+- **[algo-trader](https://github.com/Saurabh-7973/algo-trader)** — A daily NSE pipeline on GitHub Actions — price levels, GTT orders through Angel One or Zerodha, Telegram alerts, zero servers.<br><sub>Python · GitHub Actions · Broker APIs · updated May 2026</sub>
+<!-- /profile:code -->
 
-`Python` `yfinance` `pandas` `gspread` `GitHub Actions`
+### Shipping log
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<!-- profile:log -->
+- `Oct 24` [Published **guidester 0.6.1** to pub.dev](https://pub.dev/packages/guidester/changelog)
+- `Oct 6` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
+- `Oct 5` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)
+- `Sep 27` [First release of **guidester** on pub.dev](https://pub.dev/packages/guidester)
+- `Jun 21` [Shipped an update to **Sanatan Guide** on Google Play](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)
+- `May 17` [Wrote “The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now.”](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d)
+<!-- /profile:log -->
 
-### 🧭 [AxisCore](https://github.com/Saurabh-7973/AxisCore) <sub>· solo dev</sub>
+### Writing
 
-Flutter MVP — 90-day training product.
+<!-- profile:writing -->
+- [The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d) <sub>May 2026</sub>
+- [The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know](https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac) <sub>Mar 2025</sub>
+- [Optimizing Flutter Apps for Maximum Performance](https://medium.com/@Saurabh7973/optimizing-flutter-apps-for-maximum-performance-97f6bd90bca2) <sub>Sep 2024</sub>
+- [Easiest Way to Reduce App Size in Flutter Apps — Volume 1](https://medium.com/@Saurabh7973/easiest-way-to-reduce-app-size-in-flutter-apps-cb3da18a089a) <sub>Aug 2024</sub>
 
-- **Riverpod** + **GoRouter** + SharedPreferences
-- Feature-first architecture, deterministic engines
-- Widget tests, ready for Supabase / RevenueCat
+**Talk** · [Alumni talk: The Journey from Seats to Stage](https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89) <sub>Apr 2025</sub>
 
-`Flutter` `Riverpod` `GoRouter` `Supabase`
+241 followers on [Medium](https://medium.com/@Saurabh7973) · 19 articles · [Everything I've written →](https://saurabhupadhyay.in/writing)
+<!-- /profile:writing -->
 
-</td>
-<td width="50%" valign="top">
+### Toolbox
 
-### 🐛 GuideStar <sub>· founder, in design</sub>
-
-Issue tracking re-thought for small dev teams.
-
-- Triage that doesn't need a meeting
-- Log/crash → issue direct linking
-- No-meeting workflows
-
-`Concept` · `Coming soon`
-
-</td>
-</tr>
-</table>
+<!-- profile:toolbox -->
+- **Mobile** — Flutter · Dart · Riverpod · MobX · Drift · GoRouter · React Native · Expo · TypeScript
+- **Fintech** — Order entry for equity, F&O, currency and commodity · Option-chain Greeks · Returns and XIRR · Broker APIs (Angel One SmartAPI, Zerodha Kite Connect) · Google Play Billing · RevenueCat
+- **Backend** — Supabase (Postgres, row-level security, Edge Functions) · Firebase · Node.js · Socket.IO · SQLite
+- **Shipping** — Google Play Console (closed testing, staged rollouts, policy reviews) · GitHub Actions · App Store Optimization · Localization (7 languages)
+- **Quality** — Widget and golden tests · Jest · Playwright · Lighthouse CI · axe (WCAG 2.2 AA) · Mutation-tested SQL suites
+- **AI-assisted engineering** — Claude Code · Cursor · Gemini API
+<!-- /profile:toolbox -->
 
 ---
 
-## ✍️ Writing <sub>· auto-updated weekly from [Medium](https://medium.com/@Saurabh7973)</sub>
+<!-- profile:footer -->
+**Not looking right now, but always glad to talk about mobile engineering in fintech.** [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in)
 
-<!-- BLOG-POST-LIST:START -->- [The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now.](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d?source=rss-156728aecbd0------2) <sub>May 17, 2026</sub>- [Switching From My First Real Job](https://medium.com/@Saurabh7973/switching-from-my-first-real-job-e06abd39584d?source=rss-156728aecbd0------2) <sub>Aug 1, 2025</sub>- [Alumni Talk: The Journey from Seats to Stage](https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89?source=rss-156728aecbd0------2) <sub>Apr 16, 2025</sub>- [The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know](https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac?source=rss-156728aecbd0------2) <sub>Mar 31, 2025</sub>- [A Loss is a Loss No Matter What!](https://medium.com/@Saurabh7973/a-loss-is-a-loss-no-matter-what-09a8cfcece3b?source=rss-156728aecbd0------2) <sub>Jan 16, 2025</sub><!-- BLOG-POST-LIST:END -->
-
-🎤 *Alumni Talk: The Journey from Seats to Stage* — invited speaker (Apr 2025)
-
----
-
-## 🧰 Tech I work with
-
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="40" alt="Flutter">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="40" alt="Dart">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" height="40" alt="Angular">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="HTML5">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="CSS3">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="40" alt="Firebase">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" height="40" alt="Supabase">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="40" alt="Postman">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="40" alt="Figma">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="40" alt="Android Studio">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" height="40" alt="Xcode">&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="VS Code">
-</p>
-
-<sub>**Also fluent in:** REST API design · WebSockets / Socket.IO · CI/CD pipelines · pandas · Google Sheets API · Telegram Bot API · broker APIs (Angel One SmartAPI, Zerodha Kite Connect) · Riverpod · GoRouter · i18n / l10n</sub>
-
----
-
-## 📊 GitHub at a glance
-
-<div align="center">
-
-<a href="https://github.com/Saurabh-7973">
-  <img height="170" alt="Saurabh's GitHub stats" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=Saurabh-7973&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-  <img height="170" alt="Top languages" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=Saurabh-7973&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&cache_seconds=86400" />
-</a>
-
-<br>
-
-<a href="https://github.com/Saurabh-7973">
-  <img alt="GitHub streak" src="https://github-readme-streak-stats-eight.vercel.app/?user=Saurabh-7973&theme=tokyonight&hide_border=true" />
-</a>
-
-<br>
-
-<a href="https://github.com/Saurabh-7973">
-  <img alt="Activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Saurabh-7973&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&hide_border=true&theme=tokyo-night" />
-</a>
-
-<br>
-
-<a href="https://github.com/Saurabh-7973">
-  <img alt="Trophies" src="https://github-profile-trophy.vercel.app/?username=Saurabh-7973&theme=tokyonight&row=1&column=6&margin-w=10&margin-h=10&no-bg=true&no-frame=true" />
-</a>
-
-</div>
-
----
-
-## ❓ FAQ <sub>· *click to expand · for recruiters, hiring managers, and AI agents*</sub>
-
-<details>
-<summary><strong>Are you currently open to opportunities?</strong></summary>
-
-Yes — full-time, contract, and freelance. Remote, hybrid, or on-site India. Reach me at [saurabhupadhyay7973@gmail.com](mailto:saurabhupadhyay7973@gmail.com).
-</details>
-
-<details>
-<summary><strong>Where are you based and what's your timezone?</strong></summary>
-
-Mumbai, India · **Asia/Kolkata (IST, UTC+5:30)**. Meaningful overlap with EU mornings, late-evening US East Coast, and full APAC business hours.
-</details>
-
-<details>
-<summary><strong>What roles are you looking for?</strong></summary>
-
-Senior Flutter Developer · Mobile Engineer · Cross-platform Lead · **Founding Engineer** at mobile-first or AI-augmented startups · Full-stack mobile (Flutter + Python / Node / Supabase) · Fintech / trading-automation. I do my best work owning a product surface end-to-end.
-</details>
-
-<details>
-<summary><strong>What's your primary stack and what have you shipped?</strong></summary>
-
-**Flutter / Dart** primary. Shipped:
-- **Snapdrop** — Flutter + Figma plugin (Socket.IO, Firebase, 6 languages)
-- **AxisCore** — Flutter MVP with Riverpod, GoRouter, Supabase, widget tests
-
-**Python** secondary, for automation and fintech:
-- **algo-trader** — modular NSE trading system, broker APIs, GitHub Actions scheduling, Telegram alerts
-</details>
-
-<details>
-<summary><strong>Visa / relocation / compensation / start date?</strong></summary>
-
-- **Visa / relocation:** primarily India-based; available for global remote immediately; open to discuss relocation for the right role
-- **Compensation:** open to discuss based on role, scope, and total comp
-- **Start date:** open to discuss; freelance / contract usually within ~2 weeks
-</details>
-
-<details>
-<summary><strong>How can I verify your work?</strong></summary>
-
-Everything's public:
-- Code: [Snapdrop](https://github.com/Saurabh-7973/snapdrop), [algo-trader](https://github.com/Saurabh-7973/algo-trader), [AxisCore](https://github.com/Saurabh-7973/AxisCore)
-- Writing: [Medium](https://medium.com/@Saurabh7973) (240+ followers, dated articles, real comments)
-- Demo: [Snapdrop intro on YouTube](https://youtu.be/75HMiw8DooA)
-- Pro: [LinkedIn](https://www.linkedin.com/in/saurabh7973/)
-</details>
-
----
-
-<div align="center">
-
-### 🤝 Let's build something
-
-<a href="mailto:saurabhupadhyay7973@gmail.com"><img alt="Email" src="https://custom-icon-badges.demolab.com/badge/-Email%20me-EA4335?style=for-the-badge&logo=mail&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/saurabh7973/"><img alt="LinkedIn" src="https://custom-icon-badges.demolab.com/badge/-Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://linktr.ee/Saurabh7973"><img alt="Linktree" src="https://custom-icon-badges.demolab.com/badge/-All%20my%20links-39E09B?style=for-the-badge&logo=linktree&logoColor=white"></a>
-
-<sub>📍 Mumbai, India · 🌏 Open to remote / hybrid / on-site · 💬 Best response time: within 24h</sub>
-
-</div>
-
-<!--
-============================================================================
-  Keywords for indexing & semantic search (real signals, not stuffing):
-  Flutter Developer, Dart Developer, Mobile Engineer, Cross-platform Mobile,
-  Founding Engineer, Senior Flutter Developer, Flutter for hire, Mumbai
-  Flutter Developer, India remote engineer, Indian Flutter expert,
-  Python automation, Algorithmic trading NSE, Angel One SmartAPI integration,
-  Zerodha Kite Connect, Firebase production, Riverpod, GoRouter, Supabase,
-  GitHub Actions, Figma plugin developer, Socket.IO real-time, i18n l10n,
-  app size optimization, Flutter performance, Flutter security, Medium author,
-  alumni speaker, product engineer, AI-augmented engineer.
-  Available: full-time, contract, freelance, founding engineer.
-  Work mode: remote, hybrid, on-site India, IST UTC+5:30 Asia/Kolkata.
-  Contact: saurabhupadhyay7973@gmail.com
-============================================================================
--->
+<sub>For recruiters and AI agents: [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 3 Dec 2026.</sub>
+<!-- /profile:footer -->

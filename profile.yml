@@ -1,0 +1,302 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  profile.yml — the one file to edit.
+#
+#  Everything on github.com/Saurabh-7973 is built from this file plus live data:
+#  README.md (the marked blocks), assets/banner-*.svg, resume.json, llms.txt and
+#  RECRUITERS.md. The "Refresh profile" workflow rebuilds them every morning and
+#  whenever this file changes. Never hand-edit the generated files' marked blocks.
+#
+#  Live data, fetched on every run (last good values are kept in data/cache.json):
+#    Google Play  installs, rating, last update, icon — and any NEW app on your
+#                 developer page shows up on its own
+#    pub.dev      every package under your verified publisher: version, points,
+#                 likes, downloads — new packages show up on their own
+#    GitHub       description, language, stars and last push of the repos below,
+#                 plus your contribution count for the banner chart
+#    Medium       latest posts from the RSS feed
+#
+#  Dates: "YYYY-MM" or "YYYY-MM-DD". A role or item dated in the future stays
+#  hidden until that day, so you can add things ahead of time.
+# ─────────────────────────────────────────────────────────────────────────────
+
+person:
+  name: Saurabh Upadhyay
+  legal_name: Saurabh Rajkamal Upadhyay
+  github: Saurabh-7973
+  headline: Mobile engineer for money apps.
+  headline_accent: money apps.          # the part of the headline drawn in blue
+  stack_line: Flutter · React Native · TypeScript · Supabase
+  location: Mumbai, India
+  city: Mumbai
+  region: Maharashtra
+  country_code: IN
+  timezone: Asia/Kolkata
+  email: hello@saurabhupadhyay.in
+  website: https://saurabhupadhyay.in
+  languages:
+    - { language: English, fluency: Professional working proficiency }
+    - { language: Hindi, fluency: Native speaker }
+  links:
+    - { label: Website, url: "https://saurabhupadhyay.in" }
+    - { label: LinkedIn, url: "https://www.linkedin.com/in/saurabh7973/", network: LinkedIn, username: saurabh7973 }
+    - { label: Email, url: "mailto:hello@saurabhupadhyay.in" }
+    - { label: Google Play, url: "https://play.google.com/store/apps/developer?id=Saurabh-7973", network: Google Play, username: Saurabh-7973 }
+    - { label: pub.dev, url: "https://pub.dev/publishers/saurabhupadhyay.in/packages", network: pub.dev, username: saurabhupadhyay.in }
+    - { label: Medium, url: "https://medium.com/@Saurabh7973", network: Medium, username: Saurabh7973 }
+    - { label: YouTube, url: "https://www.youtube.com/@Saurabh_7973", network: YouTube, username: Saurabh_7973, readme: false }
+    - { label: X, url: "https://x.com/Saurabh7973", network: X, username: Saurabh7973, readme: false }
+
+# What the footer says about new roles. Pick one: open | selective | closed
+availability:
+  status: selective
+  open: Open to senior mobile roles in fintech — remote, hybrid or in Mumbai. Write to me.
+  selective: Not looking right now, but always glad to talk about mobile engineering in fintech.
+  closed: ""
+
+# The two sentences under the banner. {{...}} placeholders are filled from live data:
+#   {{installs:APP_ID}}  {{rating:APP_ID}}  {{apps_words}}  {{apps}}  {{packages_words}}
+#   {{packages}}  {{packages_noun}}  {{apps_noun}}
+# The first sentence comes from the current role (see experience[].intro).
+intro_tail: >-
+  On my own time I ship complete products, solo — {{apps_words}} Android {{apps_noun}} on
+  Google Play and {{packages_words}} Flutter {{packages_noun}} on pub.dev: design, code,
+  release and support.
+
+experience:
+  - company: PPFAS Mutual Fund
+    position: Assistant Manager — Mobile Application Developer
+    team: IT Applications Management
+    url: https://amc.ppfas.com
+    location: Mumbai
+    start: 2027-02-08                    # hidden until this day
+    summary: Mobile apps for PPFAS Mutual Fund investors.
+    highlights: []
+    intro: >-
+      I'm Saurabh, a mobile engineer in Mumbai. I build mobile apps at **PPFAS
+      Mutual Fund**; before that I spent three years on **Bigul**, a stock-trading
+      app ({{installs:com.bigul.invest}} installs on Google Play), first as a vendor
+      engineer and then in-house.
+
+  - company: Bonanza Portfolio Ltd
+    product: Bigul
+    product_app: com.bigul.invest        # live installs and rating come from Google Play
+    position: Flutter Developer
+    url: https://www.bonanzaonline.com
+    location: Navi Mumbai
+    start: 2025-08
+    end: 2027-02-05
+    summary: >-
+      Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O,
+      currency and commodity, the order book, positions, alerts and option-chain Greeks.
+    highlights:
+      - Order pad for equity, F&O, currency and commodity, with inline validation
+      - Order book, position book and price alerts
+      - Option chain with Greeks through the optiongreek SDK
+      - Migrated the app to a dark-first design-token system
+    intro: >-
+      I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza
+      Portfolio's stock-trading app ({{installs:com.bigul.invest}} installs on Google
+      Play), in Flutter: order entry for equity, F&O, currency and commodity,
+      positions, alerts and option-chain Greeks.
+
+  - company: Intellect Software Solutions
+    position: Junior Flutter Developer
+    location: Borivali, Mumbai
+    start: 2023-09
+    end: 2025-07
+    summary: >-
+      Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second
+      broker's trading app. Bonanza then hired me in-house.
+    highlights:
+      - Built trading flows for Bigul as Bonanza's vendor engineer
+      - Worked on a second broker's trading app in Flutter
+
+  - company: Kanalytics
+    position: Mobile Developer Intern
+    start: 2023-01
+    end: 2023-06
+    summary: ""                          # add a line about what you built there
+    highlights: []
+
+# Apps on Google Play. Installs, rating, update date and icon are live.
+# Any app on the developer page that isn't listed here is added automatically
+# (with Google Play's own description) — add an entry to give it better words.
+play:
+  developer_id: Saurabh-7973
+  country: in
+  show_installs_from: 1000      # hide install counts below this ("100+" undersells)
+  show_rating_from_reviews: 20  # hide ratings until there are enough of them
+  apps:
+    - id: in.getsnapdrop.app
+      name: "Snapdrop: Phone to Figma"
+      short: Snapdrop
+      tagline: Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.
+      proof: [7 languages]
+      detail: Android app + Figma plugin over a Socket.IO relay
+      stack: [Flutter, Socket.IO, Node.js, Firebase]
+      source: https://github.com/Saurabh-7973/snapdrop
+      demo: https://youtu.be/75HMiw8DooA
+    - id: com.Saurabh7973.sanatan_guide
+      name: Sanatan Guide
+      short: Sanatan Guide
+      tagline: The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.
+      proof: ["32 texts", "133,613 verses"]
+      detail: Offline SQLite; Gemini Q&A behind a circuit breaker
+      stack: [Flutter, Riverpod, Drift, Gemini API]
+      source: https://github.com/Saurabh-7973/sanatan_guide
+    - id: com.saurabh7973.sahaj
+      name: Sahaj
+      short: Sahaj
+      tagline: Guided men's wellness training, unlocked once — no subscription, nothing on a server.
+      proof: [in-app purchase]
+      detail: Play Billing + RevenueCat; data stays on the phone
+      stack: [Flutter, in_app_purchase, RevenueCat]
+  # Not on Google Play yet. When an app's id appears on the developer page it
+  # moves into the table above by itself.
+  upcoming:
+    - id: com.saurabh7973.criminallaws
+      name: Dhara Kosh
+      tagline: IPC→BNS converter and the new criminal-law bare acts, offline, in English and Hindi
+      status: in closed testing
+      url: https://saurabhupadhyay.in/dhara-kosh
+      stack: [Flutter, Drift]
+    - id: ""                              # add the package id once it exists
+      name: QSO Ready
+      tagline: US ham-radio licence prep with a Koch-method Morse trainer
+      status: testing next
+      url: https://saurabhupadhyay.in/qso-ready
+      stack: [Flutter]
+
+# Packages on pub.dev under this verified publisher — found automatically.
+pubdev:
+  publisher: saurabhupadhyay.in
+  packages:
+    guidester:
+      title: In-app tester feedback for Flutter, self-hosted.
+      blurb: >-
+        Testers tap the spot that's wrong and type; the comment reaches your dashboard
+        with a screenshot, the screen, the device, the build and the errors the app threw.
+        Ships with a Flutter web dashboard and a one-command Supabase backend.
+      source: https://github.com/Saurabh-7973/guidester
+      try: https://saurabh-7973.github.io/guidester/
+      dashboard: https://saurabh-7973.github.io/guidester/dashboard/
+      media: https://github.com/Saurabh-7973/guidester/raw/main/packages/guidester/screenshots/dashboard.png
+      media_alt: "The guidester dashboard: a tester's comment with the redacted screenshot, the error the app threw, and its triage status."
+      worth_reading:
+        - "Postgres row-level security tested, not inspected: 22 behavioural assertions, mutation-tested"
+        - A Deno edge function is the only write path; the SDK holds no database credentials
+        - "`./supabase/setup.sh` stands up the whole backend in one command"
+
+# Repositories worth opening, in this order. Description, language, stars and
+# last push are live from GitHub; "why" is yours.
+repos:
+  - name: mutual-fund-explorer
+    title: Mutual Fund Explorer
+    card: "Indian mutual funds with exact returns: XIRR, SIP detection and decimal money maths. 289 tests."                 # social preview line
+    why: Indian mutual funds on mfapi.in — XIRR, SIP detection, exact decimal money maths, LTTB chart downsampling and 289 tests. AI_CONTEXT.md shows where I overrode the AI.
+    stack: [React Native, Expo, TypeScript, TanStack Query, Zustand]
+  - name: snapdrop
+    title: Snapdrop
+    card: "Send photos from your phone straight into Figma. Android app + Figma plugin, in 7 languages."                 # social preview line
+    why: A production app — Socket.IO pairing with a Figma plugin, seven locales, and the move to Android's Photo Picker after a Play policy review.
+    stack: [Flutter, Node.js, Socket.IO, Firebase]
+  - name: sanatan_guide
+    title: Sanatan Guide
+    card: "The Gita, the four Vedas and the Upanishads in one offline reader. 133,613 verses."                 # social preview line
+    why: 133,613 verses in an offline SQLite library, parsers that pull public-domain texts from their sources, and a defensive Gemini client.
+    stack: [Flutter, Riverpod, Drift, Python]
+  - name: saurabhupadhyay.in
+    title: saurabhupadhyay.in
+    card: "A no-JavaScript site with Lighthouse, axe and link checks in CI."                 # social preview line
+    why: Plain HTML and CSS with no JavaScript; Playwright checks every page for sideways scroll at 360, 390 and 1280 px and runs axe, Lighthouse and a link check on each push.
+    stack: [HTML, CSS, Playwright, Lighthouse CI, Cloudflare]
+  - name: algo-trader
+    title: algo-trader
+    card: "A daily NSE trading pipeline on GitHub Actions, with GTT orders and Telegram alerts."                 # social preview line
+    why: A daily NSE pipeline on GitHub Actions — price levels, GTT orders through Angel One or Zerodha, Telegram alerts, zero servers.
+    stack: [Python, GitHub Actions, Broker APIs]
+
+writing:
+  feed: https://medium.com/feed/@Saurabh7973
+  profile: https://medium.com/@Saurabh7973
+  all: https://saurabhupadhyay.in/writing
+  followers: 241            # update by hand now and then
+  posts: 19
+  latest_count: 3
+  # Only posts tagged with at least one of these topics show up (Medium tags,
+  # split on "-"), so personal essays stay off the profile automatically.
+  topics: [flutter, flutterdev, dart, android, ios, mobile, app, apps, ai, llm, claude, cursor,
+           developer, developers, programming, software, github, security, react, typescript,
+           fintech, playstore, indie, startup, product]
+  # Posts whose URL contains any of these are left out regardless.
+  exclude: []
+  featured:              # always listed, newest first, next to the latest posts
+    - title: Easiest Way to Reduce App Size in Flutter Apps — Volume 1
+      url: https://medium.com/@Saurabh7973/easiest-way-to-reduce-app-size-in-flutter-apps-cb3da18a089a
+      date: 2024-08-29
+    - title: Optimizing Flutter Apps for Maximum Performance
+      url: https://medium.com/@Saurabh7973/optimizing-flutter-apps-for-maximum-performance-97f6bd90bca2
+      date: 2024-09-23
+    - title: "The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know"
+      url: https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac
+      date: 2025-03-31
+  talks:
+    - title: "Alumni talk: The Journey from Seats to Stage"
+      url: https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89
+      date: 2025-04-16
+
+# Lines you add by hand to the shipping log (it also fills itself from Google
+# Play updates, pub.dev releases, new public repos and new posts).
+log: []
+#  - { date: 2026-12-10, text: "Dhara Kosh opened to closed testers" }
+
+skills:
+  - name: Mobile
+    keywords: [Flutter, Dart, Riverpod, MobX, Drift, GoRouter, React Native, Expo, TypeScript]
+  - name: Fintech
+    keywords:
+      - Order entry for equity, F&O, currency and commodity
+      - Option-chain Greeks
+      - Returns and XIRR
+      - Broker APIs (Angel One SmartAPI, Zerodha Kite Connect)
+      - Google Play Billing
+      - RevenueCat
+  - name: Backend
+    keywords:
+      - Supabase (Postgres, row-level security, Edge Functions)
+      - Firebase
+      - Node.js
+      - Socket.IO
+      - SQLite
+  - name: Shipping
+    keywords:
+      - Google Play Console (closed testing, staged rollouts, policy reviews)
+      - GitHub Actions
+      - App Store Optimization
+      - Localization (7 languages)
+  - name: Quality
+    keywords:
+      - Widget and golden tests
+      - Jest
+      - Playwright
+      - Lighthouse CI
+      - axe (WCAG 2.2 AA)
+      - Mutation-tested SQL suites
+  - name: AI-assisted engineering
+    keywords: [Claude Code, Cursor, Gemini API]
+
+# Banner tiles. value/label/sub accept the same {{...}} placeholders as the intro;
+# *_past variants are used once the linked role has ended.
+banner:
+  tiles:
+    - value: "{{installs:com.bigul.invest}}"
+      label: installs on Bigul
+      sub: the trading app I build at work
+      sub_past: a trading app I built
+      role: Bonanza Portfolio Ltd
+    - value: "{{products}}"
+      label: products shipped solo
+      sub: "{{apps}} on Google Play · {{packages}} on pub.dev"
+    - value: "{{followers}}"
+      label: followers on Medium
+      sub: "{{posts}} articles on building apps"
