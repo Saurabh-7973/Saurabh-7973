@@ -2,7 +2,7 @@
 
 <sub>Generated from [profile.yml](./profile.yml) and live data on 3 Dec 2026. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
 
-**TL;DR** — I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
+**TL;DR** — I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, Bonanza Portfolio's Flutter stock-trading app (500K+ installs on Google Play) — first on the vendor team, in-house since 2025: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
 | | |
 |:--|:--|
@@ -18,20 +18,28 @@
 ## Experience
 
 **Flutter Developer** · Bonanza Portfolio Ltd · Aug 2025 – now · Navi Mumbai  
-Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.
-- Order pad for equity, F&O, currency and commodity, with inline validation
-- Order book, position book and price alerts
+In-house on Bigul, Bonanza's stock-trading app, after two years building it from the vendor side.
+- Order entry for equity, F&O, currency and commodity — order pad with inline validation, order book, positions and price alerts
+- Audited four trading modules against BA specs and sprint plans (106 sections) and traced a cluster of blocked alert features to one missing backend integration
+- Fixed the F&O bracket-order stop-loss spread (safer defaults, 5% stop-loss and 8% target) and USDINR currency-derivative order bugs
 - Option chain with Greeks through the optiongreek SDK
-- Migrated the app to a dark-first design-token system
+- Moved the app to a dark-first design-token system
+- Now on Bonanza's new in-house investing app, in Flutter
 
 **Junior Flutter Developer** · Intellect Software Solutions · Sep 2023 – Jul 2025 · Borivali, Mumbai  
-Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
-- Built Bigul's trading flows for Bonanza Portfolio as part of the vendor team
+Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
+- Built trading flows for Bigul, Bonanza Portfolio's app (now 500K+ installs)
 - Worked on a second broker's trading app in Flutter
-- Bonanza then hired me in-house
+- Bonanza hired me in-house in August 2025
 
 **Mobile Developer Intern** · Kanalytics · Jan 2023 – Jun 2023  
 
+
+**Independent developer** · saurabhupadhyay.in · Apr 2024 – now  
+My own products, alongside the day job: design, code, release and support.
+- Shipped three Android apps to Google Play solo (Snapdrop, Sanatan Guide and Sahaj), through closed testing, policy reviews and releases
+- Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
+- Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
 
 ## Proof of work
 

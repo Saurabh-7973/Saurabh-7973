@@ -1,6 +1,6 @@
 # Saurabh Upadhyay
 
-> I'm Saurabh, a mobile engineer in Mumbai. By day I build Bigul, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
+> I'm Saurabh, a mobile engineer in Mumbai. For three years I've built Bigul, Bonanza Portfolio's Flutter stock-trading app (500K+ installs on Google Play) — first on the vendor team, in-house since 2025: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
 Also written as Saurabh Rajkamal Upadhyay. GitHub: Saurabh-7973. Based in Mumbai, India (Asia/Kolkata). Contact: hello@saurabhupadhyay.in. Site: https://saurabhupadhyay.in.
 
@@ -10,9 +10,10 @@ Availability: Not looking right now, but always glad to talk about mobile engine
 
 ## Experience
 
-- Flutter Developer, Bonanza Portfolio Ltd (Aug 2025 – now): Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks. Bigul: Stocks, Algos, Options has 500K+ installs on Google Play (4.2★).
-- Junior Flutter Developer, Intellect Software Solutions (Sep 2023 – Jul 2025): Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
+- Flutter Developer, Bonanza Portfolio Ltd (Aug 2025 – now): In-house on Bigul, Bonanza's stock-trading app, after two years building it from the vendor side. Bigul: Stocks, Algos, Options has 500K+ installs on Google Play (4.2★).
+- Junior Flutter Developer, Intellect Software Solutions (Sep 2023 – Jul 2025): Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
 - Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)
+- Independent developer, saurabhupadhyay.in (Apr 2024 – now): My own products, alongside the day job: design, code, release and support.
 
 ## Apps on Google Play (sole developer)
 

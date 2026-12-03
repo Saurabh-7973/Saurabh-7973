@@ -21,6 +21,8 @@ import { fetchRepos, fetchContributions } from './sources/github.mjs';
 import { fetchPublisher } from './sources/pubdev.mjs';
 import { fetchApps, fetchDeveloperAppIds } from './sources/play.mjs';
 import { fetchFeed } from './sources/feed.mjs';
+import { request } from './sources/http.mjs';
+import { syncIcons } from './icons.mjs';
 import { renderBlocks } from './render/readme.mjs';
 import { renderBanner } from './render/banner.mjs';
 import { renderResume, renderLlms, renderRecruiters } from './render/documents.mjs';
@@ -82,9 +84,22 @@ export async function collect(cfg, cache, { offline }) {
     })
     : [];
 
+  // Rounded icons for the apps under "Apps I've shipped" (see src/icons.mjs).
+  const shown = [...new Set([...(cfg.play.apps ?? []).map((a) => a.id), ...(developerAppIds ?? [])])];
+  const icons = await syncIcons(
+    shown.map((id) => ({ id, icon: apps[id]?.icon ?? '' })),
+    join(ROOT, 'assets/icons'),
+    { offline, fetchBytes: (url) => request(url, { as: 'buffer', timeoutMs: 15_000 }) },
+  );
+  cache.report.push({
+    key: 'play.icons',
+    status: `${Object.keys(icons.files).length} of ${shown.length}${offline ? ' (on disk)' : ''}`,
+    error: icons.errors.join(' | ') || undefined,
+  });
+
   // Medium's profile page sits behind a bot challenge for GitHub's runners, so
   // the follower count stays a hand-kept number in profile.yml.
-  return { repos, contributions, packages, developerAppIds, apps, posts };
+  return { repos, contributions, packages, developerAppIds, apps, posts, iconFiles: icons.files };
 }
 
 export function render(cfg, live, today, root = ROOT) {
@@ -96,8 +111,8 @@ export function render(cfg, live, today, root = ROOT) {
   const fonts = join(root, 'assets/fonts');
   files['assets/banner-dark.svg'] = renderBanner(model, 'dark', fonts, 'wide');
   files['assets/banner-light.svg'] = renderBanner(model, 'light', fonts, 'wide');
-  files['assets/banner-dark-phone.svg'] = renderBanner(model, 'dark', fonts, 'tall');
-  files['assets/banner-light-phone.svg'] = renderBanner(model, 'light', fonts, 'tall');
+  // Phones get one file that carries both themes (see banner() in readme.mjs).
+  files['assets/banner-phone.svg'] = renderBanner(model, 'auto', fonts, 'tall');
   files['resume.json'] = renderResume(model);
   files['llms.txt'] = renderLlms(model);
   files['RECRUITERS.md'] = renderRecruiters(model);

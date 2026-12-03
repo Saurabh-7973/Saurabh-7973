@@ -17,7 +17,7 @@ test('a role dated in the future stays hidden until its first day', () => {
 test('the intro follows the current role and switches on joining day', () => {
   const cfg = config();
   const now = buildModel(cfg, live(), TODAY);
-  assert.match(now.intro, /By day I build \*\*Bigul\*\*/);
+  assert.match(now.intro, /For three years I've built \*\*Bigul\*\*/);
   assert.match(now.intro, /500K\+ installs/);
   const later = buildModel(cfg, live(), '2027-02-08');
   assert.match(later.intro, /PPFAS/);
@@ -25,6 +25,15 @@ test('the intro follows the current role and switches on joining day', () => {
   const bonanza = later.roles.find((r) => r.company === 'Bonanza Portfolio Ltd');
   assert.equal(bonanza.current, false);
   assert.equal(bonanza.period, 'Aug 2025 – Feb 2027');
+});
+
+test('side work is listed but never becomes the current job, and its placeholders fill', () => {
+  const gap = buildModel(config(), live(), '2027-02-06'); // Bonanza over, PPFAS not started
+  assert.notEqual(gap.current.company, 'saurabhupadhyay.in');
+  const side = buildModel(config(), live(), TODAY).roles.find((r) => r.side);
+  assert.ok(side, 'no side role');
+  assert.match(side.highlights[0], /^Shipped three Android apps .*\(Snapdrop, Sanatan Guide and Sahaj\)/);
+  assert.ok(side.highlights.every((h) => !h.includes('{{')));
 });
 
 test('banner tile switches to past tense once the linked role ends', () => {

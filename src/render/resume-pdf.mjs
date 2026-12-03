@@ -41,12 +41,13 @@ export function renderResumeHtml(m, fontsDir) {
 
   const stats = m.tiles.map((t) => `<span><b>${html(t.value)}</b> ${html(t.label)}</span>`).join('');
 
-  const roles = m.roles.map((r) => {
+  // resume: false keeps a role off the page; resume_highlights caps its bullets (one page).
+  const roles = m.roles.filter((r) => r.resume !== false).map((r) => {
     const app = m.workApps.find((w) => w.role === r.company);
     const appLine = app?.installs
       ? `<li class="metric">${html(app.name)} on Google Play: ${dots([`${app.installs} installs`, app.rating ? `${app.rating}★` : '', app.ratings ? `${app.ratings.toLocaleString('en-US')} ratings` : ''])}</li>`
       : '';
-    const items = (r.highlights ?? []).map((h) => `<li>${html(h)}</li>`).join('') + appLine;
+    const items = (r.highlights ?? []).slice(0, r.resume_highlights ?? undefined).map((h) => `<li>${html(h)}</li>`).join('') + appLine;
     return `<div class="role">
       <div class="row"><h3>${html(r.position)} <span>· ${html(r.company)}</span></h3><time>${html(r.period)}</time></div>
       ${r.summary && !(r.highlights ?? []).length ? `<p>${html(plain(r.summary))}</p>` : ''}

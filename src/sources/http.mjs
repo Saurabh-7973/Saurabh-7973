@@ -22,6 +22,7 @@ export async function request(url, { headers = {}, method = 'GET', body, timeout
         if (res.status < 500 && res.status !== 429) throw Object.assign(err, { final: true });
         throw err;
       }
+      if (as === 'buffer') return Buffer.from(await res.arrayBuffer());
       return as === 'json' ? await res.json() : await res.text();
     } catch (err) {
       lastError = err.name === 'AbortError' ? new Error(`${method} ${url} timed out after ${timeoutMs} ms`) : err;

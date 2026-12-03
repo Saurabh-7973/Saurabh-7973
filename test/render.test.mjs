@@ -34,13 +34,57 @@ test('README links are absolute https or repo-relative', () => {
 });
 
 test('banners are well-formed SVG with a title, in every variant', () => {
-  for (const f of ['banner-dark.svg', 'banner-light.svg', 'banner-dark-phone.svg', 'banner-light-phone.svg']) {
+  for (const f of ['banner-dark.svg', 'banner-light.svg', 'banner-phone.svg']) {
     const svg = files[`assets/${f}`];
     assert.equal(XMLValidator.validate(svg), true, `${f} is not valid XML`);
     assert.match(svg, /<title id="title">Saurabh Upadhyay/);
     assert.ok(svg.length < 150_000, `${f} is ${svg.length} bytes`);
     assert.doesNotMatch(svg, /NaN|undefined/);
+    const ids = [...svg.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]);
+    assert.equal(new Set(ids).size, ids.length, `${f} repeats an id`);
+    for (const [, ref] of svg.matchAll(/url\(#([^)]+)\)/g)) assert.ok(ids.includes(ref), `${f} points at missing #${ref}`);
   }
+  const phone = files['assets/banner-phone.svg'];
+  assert.match(phone, /<g class="l">/);
+  assert.match(phone, /<g class="d">/);
+  assert.match(phone, /@media \(prefers-color-scheme: dark\)\{\.d\{display:inline\}\.l\{display:none\}\}/);
+});
+
+test('no banner <source> mixes a width check with a colour scheme', () => {
+  // GitHub rewrites colour-scheme queries for signed-in users and drops the
+  // rest of the query, which once put the phone banner on desktops.
+  const sources = [...files['README.md'].matchAll(/<source media="([^"]+)"/g)].map((x) => x[1]);
+  assert.ok(sources.length >= 2);
+  for (const q of sources) assert.ok(!(/width/.test(q) && /prefers-color-scheme/.test(q)), `mixed query: ${q}`);
+  assert.equal(sources[0], '(max-width: 600px)', 'the width check has to come first');
+});
+
+test('app icons float with a width only, from the rounded icon files', () => {
+  const block = files['README.md'].split('<!-- profile:products -->')[1].split('<!-- /profile:products -->')[0];
+  const imgs = [...block.matchAll(/<img [^>]+>/g)].map((x) => x[0]);
+  assert.equal(imgs.length, 3);
+  for (const img of imgs) {
+    assert.match(img, /src="https:\/\/raw\.githubusercontent\.com\/Saurabh-7973\/Saurabh-7973\/main\/assets\/icons\/[\w.]+\.svg"/);
+    assert.match(img, /align="left" width="64"/);
+    assert.doesNotMatch(img, /height=/, 'a height brings back GitHub\'s grey placeholder strip');
+  }
+});
+
+test('an app without an icon file falls back to the Play image, still without a height', () => {
+  const l = live();
+  l.iconFiles = {};
+  const md = render(config(), l, TODAY, ROOT).files['README.md'];
+  const img = md.match(/<img src="https:\/\/play-lh[^>]+>/)[0];
+  assert.match(img, /=s128-rw"/);
+  assert.doesNotMatch(img, /height=/);
+});
+
+test('experience lists jobs first with their highlights as bullets, side work after', () => {
+  const block = files['README.md'].split('<!-- profile:experience -->')[1].split('<!-- /profile:experience -->')[0];
+  const heads = [...block.matchAll(/^\*\*([^*]+)\*\* · /gm)].map((x) => x[1]);
+  assert.deepEqual(heads, ['Flutter Developer', 'Junior Flutter Developer', 'Independent developer']);
+  assert.match(block, /^- Audited four trading modules/m);
+  assert.match(block, /Earlier: Mobile Developer Intern, Kanalytics/);
 });
 
 test('resume.json follows JSON Resume and carries the work history', () => {

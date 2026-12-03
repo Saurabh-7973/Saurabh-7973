@@ -1,14 +1,13 @@
 <!-- profile:banner -->
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark-phone.svg">
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light-phone.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark.svg">
   <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,861 GitHub contributions in the last 12 months.">
 </picture>
 <!-- /profile:banner -->
 
 <!-- profile:intro -->
-I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
+I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, Bonanza Portfolio's Flutter stock-trading app (500K+ installs on Google Play) — first on the vendor team, in-house since 2025: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
 [Website](https://saurabhupadhyay.in) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) · [Email](mailto:hello@saurabhupadhyay.in) · [Resume (PDF)](./resume.pdf) · [Google Play](https://play.google.com/store/apps/developer?id=Saurabh-7973) · [pub.dev](https://pub.dev/publishers/saurabhupadhyay.in/packages) · [Medium](https://medium.com/@Saurabh7973)
 <!-- /profile:intro -->
@@ -16,19 +15,19 @@ I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Port
 ### Apps I've shipped
 
 <!-- profile:products -->
-<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" height="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
+<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
 Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.<br>
 <sub>Android app + Figma plugin over a Socket.IO relay · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" height="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
+<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
 The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.<br>
 <sub>Offline SQLite; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" height="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
+<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
 Guided men's wellness training, unlocked once — no subscription, nothing on a server.<br>
 <sub>Play Billing + RevenueCat; data stays on the phone · Flutter · in_app_purchase · RevenueCat</sub>
 
@@ -62,11 +61,29 @@ Worth reading in the code:
 
 <!-- profile:experience -->
 **Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) · Aug 2025 – now<br>
-Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.<br>
+In-house on Bigul, Bonanza's stock-trading app, after two years building it from the vendor side.<br>
 <sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
 
+- Order entry for equity, F&O, currency and commodity — order pad with inline validation, order book, positions and price alerts
+- Audited four trading modules against BA specs and sprint plans (106 sections) and traced a cluster of blocked alert features to one missing backend integration
+- Fixed the F&O bracket-order stop-loss spread (safer defaults, 5% stop-loss and 8% target) and USDINR currency-derivative order bugs
+- Option chain with Greeks through the optiongreek SDK
+- Moved the app to a dark-first design-token system
+- Now on Bonanza's new in-house investing app, in Flutter
+
 **Junior Flutter Developer** · Intellect Software Solutions · Sep 2023 – Jul 2025<br>
-Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
+Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
+
+- Built trading flows for Bigul, Bonanza Portfolio's app (now 500K+ installs)
+- Worked on a second broker's trading app in Flutter
+- Bonanza hired me in-house in August 2025
+
+**Independent developer** · [saurabhupadhyay.in](https://saurabhupadhyay.in) · Apr 2024 – now<br>
+My own products, alongside the day job: design, code, release and support.
+
+- Shipped three Android apps to Google Play solo (Snapdrop, Sanatan Guide and Sahaj), through closed testing, policy reviews and releases
+- Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
+- Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
 
 <sub>Earlier: Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)</sub>
 <!-- /profile:experience -->

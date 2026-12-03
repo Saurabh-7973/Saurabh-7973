@@ -19,10 +19,13 @@ export function buildModel(cfg, live, today) {
     apps: live.apps ?? {},
     developerAppIds: live.developerAppIds ?? null,
     posts: live.posts ?? [],
+    iconFiles: live.iconFiles ?? {},
   };
 
   const roles = buildRoles(cfg.experience, today);
-  const current = roles.find((r) => r.current) ?? roles[0] ?? null;
+  // Side work (side: true) never counts as the current job.
+  const jobs = roles.filter((r) => !r.side);
+  const current = jobs.find((r) => r.current) ?? jobs[0] ?? roles[0] ?? null;
 
   const { apps, upcoming } = buildApps(cfg.play, L, today);
   const workApps = buildWorkApps(roles, L.apps);
@@ -39,6 +42,7 @@ export function buildModel(cfg, live, today) {
     packages_words: numberWords(packages.length),
     packages_noun: packages.length === 1 ? 'package' : 'packages',
     products: String(apps.length + packages.length),
+    app_names: listWords(apps.map((a) => a.short)),
     followers: writing.followers ? formatInt(writing.followers) : '',
     posts: writing.posts ? String(writing.posts) : '',
     contributions: contributions ? formatInt(contributions.total) : '',
@@ -52,6 +56,13 @@ export function buildModel(cfg, live, today) {
     .replace(/\s{2,}/g, ' ')
     .trim();
   const fillStrict = (s) => fillVars(s, vars, allApps);
+
+  // Role summaries and highlights take the same placeholders as the intro.
+  const shownRoles = roles.map((r) => ({
+    ...r,
+    summary: r.summary ? fill(squash(r.summary)) : '',
+    highlights: (r.highlights ?? []).map((h) => fill(squash(h))).filter(Boolean),
+  }));
 
   const intro = [current?.intro ? fill(squash(current.intro)) : '', cfg.intro_tail ? fill(squash(cfg.intro_tail)) : '']
     .filter(Boolean)
@@ -76,8 +87,8 @@ export function buildModel(cfg, live, today) {
     todayLabel: longDay(today),
     person: { ...cfg.person, links: (cfg.person.links ?? []) },
     availability: { status: cfg.availability.status, text: squash(availability) },
-    roles: roles.filter((r) => r.visible),
-    current,
+    roles: shownRoles.filter((r) => r.visible),
+    current: shownRoles.find((r) => r.company === current?.company) ?? current,
     intro,
     apps,
     upcoming,
@@ -113,7 +124,7 @@ export function buildRoles(experience = [], today) {
 
 // ── apps ─────────────────────────────────────────────────────────────────────
 
-function appView(entry, live, play) {
+function appView(entry, live, play, iconFile = '') {
   const installsShown = live && installFloor(live.installs, live.minInstalls) >= (play.show_installs_from ?? 0);
   const ratingShown = live && live.score && (live.ratings ?? 0) >= (play.show_rating_from_reviews ?? 0);
   return {
@@ -129,6 +140,7 @@ function appView(entry, live, play) {
     site: entry.site ?? '',
     url: `https://play.google.com/store/apps/details?id=${entry.id}`,
     icon: live?.icon ?? '',
+    iconFile,
     installs: live ? compactInstalls(live.installs, live.minInstalls) : '',
     installsShown: Boolean(installsShown),
     rating: ratingShown ? live.score.toFixed(1) : '',
@@ -150,19 +162,19 @@ export function buildApps(play = {}, L, today) {
   for (const entry of listed) {
     // A listed app that has vanished from the developer page (unpublished) drops out.
     if (devIds && !devIds.includes(entry.id) && !L.apps[entry.id]) continue;
-    apps.push(appView(entry, L.apps[entry.id], play));
+    apps.push(appView(entry, L.apps[entry.id], play, L.iconFiles[entry.id]));
   }
   // Upcoming apps that went live move up on their own.
   const upcoming = [];
   for (const u of upcomingCfg) {
-    if (isLive(u.id)) apps.push(appView({ ...u, tagline: u.tagline }, L.apps[u.id], play));
+    if (isLive(u.id)) apps.push(appView({ ...u, tagline: u.tagline }, L.apps[u.id], play, L.iconFiles[u.id]));
     else upcoming.push({ ...u, tagline: squash(u.tagline ?? '') });
   }
   // Anything else on the developer page that profile.yml doesn't know yet.
   for (const id of devIds ?? []) {
     if (apps.some((a) => a.id === id)) continue;
     if (upcomingCfg.some((u) => u.id === id)) continue;
-    apps.push(appView({ id, auto: true }, L.apps[id], play));
+    apps.push(appView({ id, auto: true }, L.apps[id], play, L.iconFiles[id]));
   }
   return { apps, upcoming };
 }
@@ -368,4 +380,10 @@ export function fillVars(text, vars, apps) {
     }
     return vars[key] !== undefined && vars[key] !== '' ? vars[key] : whole;
   });
+}
+
+/** ['a', 'b', 'c'] -> "a, b and c" */
+export function listWords(items) {
+  const xs = items.filter(Boolean);
+  return xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}` : (xs[0] ?? '');
 }

@@ -4,6 +4,9 @@
 import { plain, squash, dots } from '../lib/text.mjs';
 import { monthYear, longDay } from '../lib/dates.mjs';
 
+// Jobs newest first, then side work (side: true), as on the README.
+const jobsFirst = (roles) => [...roles.filter((r) => !r.side), ...roles.filter((r) => r.side)];
+
 const RAW = (user) => `https://raw.githubusercontent.com/${user}/${user}/main`;
 
 // ── resume.json (JSON Resume 1.0.0) ─────────────────────────────────────────
@@ -110,7 +113,7 @@ export function renderLlms(m) {
   if (m.availability.text) out.push(`Availability: ${m.availability.text}`, '');
 
   out.push('## Experience', '');
-  for (const r of m.roles) {
+  for (const r of jobsFirst(m.roles)) {
     const app = m.workApps.find((w) => w.role === r.company);
     const appBit = app?.installs ? ` ${app.name} has ${app.installs} installs on Google Play${app.rating ? ` (${app.rating}★)` : ''}.` : '';
     const summary = plain(r.summary ?? '');
@@ -177,7 +180,7 @@ export function renderRecruiters(m) {
   lines.push(`| **Contact** | [${p.email}](mailto:${p.email}) · [LinkedIn](${p.links.find((l) => l.label === 'LinkedIn')?.url ?? ''}) · [${p.website.replace('https://', '')}](${p.website}) |`);
   lines.push('');
   lines.push('## Experience', '');
-  for (const r of m.roles) {
+  for (const r of jobsFirst(m.roles)) {
     lines.push(`**${r.position}** · ${r.company} · ${r.period}${r.location ? ` · ${r.location}` : ''}  `);
     lines.push(`${plain(r.summary ?? '')}`);
     for (const h of r.highlights ?? []) lines.push(`- ${h}`);

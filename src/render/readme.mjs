@@ -23,14 +23,21 @@ export function renderBlocks(model) {
   };
 }
 
+// Absolute URLs: GitHub rewrites relative <img src> but not every srcset.
+const assetBase = (m) => `https://raw.githubusercontent.com/${m.person.github}/${m.person.github}/main/assets`;
+
 function banner(m) {
-  // Absolute URLs: GitHub rewrites relative <img src> but not every srcset.
-  const base = `https://raw.githubusercontent.com/${m.person.github}/${m.person.github}/main/assets`;
+  const base = assetBase(m);
   const alt = html(bannerAlt(m));
+  // For signed-in viewers GitHub swaps any media query that mentions
+  // prefers-color-scheme for one that matches their GitHub theme, dropping
+  // whatever else it said. "(max-width: 600px) and (prefers-color-scheme:
+  // dark)" turns into "always" for dark-theme users, and they get the phone
+  // banner on a desktop. So the width check stays on its own, and the phone
+  // file switches theme inside itself.
   return [
     '<picture>',
-    `  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="${base}/banner-dark-phone.svg">`,
-    `  <source media="(max-width: 600px)" srcset="${base}/banner-light-phone.svg">`,
+    `  <source media="(max-width: 600px)" srcset="${base}/banner-phone.svg">`,
     `  <source media="(prefers-color-scheme: dark)" srcset="${base}/banner-dark.svg">`,
     `  <img src="${base}/banner-light.svg" width="100%" alt="${alt}">`,
     '</picture>',
@@ -48,8 +55,11 @@ function intro(m) {
 function products(m) {
   if (!m.apps.length) return '_Apps load here from Google Play._';
   const blocks = m.apps.map((a) => {
-    const icon = a.icon
-      ? `<a href="${a.url}"><img src="${sized(a.icon, 128)}" align="left" width="64" height="64" alt="${html(a.short)} icon"></a> `
+    // Width only, never height: with both, GitHub paints a grey box behind the
+    // image, and align="left" pads it 20px to the right, which shows as a strip.
+    const src = a.iconFile ? `${assetBase(m)}/icons/${a.iconFile}` : sized(a.icon, 128);
+    const icon = src
+      ? `<a href="${a.url}"><img src="${src}" align="left" width="64" alt="${html(a.short)} icon"></a> `
       : '';
     const signals = dots([
       a.installsShown && a.installs ? `**${a.installs} installs**` : '',
@@ -120,15 +130,19 @@ function code(m) {
 }
 
 function experience(m) {
-  const full = m.roles.filter((r) => (r.summary ?? '').trim());
-  const brief = m.roles.filter((r) => !(r.summary ?? '').trim());
+  const hasText = (r) => Boolean((r.summary ?? '').trim() || (r.highlights ?? []).length);
+  // Jobs first, newest first; side work after them; roles with nothing written go on one line.
+  const full = [...m.roles.filter((r) => hasText(r) && !r.side), ...m.roles.filter((r) => hasText(r) && r.side)];
+  const brief = m.roles.filter((r) => !hasText(r));
   const blocks = full.map((r) => {
     const company = r.url ? `[${md(r.company)}](${r.url})` : md(r.company);
     const app = m.workApps.find((w) => w.role === r.company);
     const appLine = app && app.installs
-      ? `<br>\n<sub>[${md(app.name)}](${app.url}) on Google Play — ${dots([`${app.installs} installs`, app.rating ? `★ ${app.rating}` : '', app.ratings ? `${compact(app.ratings)} ratings` : ''])}</sub>`
+      ? `<sub>[${md(app.name)}](${app.url}) on Google Play — ${dots([`${app.installs} installs`, app.rating ? `★ ${app.rating}` : '', app.ratings ? `${compact(app.ratings)} ratings` : ''])}</sub>`
       : '';
-    return `**${md(r.position)}** · ${company} · ${r.period}<br>\n${md(plain(r.summary))}${appLine}`;
+    const head = [`**${md(r.position)}** · ${company} · ${r.period}`, r.summary ? md(plain(r.summary)) : '', appLine].filter(Boolean).join('<br>\n');
+    const bullets = (r.highlights ?? []).map((h) => `- ${md(h)}`);
+    return bullets.length ? `${head}\n\n${bullets.join('\n')}` : head;
   });
   if (brief.length) {
     blocks.push(`<sub>Earlier: ${brief.map((r) => `${md(r.position)}, ${md(r.company)} (${r.period})`).join(' · ')}</sub>`);

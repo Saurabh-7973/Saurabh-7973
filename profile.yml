@@ -2,8 +2,8 @@
 #  profile.yml — the one file to edit.
 #
 #  Everything on github.com/Saurabh-7973 is built from this file plus live data:
-#  README.md (the marked blocks), assets/banner-*.svg, resume.json, llms.txt and
-#  RECRUITERS.md. The "Refresh profile" workflow rebuilds them every morning and
+#  README.md (the marked blocks), assets/banner-*.svg, assets/icons/, resume.json,
+#  resume.pdf, llms.txt and RECRUITERS.md. The "Refresh profile" workflow rebuilds them every morning and
 #  whenever this file changes. Never hand-edit the generated files' marked blocks.
 #
 #  Live data, fetched on every run (last good values are kept in data/cache.json):
@@ -88,18 +88,23 @@ experience:
     start: 2025-08
     end: 2027-02-05
     summary: >-
-      Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O,
-      currency and commodity, the order book, positions, alerts and option-chain Greeks.
+      In-house on Bigul, Bonanza's stock-trading app, after two years building it
+      from the vendor side.
+    # Most important first: resume.pdf shows the first resume_highlights of them.
+    resume_highlights: 4
     highlights:
-      - Order pad for equity, F&O, currency and commodity, with inline validation
-      - Order book, position book and price alerts
+      - Order entry for equity, F&O, currency and commodity — order pad with inline validation, order book, positions and price alerts
+      - Audited four trading modules against BA specs and sprint plans (106 sections) and traced a cluster of blocked alert features to one missing backend integration
+      - Fixed the F&O bracket-order stop-loss spread (safer defaults, 5% stop-loss and 8% target) and USDINR currency-derivative order bugs
       - Option chain with Greeks through the optiongreek SDK
-      - Migrated the app to a dark-first design-token system
+      - Moved the app to a dark-first design-token system
+      - Now on Bonanza's new in-house investing app, in Flutter
     intro: >-
-      I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza
-      Portfolio's stock-trading app ({{installs:com.bigul.invest}} installs on Google
-      Play), in Flutter: order entry for equity, F&O, currency and commodity,
-      positions, alerts and option-chain Greeks.
+      I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**,
+      Bonanza Portfolio's Flutter stock-trading app ({{installs:com.bigul.invest}}
+      installs on Google Play) — first on the vendor team, in-house since 2025: order
+      entry for equity, F&O, currency and commodity, positions, alerts and
+      option-chain Greeks.
 
   - company: Intellect Software Solutions
     position: Junior Flutter Developer
@@ -107,12 +112,25 @@ experience:
     start: 2023-09
     end: 2025-07
     summary: >-
-      Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second
-      broker's trading app. Bonanza then hired me in-house.
+      Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
     highlights:
-      - Built Bigul's trading flows for Bonanza Portfolio as part of the vendor team
+      - Built trading flows for Bigul, Bonanza Portfolio's app (now {{installs:com.bigul.invest}} installs)
       - Worked on a second broker's trading app in Flutter
-      - Bonanza then hired me in-house
+      - Bonanza hired me in-house in August 2025
+
+  # Side work, listed after the jobs. Products themselves are under play/pubdev.
+  - company: saurabhupadhyay.in
+    position: Independent developer
+    url: https://saurabhupadhyay.in
+    start: 2024-04
+    side: true
+    resume: false                        # resume.pdf lists the products themselves
+    summary: >-
+      My own products, alongside the day job: design, code, release and support.
+    highlights:
+      - Shipped {{apps_words}} Android {{apps_noun}} to Google Play solo ({{app_names}}), through closed testing, policy reviews and releases
+      - Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
+      - Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
 
   - company: Kanalytics
     position: Mobile Developer Intern

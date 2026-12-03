@@ -6,7 +6,7 @@ Everything on [github.com/Saurabh-7973](https://github.com/Saurabh-7973) is buil
 
 | When this happens | The profile does this, with no edit |
 |:--|:--|
-| A new app of mine goes live on Google Play | It appears under **Apps I've shipped** (with Play's own description until I add a tagline), the banner's "products shipped" number goes up, and the intro says "four Android apps" |
+| A new app of mine goes live on Google Play | It appears under **Apps I've shipped** with its icon (rounded into `assets/icons/`) and Play's own description until I add a tagline, the banner's "products shipped" number goes up, and the intro says "four Android apps" |
 | An app listed under **Next up** goes live | It moves up into the shipped list |
 | I ship an app update | A line lands in the **Shipping log** |
 | Installs cross a Play bucket (1K+ → 5K+) or ratings come in | The numbers change; install counts under 1,000 stay hidden |
