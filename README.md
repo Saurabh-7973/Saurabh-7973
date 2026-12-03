@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,857 GitHub contributions in the last 12 months.">
+  <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,858 GitHub contributions in the last 12 months.">
 </picture>
 <!-- /profile:banner -->
 

@@ -1,7 +1,7 @@
 {
   "github.contributions": {
     "value": {
-      "total": 1857,
+      "total": 1858,
       "days": [
         [
           "2025-11-30",
@@ -1477,11 +1477,11 @@
         ],
         [
           "2026-12-03",
-          0
+          1
         ]
       ]
     },
-    "fetchedAt": "2026-12-03T01:14:52.436Z"
+    "fetchedAt": "2026-12-03T01:16:48.225Z"
   },
   "github.repos": {
     "value": [
@@ -1497,7 +1497,7 @@
         "fork": false,
         "archived": false,
         "createdAt": "2024-05-13T04:32:37Z",
-        "pushedAt": "2026-12-03T01:14:39Z",
+        "pushedAt": "2026-12-03T01:16:35Z",
         "license": ""
       },
       {
@@ -1768,7 +1768,7 @@
         "license": ""
       }
     ],
-    "fetchedAt": "2026-12-03T01:14:51.945Z"
+    "fetchedAt": "2026-12-03T01:16:47.720Z"
   },
   "play.apps": {
     "value": {
@@ -1785,7 +1785,7 @@
         "version": "1.0.4",
         "genre": "Tools",
         "icon": "https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI",
-        "url": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in",
+        "url": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app",
         "developer": "Saurabh-7973"
       },
       "com.Saurabh7973.sanatan_guide": {
@@ -1801,7 +1801,7 @@
         "version": "1.0.0",
         "genre": "Books & Reference",
         "icon": "https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg",
-        "url": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in",
+        "url": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide",
         "developer": "Saurabh-7973"
       },
       "com.saurabh7973.sahaj": {
@@ -1817,7 +1817,7 @@
         "version": "1.0.9",
         "genre": "Health & Fitness",
         "icon": "https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix",
-        "url": "https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in",
+        "url": "https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj",
         "developer": "Saurabh-7973"
       },
       "com.bigul.invest": {
@@ -1833,11 +1833,11 @@
         "version": "1.2.27",
         "genre": "Finance",
         "icon": "https://play-lh.googleusercontent.com/9PVGrfmhIgLXed-6QDaxj9ZKk2DYlBPG1NDKyHtG2NvRrqefwBgc4E4pgLe-dTuzhL_lR_WA9H5cSC4SIoez",
-        "url": "https://play.google.com/store/apps/details?id=com.bigul.invest&hl=en&gl=in",
+        "url": "https://play.google.com/store/apps/details?id=com.bigul.invest",
         "developer": "Bigul Inc."
       }
     },
-    "fetchedAt": "2026-12-03T01:14:54.936Z"
+    "fetchedAt": "2026-12-03T01:16:49.236Z"
   },
   "play.developer": {
     "value": [
@@ -1845,7 +1845,7 @@
       "com.Saurabh7973.sanatan_guide",
       "in.getsnapdrop.app"
     ],
-    "fetchedAt": "2026-12-03T01:14:52.944Z"
+    "fetchedAt": "2026-12-03T01:16:48.714Z"
   },
   "pubdev.packages": {
     "value": [
@@ -1919,7 +1919,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-03T01:14:52.738Z"
+    "fetchedAt": "2026-12-03T01:16:48.474Z"
   },
   "writing.posts": {
     "value": [
@@ -2044,6 +2044,6 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-03T01:14:55.708Z"
+    "fetchedAt": "2026-12-03T01:16:49.579Z"
   }
 }
