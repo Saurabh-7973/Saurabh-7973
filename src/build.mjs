@@ -20,7 +20,7 @@ import { replaceBlocks } from './lib/markers.mjs';
 import { fetchRepos, fetchContributions } from './sources/github.mjs';
 import { fetchPublisher } from './sources/pubdev.mjs';
 import { fetchApps, fetchDeveloperAppIds } from './sources/play.mjs';
-import { fetchFeed, fetchMediumFollowers } from './sources/feed.mjs';
+import { fetchFeed } from './sources/feed.mjs';
 import { renderBlocks } from './render/readme.mjs';
 import { renderBanner } from './render/banner.mjs';
 import { renderResume, renderLlms, renderRecruiters } from './render/documents.mjs';
@@ -82,11 +82,9 @@ export async function collect(cfg, cache, { offline }) {
     })
     : [];
 
-  const mediumFollowers = cfg.writing?.profile
-    ? await cache.use('writing.followers', () => fetchMediumFollowers(cfg.writing.profile), { offline })
-    : undefined;
-
-  return { repos, contributions, packages, developerAppIds, apps, posts, mediumFollowers };
+  // Medium's profile page sits behind a bot challenge for GitHub's runners, so
+  // the follower count stays a hand-kept number in profile.yml.
+  return { repos, contributions, packages, developerAppIds, apps, posts };
 }
 
 export function render(cfg, live, today, root = ROOT) {

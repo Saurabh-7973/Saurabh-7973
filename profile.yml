@@ -229,7 +229,7 @@ writing:
   feed: https://medium.com/feed/@Saurabh7973
   profile: https://medium.com/@Saurabh7973
   all: https://saurabhupadhyay.in/writing
-  followers: 241            # fallback; the build reads the live count from Medium
+  followers: 241            # update by hand now and then (Medium blocks automated reads)
   posts: 19
   latest_count: 3
   # Only posts tagged with at least one of these topics show up (Medium tags,
