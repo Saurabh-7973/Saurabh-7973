@@ -34,9 +34,9 @@ Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second brok
 
 ## Proof of work
 
-- **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. 1K+ installs · 7 languages
-- **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. live on Google Play · 32 texts · 133,613 verses
-- **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — Guided men's wellness training, unlocked once — no subscription, nothing on a server. live on Google Play · in-app purchase
+- **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in)** — Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. 1K+ installs · 7 languages
+- **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in)** — The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. live on Google Play · 32 texts · 133,613 verses
+- **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in)** — Guided men's wellness training, unlocked once — no subscription, nothing on a server. live on Google Play · in-app purchase
 - **[guidester](https://pub.dev/packages/guidester)** — In-app tester feedback for Flutter, self-hosted. v0.6.1 · 140/160 pub points
 - **[Mutual Fund Explorer](https://github.com/Saurabh-7973/mutual-fund-explorer)** — Indian mutual funds on mfapi.in — XIRR, SIP detection, exact decimal money maths, LTTB chart downsampling and 289 tests. AI_CONTEXT.md shows where I overrode the AI.
 - **[Snapdrop](https://github.com/Saurabh-7973/snapdrop)** — A production app — Socket.IO pairing with a Figma plugin, seven locales, and the move to Android's Photo Picker after a Play policy review.

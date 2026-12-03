@@ -16,9 +16,9 @@ Availability: Not looking right now, but always glad to talk about mobile engine
 
 ## Apps on Google Play (sole developer)
 
-- [Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app): Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. (1K+ installs; 7 languages) Android app + Figma plugin over a Socket.IO relay. Built with Flutter, Socket.IO, Node.js, Firebase. Source: https://github.com/Saurabh-7973/snapdrop
-- [Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide): The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. (32 texts; 133,613 verses) Offline SQLite; Gemini Q&A behind a circuit breaker. Built with Flutter, Riverpod, Drift, Gemini API. Source: https://github.com/Saurabh-7973/sanatan_guide
-- [Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj): Guided men's wellness training, unlocked once — no subscription, nothing on a server. (in-app purchase) Play Billing + RevenueCat; data stays on the phone. Built with Flutter, in_app_purchase, RevenueCat.
+- [Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in): Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. (1K+ installs; 7 languages) Android app + Figma plugin over a Socket.IO relay. Built with Flutter, Socket.IO, Node.js, Firebase. Source: https://github.com/Saurabh-7973/snapdrop
+- [Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in): The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. (32 texts; 133,613 verses) Offline SQLite; Gemini Q&A behind a circuit breaker. Built with Flutter, Riverpod, Drift, Gemini API. Source: https://github.com/Saurabh-7973/sanatan_guide
+- [Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in): Guided men's wellness training, unlocked once — no subscription, nothing on a server. (in-app purchase) Play Billing + RevenueCat; data stays on the phone. Built with Flutter, in_app_purchase, RevenueCat.
 - Dhara Kosh (in closed testing): IPC→BNS converter and the new criminal-law bare acts, offline, in English and Hindi. https://saurabhupadhyay.in/dhara-kosh
 - QSO Ready (testing next): US ham-radio licence prep with a Koch-method Morse trainer. https://saurabhupadhyay.in/qso-ready
 

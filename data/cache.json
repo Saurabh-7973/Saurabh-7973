@@ -1,7 +1,7 @@
 {
   "github.contributions": {
     "value": {
-      "total": 1856,
+      "total": 1857,
       "days": [
         [
           "2025-11-30",
@@ -1473,51 +1473,57 @@
         ],
         [
           "2026-12-02",
-          1
+          2
+        ],
+        [
+          "2026-12-03",
+          0
         ]
       ]
     },
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:52.436Z"
   },
   "github.repos": {
     "value": [
       {
-        "name": "saurabhupadhyay.in",
-        "description": "Source of saurabhupadhyay.in: plain HTML and CSS, no JavaScript, with Lighthouse, axe and link checks in CI. Served by Cloudflare.",
-        "url": "https://github.com/Saurabh-7973/saurabhupadhyay.in",
-        "homepage": "",
-        "language": "HTML",
-        "stars": 0,
-        "forks": 0,
-        "topics": [
-          "css",
-          "html",
-          "portfolio",
-          "accessibility",
-          "personal-website",
-          "static-site",
-          "lighthouse"
-        ],
-        "fork": false,
-        "archived": false,
-        "createdAt": null,
-        "pushedAt": "2026-11-15T15:49:52Z",
-        "license": "MIT"
-      },
-      {
         "name": "Saurabh-7973",
         "description": "Profile README, resume.json and recruiter brief for Saurabh Upadhyay, Flutter developer in Mumbai.",
         "url": "https://github.com/Saurabh-7973/Saurabh-7973",
-        "homepage": "",
-        "language": "",
+        "homepage": "https://saurabhupadhyay.in",
+        "language": "JavaScript",
         "stars": 0,
         "forks": 0,
         "topics": [],
         "fork": false,
         "archived": false,
-        "createdAt": null,
-        "pushedAt": "2026-11-02T08:41:55Z",
+        "createdAt": "2024-05-13T04:32:37Z",
+        "pushedAt": "2026-12-03T01:14:39Z",
         "license": ""
+      },
+      {
+        "name": "saurabhupadhyay.in",
+        "description": "Source of saurabhupadhyay.in: plain HTML and CSS, no JavaScript, with Lighthouse, axe and link checks in CI. Served by Cloudflare.",
+        "url": "https://github.com/Saurabh-7973/saurabhupadhyay.in",
+        "homepage": "https://saurabhupadhyay.in",
+        "language": "HTML",
+        "stars": 0,
+        "forks": 0,
+        "topics": [
+          "accessibility",
+          "axe-core",
+          "cloudflare-workers",
+          "css",
+          "html",
+          "lighthouse",
+          "personal-website",
+          "portfolio",
+          "static-site"
+        ],
+        "fork": false,
+        "archived": false,
+        "createdAt": "2026-09-28T17:14:40Z",
+        "pushedAt": "2026-11-15T15:49:52Z",
+        "license": "MIT"
       },
       {
         "name": "criminallaws-content",
@@ -1530,7 +1536,7 @@
         "topics": [],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-10-29T05:44:57Z",
         "pushedAt": "2026-10-29T05:45:03Z",
         "license": ""
       },
@@ -1538,22 +1544,27 @@
         "name": "sanatan_guide",
         "description": "Sanatan Guide: offline Android reader for the Bhagavad Gita, the Vedas and the Upanishads. 32 texts, 133,613 verses. Flutter, Riverpod, Drift.",
         "url": "https://github.com/Saurabh-7973/sanatan_guide",
-        "homepage": "",
+        "homepage": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide",
         "language": "HTML",
         "stars": 0,
         "forks": 0,
         "topics": [
           "android",
+          "bhagavad-gita",
           "dart",
-          "offline-first",
-          "sqlite",
-          "flutter",
           "drift",
-          "sanskrit"
+          "flutter",
+          "offline-first",
+          "riverpod",
+          "sanskrit",
+          "scripture-reader",
+          "sqlite",
+          "upanishads",
+          "vedas"
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-05-28T16:49:58Z",
         "pushedAt": "2026-10-24T16:32:53Z",
         "license": ""
       },
@@ -1561,22 +1572,26 @@
         "name": "snapdrop",
         "description": "Snapdrop: Phone to Figma. Android app and Figma plugin: scan the plugin's QR code and send up to ten photos from your phone straight into Figma. Flutter, Socket.IO, Firebase.",
         "url": "https://github.com/Saurabh-7973/snapdrop",
-        "homepage": "",
+        "homepage": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app",
         "language": "Dart",
         "stars": 2,
         "forks": 0,
         "topics": [
           "android",
           "dart",
+          "design-tools",
+          "figma",
+          "figma-plugin",
           "firebase",
+          "flutter",
+          "image-transfer",
           "localization",
-          "socket-io",
           "qr-code",
-          "flutter"
+          "socket-io"
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2024-04-28T03:37:17Z",
         "pushedAt": "2026-10-24T16:31:08Z",
         "license": ""
       },
@@ -1584,22 +1599,25 @@
         "name": "guidester",
         "description": "In-app tester feedback for Flutter, self-hosted: tap anywhere, type, and it lands on your dashboard with a screenshot, screen name and device context.",
         "url": "https://github.com/Saurabh-7973/guidester",
-        "homepage": "",
+        "homepage": "https://pub.dev/packages/guidester",
         "language": "Dart",
         "stars": 0,
         "forks": 0,
         "topics": [
+          "beta-testing",
+          "bug-report",
           "dart",
-          "qa",
           "feedback",
-          "self-hosted",
-          "user-feedback",
           "flutter",
-          "beta-testing"
+          "flutter-package",
+          "qa",
+          "self-hosted",
+          "supabase",
+          "user-feedback"
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-09-27T07:28:25Z",
         "pushedAt": "2026-10-24T09:05:47Z",
         "license": "MIT"
       },
@@ -1607,22 +1625,26 @@
         "name": "mutual-fund-explorer",
         "description": "Mutual Fund Explorer: search Indian mutual funds, NAV history, watchlist and holdings with exact returns. Expo SDK 57, TypeScript.",
         "url": "https://github.com/Saurabh-7973/mutual-fund-explorer",
-        "homepage": "",
+        "homepage": "https://saurabhupadhyay.in",
         "language": "TypeScript",
         "stars": 0,
         "forks": 0,
         "topics": [
-          "typescript",
-          "react-native",
+          "expo",
+          "expo-router",
           "fintech",
           "india",
+          "mfapi",
           "mutual-funds",
-          "expo",
-          "xirr"
+          "react-native",
+          "tanstack-query",
+          "typescript",
+          "xirr",
+          "zustand"
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-10-12T07:50:01Z",
         "pushedAt": "2026-10-12T07:50:15Z",
         "license": ""
       },
@@ -1630,7 +1652,7 @@
         "name": "sahaj-legal",
         "description": "Privacy policy and terms for the Sahaj Android app on Google Play, served with GitHub Pages.",
         "url": "https://github.com/Saurabh-7973/sahaj-legal",
-        "homepage": "",
+        "homepage": "https://saurabh-7973.github.io/sahaj-legal/",
         "language": "",
         "stars": 0,
         "forks": 0,
@@ -1641,7 +1663,7 @@
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-08-22T13:23:38Z",
         "pushedAt": "2026-10-06T04:08:31Z",
         "license": ""
       },
@@ -1649,7 +1671,7 @@
         "name": "snapdrop-privacy",
         "description": "Privacy policy for Snapdrop: Phone to Figma on Google Play, served with GitHub Pages.",
         "url": "https://github.com/Saurabh-7973/snapdrop-privacy",
-        "homepage": "",
+        "homepage": "https://saurabh-7973.github.io/snapdrop-privacy/",
         "language": "HTML",
         "stars": 0,
         "forks": 0,
@@ -1659,7 +1681,7 @@
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-06-27T00:22:19Z",
         "pushedAt": "2026-06-27T03:23:38Z",
         "license": ""
       },
@@ -1674,7 +1696,7 @@
         "topics": [],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-05-01T05:19:56Z",
         "pushedAt": "2026-05-15T03:38:39Z",
         "license": ""
       },
@@ -1688,15 +1710,15 @@
         "forks": 0,
         "topics": [
           "dart",
-          "mvp",
-          "flutter",
           "feature-first",
+          "flutter",
           "go-router",
+          "mvp",
           "riverpod"
         ],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-04-25T06:29:28Z",
         "pushedAt": "2026-05-07T14:46:21Z",
         "license": ""
       },
@@ -1705,13 +1727,13 @@
         "description": "The code base behind the [Former] UnsecuredAPIKeys.com",
         "url": "https://github.com/Saurabh-7973/UnsecuredAPIKeys.Lite",
         "homepage": "",
-        "language": "C#",
+        "language": "",
         "stars": 0,
         "forks": 0,
         "topics": [],
         "fork": true,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2026-04-27T16:37:09Z",
         "pushedAt": "2025-12-09T19:17:35Z",
         "license": ""
       },
@@ -1726,7 +1748,7 @@
         "topics": [],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2024-07-05T16:45:24Z",
         "pushedAt": "2024-07-05T17:06:39Z",
         "license": ""
       },
@@ -1741,81 +1763,81 @@
         "topics": [],
         "fork": false,
         "archived": false,
-        "createdAt": null,
+        "createdAt": "2024-06-10T17:54:08Z",
         "pushedAt": "2024-06-14T18:21:58Z",
         "license": ""
       }
     ],
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:51.945Z"
   },
   "play.apps": {
     "value": {
       "in.getsnapdrop.app": {
         "id": "in.getsnapdrop.app",
         "title": "Snapdrop: Phone to Figma",
-        "summary": "",
+        "summary": "Send phone photos straight into Figma. Scan a QR, pick images, done.",
         "installs": "1,000+",
         "minInstalls": 1000,
         "score": null,
         "ratings": null,
         "updated": "2026-10-05",
-        "released": "",
-        "version": "",
-        "genre": "",
+        "released": "Aug 5, 2026",
+        "version": "1.0.4",
+        "genre": "Tools",
         "icon": "https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI",
-        "url": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app",
-        "developer": ""
+        "url": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in",
+        "developer": "Saurabh-7973"
       },
       "com.Saurabh7973.sanatan_guide": {
         "id": "com.Saurabh7973.sanatan_guide",
         "title": "Sanatan Guide: Gita & Vedas",
-        "summary": "",
+        "summary": "Bhagavad Gita, Vedas &amp; Upanishads in Sanskrit + English. Daily verse, offline.",
         "installs": "100+",
         "minInstalls": 100,
         "score": null,
         "ratings": null,
         "updated": "2026-06-21",
-        "released": "",
-        "version": "",
-        "genre": "",
+        "released": "Jun 21, 2026",
+        "version": "1.0.0",
+        "genre": "Books & Reference",
         "icon": "https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg",
-        "url": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide",
-        "developer": ""
+        "url": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in",
+        "developer": "Saurabh-7973"
       },
       "com.saurabh7973.sahaj": {
         "id": "com.saurabh7973.sahaj",
         "title": "Sahaj: Kegel Exercises for Men",
-        "summary": "",
+        "summary": "Private daily pelvic floor training for men. One-time unlock, no subscription.",
         "installs": "100+",
         "minInstalls": 100,
         "score": null,
         "ratings": null,
         "updated": "2026-10-06",
-        "released": "",
-        "version": "",
-        "genre": "",
+        "released": "Oct 5, 2026",
+        "version": "1.0.9",
+        "genre": "Health & Fitness",
         "icon": "https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix",
-        "url": "https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj",
-        "developer": ""
+        "url": "https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in",
+        "developer": "Saurabh-7973"
       },
       "com.bigul.invest": {
         "id": "com.bigul.invest",
         "title": "Bigul: Stocks, Algos, Options",
-        "summary": "",
+        "summary": "A powerful trading app for traders who like to win! #JeetKaBigulBajao",
         "installs": "500,000+",
         "minInstalls": 500000,
         "score": 4.2,
-        "ratings": 1639,
+        "ratings": 1640,
         "updated": "2026-11-30",
-        "released": "",
-        "version": "",
-        "genre": "",
+        "released": "Jun 25, 2023",
+        "version": "1.2.27",
+        "genre": "Finance",
         "icon": "https://play-lh.googleusercontent.com/9PVGrfmhIgLXed-6QDaxj9ZKk2DYlBPG1NDKyHtG2NvRrqefwBgc4E4pgLe-dTuzhL_lR_WA9H5cSC4SIoez",
-        "url": "https://play.google.com/store/apps/details?id=com.bigul.invest",
-        "developer": ""
+        "url": "https://play.google.com/store/apps/details?id=com.bigul.invest&hl=en&gl=in",
+        "developer": "Bigul Inc."
       }
     },
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:54.936Z"
   },
   "play.developer": {
     "value": [
@@ -1823,7 +1845,7 @@
       "com.Saurabh7973.sanatan_guide",
       "in.getsnapdrop.app"
     ],
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:52.944Z"
   },
   "pubdev.packages": {
     "value": [
@@ -1897,7 +1919,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:52.738Z"
   },
   "writing.posts": {
     "value": [
@@ -2022,6 +2044,6 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-02T12:00:00.000Z"
+    "fetchedAt": "2026-12-03T01:14:55.708Z"
   }
 }
