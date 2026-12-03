@@ -170,6 +170,7 @@ play:
 # Packages on pub.dev under this verified publisher — found automatically.
 pubdev:
   publisher: saurabhupadhyay.in
+  show_points_from: 150     # pub points show once they're at least this (max 160)
   packages:
     guidester:
       title: In-app tester feedback for Flutter, self-hosted.
@@ -180,8 +181,8 @@ pubdev:
       source: https://github.com/Saurabh-7973/guidester
       try: https://saurabh-7973.github.io/guidester/
       dashboard: https://saurabh-7973.github.io/guidester/dashboard/
-      media: https://github.com/Saurabh-7973/guidester/raw/main/packages/guidester/screenshots/dashboard.png
-      media_alt: "The guidester dashboard: a tester's comment with the redacted screenshot, the error the app threw, and its triage status."
+      media: https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/guidester-comment.png
+      media_alt: "A tester's comment on the guidester dashboard: the screenshot with a saved card redacted, the error the app threw, and its triage status."
       worth_reading:
         - "Postgres row-level security tested, not inspected: 22 behavioural assertions, mutation-tested"
         - A Deno edge function is the only write path; the SDK holds no database credentials
@@ -247,7 +248,9 @@ writing:
 
 # Lines you add by hand to the shipping log (it also fills itself from Google
 # Play updates, pub.dev releases, new public repos and new posts).
-log: []
+log:
+  - { date: 2026-11-15, text: "Product page up for **QSO Ready**, ham-radio licence prep", url: "https://saurabhupadhyay.in/qso-ready" }
+  - { date: 2026-10-29, text: "Product page up for **Dhara Kosh**, the IPC→BNS converter", url: "https://saurabhupadhyay.in/dhara-kosh" }
 #  - { date: 2026-12-10, text: "Dhara Kosh opened to closed testers" }
 
 skills:

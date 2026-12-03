@@ -216,6 +216,7 @@ export function buildPackages(pubdev = {}, livePackages = []) {
       media: o.media ?? '',
       mediaAlt: squash(o.media_alt ?? ''),
       worthReading: o.worth_reading ?? [],
+      showPointsFrom: o.show_points_from ?? pubdev.show_points_from ?? 0,
       live: Boolean(live.version),
     };
   });

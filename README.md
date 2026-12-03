@@ -45,13 +45,13 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 <!-- profile:oss -->
 **[guidester](https://pub.dev/packages/guidester)** — **In-app tester feedback for Flutter, self-hosted.** Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend.
 
-`v0.6.1` `140/160 pub points` `175 downloads / 30 days` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
+`v0.6.1` `175 downloads / 30 days` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
 
 **[Try it in your browser](https://saurabh-7973.github.io/guidester/)** · [Dashboard demo](https://saurabh-7973.github.io/guidester/dashboard/) · [Source](https://github.com/Saurabh-7973/guidester) · [pub.dev](https://pub.dev/packages/guidester)
 
-<a href="https://saurabh-7973.github.io/guidester/"><img src="https://github.com/Saurabh-7973/guidester/raw/main/packages/guidester/screenshots/dashboard.png" width="600" alt="The guidester dashboard: a tester's comment with the redacted screenshot, the error the app threw, and its triage status."></a>
+<a href="https://saurabh-7973.github.io/guidester/dashboard/"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/guidester-comment.png" width="520" alt="A tester's comment on the guidester dashboard: the screenshot with a saved card redacted, the error the app threw, and its triage status."></a>
 
-<sub>Worth reading in the code:</sub>
+Worth reading in the code:
 
 - Postgres row-level security tested, not inspected: 22 behavioural assertions, mutation-tested
 - A Deno edge function is the only write path; the SDK holds no database credentials
@@ -61,11 +61,11 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 ### Experience
 
 <!-- profile:experience -->
-**Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) <sub>Aug 2025 – now · Navi Mumbai</sub><br>
+**Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) · Aug 2025 – now<br>
 Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.<br>
 <sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
 
-**Junior Flutter Developer** · Intellect Software Solutions <sub>Sep 2023 – Jul 2025 · Borivali, Mumbai</sub><br>
+**Junior Flutter Developer** · Intellect Software Solutions · Sep 2023 – Jul 2025<br>
 Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
 
 <sub>Earlier: Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)</sub>
@@ -92,23 +92,23 @@ Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second brok
 ### Shipping log
 
 <!-- profile:log -->
+- `Nov 15` [Product page up for **QSO Ready**, ham-radio licence prep](https://saurabhupadhyay.in/qso-ready)
+- `Oct 29` [Product page up for **Dhara Kosh**, the IPC→BNS converter](https://saurabhupadhyay.in/dhara-kosh)
 - `Oct 24` [Published **guidester 0.6.1** to pub.dev](https://pub.dev/packages/guidester/changelog)
 - `Oct 12` [New repo: **Mutual Fund Explorer**](https://github.com/Saurabh-7973/mutual-fund-explorer)
 - `Oct 6` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
 - `Oct 5` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)
-- `Oct 5` [Launched **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
-- `Sep 28` [New repo: **saurabhupadhyay.in**](https://github.com/Saurabh-7973/saurabhupadhyay.in)
 <!-- /profile:log -->
 
 ### Writing
 
 <!-- profile:writing -->
-- [The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d) <sub>May 2026</sub>
-- [The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know](https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac) <sub>Mar 2025</sub>
-- [Optimizing Flutter Apps for Maximum Performance](https://medium.com/@Saurabh7973/optimizing-flutter-apps-for-maximum-performance-97f6bd90bca2) <sub>Sep 2024</sub>
-- [Easiest Way to Reduce App Size in Flutter Apps — Volume 1](https://medium.com/@Saurabh7973/easiest-way-to-reduce-app-size-in-flutter-apps-cb3da18a089a) <sub>Aug 2024</sub>
+- [The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now](https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d) · May 2026
+- [The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know](https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac) · Mar 2025
+- [Optimizing Flutter Apps for Maximum Performance](https://medium.com/@Saurabh7973/optimizing-flutter-apps-for-maximum-performance-97f6bd90bca2) · Sep 2024
+- [Easiest Way to Reduce App Size in Flutter Apps — Volume 1](https://medium.com/@Saurabh7973/easiest-way-to-reduce-app-size-in-flutter-apps-cb3da18a089a) · Aug 2024
 
-**Talk** · [Alumni talk: The Journey from Seats to Stage](https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89) <sub>Apr 2025</sub>
+**Talk** · [Alumni talk: The Journey from Seats to Stage](https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89) · Apr 2025
 
 241 followers on [Medium](https://medium.com/@Saurabh7973) · 19 articles · [Everything I've written →](https://saurabhupadhyay.in/writing)
 <!-- /profile:writing -->

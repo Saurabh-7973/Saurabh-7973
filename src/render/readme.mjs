@@ -77,7 +77,7 @@ function oss(m) {
   return m.packages.map((p) => {
     const chips = [
       p.version ? `\`v${p.version}\`` : '',
-      p.points !== null && p.maxPoints ? `\`${p.points}/${p.maxPoints} pub points\`` : '',
+      p.points !== null && p.maxPoints && p.points >= (p.showPointsFrom ?? 0) ? `\`${p.points}/${p.maxPoints} pub points\`` : '',
       p.downloads30 >= 50 ? `\`${p.downloads30.toLocaleString('en-US')} downloads / 30 days\`` : '',
       p.likes > 0 ? `\`${p.likes} likes\`` : '',
       p.license ? `\`${p.license}\`` : '',
@@ -96,9 +96,9 @@ function oss(m) {
       '',
       actions,
     ];
-    if (p.media) lines.push('', `<a href="${p.try || p.url}"><img src="${p.media}" width="600" alt="${html(p.mediaAlt || `${p.name} demo`)}"></a>`);
+    if (p.media) lines.push('', `<a href="${p.dashboard || p.try || p.url}"><img src="${p.media}" width="520" alt="${html(p.mediaAlt || `${p.name} demo`)}"></a>`);
     if (p.worthReading.length) {
-      lines.push('', '<sub>Worth reading in the code:</sub>', '', ...p.worthReading.map((w) => `- ${w}`));
+      lines.push('', 'Worth reading in the code:', '', ...p.worthReading.map((w) => `- ${w}`));
     }
     return lines.join('\n');
   }).join('\n\n');
@@ -127,7 +127,7 @@ function experience(m) {
     const appLine = app && app.installs
       ? `<br>\n<sub>[${md(app.name)}](${app.url}) on Google Play — ${dots([`${app.installs} installs`, app.rating ? `★ ${app.rating}` : '', app.ratings ? `${compact(app.ratings)} ratings` : ''])}</sub>`
       : '';
-    return `**${md(r.position)}** · ${company} <sub>${dots([r.period, r.location])}</sub><br>\n${md(plain(r.summary))}${appLine}`;
+    return `**${md(r.position)}** · ${company} · ${r.period}<br>\n${md(plain(r.summary))}${appLine}`;
   });
   if (brief.length) {
     blocks.push(`<sub>Earlier: ${brief.map((r) => `${md(r.position)}, ${md(r.company)} (${r.period})`).join(' · ')}</sub>`);
@@ -149,8 +149,8 @@ function log(m) {
 
 function writing(m) {
   const w = m.writing;
-  const items = w.selected.map((p) => `- [${md(p.title.replace(/\.$/, ''))}](${p.url}) <sub>${monthYear(p.date)}</sub>`);
-  const talks = w.talks.map((p) => `[${md(p.title)}](${p.url}) <sub>${monthYear(p.date)}</sub>`);
+  const items = w.selected.map((p) => `- [${md(p.title.replace(/\.$/, ''))}](${p.url}) · ${monthYear(p.date)}`);
+  const talks = w.talks.map((p) => `[${md(p.title)}](${p.url}) · ${monthYear(p.date)}`);
   const out = [];
   if (items.length) out.push(...items, '');
   if (talks.length) out.push(`**Talk** · ${talks.join(' · ')}`, '');
