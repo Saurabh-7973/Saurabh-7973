@@ -16,7 +16,8 @@ const pick = (a) => ({
   version: a.version && a.version !== 'VARY' ? a.version : '',
   genre: a.genre ?? '',
   icon: a.icon ?? '',
-  url: a.url ?? `https://play.google.com/store/apps/details?id=${a.appId}`,
+  // Canonical listing URL, without the scraper's hl/gl query parameters.
+  url: `https://play.google.com/store/apps/details?id=${a.appId}`,
   developer: a.developer ?? '',
 });
 

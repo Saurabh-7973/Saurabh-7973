@@ -126,7 +126,7 @@ function appView(entry, live, play) {
     source: entry.source ?? '',
     demo: entry.demo ?? '',
     site: entry.site ?? '',
-    url: live?.url ?? `https://play.google.com/store/apps/details?id=${entry.id}`,
+    url: `https://play.google.com/store/apps/details?id=${entry.id}`,
     icon: live?.icon ?? '',
     installs: live ? compactInstalls(live.installs, live.minInstalls) : '',
     installsShown: Boolean(installsShown),
@@ -174,7 +174,7 @@ function buildWorkApps(roles, liveApps) {
       return {
         id: r.product_app,
         name: live?.title ?? r.product ?? r.product_app,
-        url: live?.url ?? `https://play.google.com/store/apps/details?id=${r.product_app}`,
+        url: `https://play.google.com/store/apps/details?id=${r.product_app}`,
         installs: live ? compactInstalls(live.installs, live.minInstalls) : '',
         installsShown: Boolean(live),
         rating: live?.score ? live.score.toFixed(1) : '',
@@ -327,7 +327,7 @@ export function buildLog(cfg, { apps, packages, repos, writing }, today) {
     if (p.firstPublished && p.firstPublished !== p.published) add(p.firstPublished, `First release of **${p.name}** on pub.dev`, p.url, 'pubdev');
   }
   for (const r of repos) {
-    if (r.createdAt) add(r.createdAt, `Opened the source of **${r.title}**`, r.url, 'github');
+    if (r.createdAt) add(r.createdAt, `New repo: **${r.title}**`, r.url, 'github');
   }
   for (const post of writing.feedPosts) add(post.date, `Wrote “${post.title}”`, post.url, 'writing');
   for (const e of cfg.log ?? []) add(toDay(e.date), e.text, e.url ?? '', 'note');
@@ -338,10 +338,17 @@ export function buildLog(cfg, { apps, packages, repos, writing }, today) {
     .filter((e) => (seen.has(e.text) ? false : seen.add(e.text)));
 }
 
-function parseLooseDate(s) {
+const MONTH_INDEX = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 };
+
+/** "Oct 5, 2026" -> "2026-10-05" without letting the machine's time zone shift the day. */
+export function parseLooseDate(s) {
   if (!s) return '';
-  const d = new Date(s);
-  return Number.isNaN(d.getTime()) ? '' : d.toISOString().slice(0, 10);
+  const m = String(s).trim().match(/^([A-Za-z]{3})[a-z]*\.? (\d{1,2}), (\d{4})$/);
+  if (m && MONTH_INDEX[m[1].toLowerCase()]) {
+    return `${m[3]}-${String(MONTH_INDEX[m[1].toLowerCase()]).padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+  }
+  if (/^\d{4}-\d{2}-\d{2}/.test(String(s))) return String(s).slice(0, 10);
+  return '';
 }
 
 // ── placeholders ─────────────────────────────────────────────────────────────

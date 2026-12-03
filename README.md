@@ -16,19 +16,19 @@ I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Port
 ### Apps I've shipped
 
 <!-- profile:products -->
-<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" height="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in)** — **1K+ installs** · 7 languages<br>
+<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" height="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
 Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.<br>
 <sub>Android app + Figma plugin over a Socket.IO relay · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" height="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide&hl=en&gl=in)** — 32 texts · 133,613 verses<br>
+<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" height="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
 The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.<br>
 <sub>Offline SQLite; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" height="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in)** — in-app purchase<br>
+<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" height="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
 Guided men's wellness training, unlocked once — no subscription, nothing on a server.<br>
 <sub>Play Billing + RevenueCat; data stays on the phone · Flutter · in_app_purchase · RevenueCat</sub>
 
@@ -63,7 +63,7 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 <!-- profile:experience -->
 **Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) <sub>Aug 2025 – now · Navi Mumbai</sub><br>
 Flutter on Bigul, Bonanza's stock-trading app: order entry for equity, F&O, currency and commodity, the order book, positions, alerts and option-chain Greeks.<br>
-<sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest&hl=en&gl=in) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
+<sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
 
 **Junior Flutter Developer** · Intellect Software Solutions <sub>Sep 2023 – Jul 2025 · Borivali, Mumbai</sub><br>
 Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.
@@ -93,11 +93,11 @@ Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second brok
 
 <!-- profile:log -->
 - `Oct 24` [Published **guidester 0.6.1** to pub.dev](https://pub.dev/packages/guidester/changelog)
-- `Oct 12` [Opened the source of **Mutual Fund Explorer**](https://github.com/Saurabh-7973/mutual-fund-explorer)
-- `Oct 6` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in)
-- `Oct 5` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app&hl=en&gl=in)
-- `Oct 5` [Launched **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj&hl=en&gl=in)
-- `Sep 28` [Opened the source of **saurabhupadhyay.in**](https://github.com/Saurabh-7973/saurabhupadhyay.in)
+- `Oct 12` [New repo: **Mutual Fund Explorer**](https://github.com/Saurabh-7973/mutual-fund-explorer)
+- `Oct 6` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
+- `Oct 5` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)
+- `Oct 5` [Launched **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
+- `Sep 28` [New repo: **saurabhupadhyay.in**](https://github.com/Saurabh-7973/saurabhupadhyay.in)
 <!-- /profile:log -->
 
 ### Writing

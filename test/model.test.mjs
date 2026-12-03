@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { buildModel, buildRoles, fillVars, buildContributions } from '../src/model.mjs';
+import { buildModel, buildRoles, fillVars, buildContributions, parseLooseDate } from '../src/model.mjs';
 import { compactInstalls, numberWords } from '../src/lib/text.mjs';
 import { config, live, clone } from './fixtures.mjs';
 
@@ -132,4 +132,7 @@ test('helpers', () => {
   assert.equal(numberWords(3), 'three');
   assert.equal(numberWords(14), '14');
   assert.equal(fillVars('{{apps}} and {{nope}}', { apps: '3' }, {}), '3 and {{nope}}');
+  assert.equal(parseLooseDate('Oct 5, 2026'), '2026-10-05');
+  assert.equal(parseLooseDate('Sept 5, 2026'), '2026-09-05');
+  assert.equal(parseLooseDate('whenever'), '');
 });

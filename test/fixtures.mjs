@@ -13,16 +13,9 @@ export function config() {
 }
 
 export function live() {
-  const cache = JSON.parse(readFileSync(join(ROOT, 'data/cache.json'), 'utf8'));
-  const v = (k) => cache[k]?.value;
-  return {
-    repos: v('github.repos'),
-    contributions: v('github.contributions'),
-    packages: v('pubdev.packages'),
-    apps: v('play.apps'),
-    developerAppIds: v('play.developer'),
-    posts: v('writing.posts'),
-  };
+  // A frozen snapshot of live data (2 Dec 2026), so tests never depend on
+  // whatever data/cache.json holds on the day the workflow runs.
+  return JSON.parse(readFileSync(join(ROOT, 'test/fixtures/live.json'), 'utf8'));
 }
 
 export const clone = (o) => JSON.parse(JSON.stringify(o));

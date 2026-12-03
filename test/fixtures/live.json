@@ -1,0 +1,2009 @@
+{
+  "repos": [
+    {
+      "name": "saurabhupadhyay.in",
+      "description": "Source of saurabhupadhyay.in: plain HTML and CSS, no JavaScript, with Lighthouse, axe and link checks in CI. Served by Cloudflare.",
+      "url": "https://github.com/Saurabh-7973/saurabhupadhyay.in",
+      "homepage": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "css",
+        "html",
+        "portfolio",
+        "accessibility",
+        "personal-website",
+        "static-site",
+        "lighthouse"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-11-15T15:49:52Z",
+      "license": "MIT"
+    },
+    {
+      "name": "Saurabh-7973",
+      "description": "Profile README, resume.json and recruiter brief for Saurabh Upadhyay, Flutter developer in Mumbai.",
+      "url": "https://github.com/Saurabh-7973/Saurabh-7973",
+      "homepage": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-11-02T08:41:55Z",
+      "license": ""
+    },
+    {
+      "name": "criminallaws-content",
+      "description": "Signed content updates for the Dhara Kosh app",
+      "url": "https://github.com/Saurabh-7973/criminallaws-content",
+      "homepage": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-29T05:45:03Z",
+      "license": ""
+    },
+    {
+      "name": "sanatan_guide",
+      "description": "Sanatan Guide: offline Android reader for the Bhagavad Gita, the Vedas and the Upanishads. 32 texts, 133,613 verses. Flutter, Riverpod, Drift.",
+      "url": "https://github.com/Saurabh-7973/sanatan_guide",
+      "homepage": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "android",
+        "dart",
+        "offline-first",
+        "sqlite",
+        "flutter",
+        "drift",
+        "sanskrit"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-24T16:32:53Z",
+      "license": ""
+    },
+    {
+      "name": "snapdrop",
+      "description": "Snapdrop: Phone to Figma. Android app and Figma plugin: scan the plugin's QR code and send up to ten photos from your phone straight into Figma. Flutter, Socket.IO, Firebase.",
+      "url": "https://github.com/Saurabh-7973/snapdrop",
+      "homepage": "",
+      "language": "Dart",
+      "stars": 2,
+      "forks": 0,
+      "topics": [
+        "android",
+        "dart",
+        "firebase",
+        "localization",
+        "socket-io",
+        "qr-code",
+        "flutter"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-24T16:31:08Z",
+      "license": ""
+    },
+    {
+      "name": "guidester",
+      "description": "In-app tester feedback for Flutter, self-hosted: tap anywhere, type, and it lands on your dashboard with a screenshot, screen name and device context.",
+      "url": "https://github.com/Saurabh-7973/guidester",
+      "homepage": "",
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dart",
+        "qa",
+        "feedback",
+        "self-hosted",
+        "user-feedback",
+        "flutter",
+        "beta-testing"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-24T09:05:47Z",
+      "license": "MIT"
+    },
+    {
+      "name": "mutual-fund-explorer",
+      "description": "Mutual Fund Explorer: search Indian mutual funds, NAV history, watchlist and holdings with exact returns. Expo SDK 57, TypeScript.",
+      "url": "https://github.com/Saurabh-7973/mutual-fund-explorer",
+      "homepage": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "typescript",
+        "react-native",
+        "fintech",
+        "india",
+        "mutual-funds",
+        "expo",
+        "xirr"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-12T07:50:15Z",
+      "license": ""
+    },
+    {
+      "name": "sahaj-legal",
+      "description": "Privacy policy and terms for the Sahaj Android app on Google Play, served with GitHub Pages.",
+      "url": "https://github.com/Saurabh-7973/sahaj-legal",
+      "homepage": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "github-pages",
+        "privacy-policy",
+        "terms-of-service"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-10-06T04:08:31Z",
+      "license": ""
+    },
+    {
+      "name": "snapdrop-privacy",
+      "description": "Privacy policy for Snapdrop: Phone to Figma on Google Play, served with GitHub Pages.",
+      "url": "https://github.com/Saurabh-7973/snapdrop-privacy",
+      "homepage": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "github-pages",
+        "privacy-policy"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-06-27T03:23:38Z",
+      "license": ""
+    },
+    {
+      "name": "algo-trader",
+      "description": "",
+      "url": "https://github.com/Saurabh-7973/algo-trader",
+      "homepage": "",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-05-15T03:38:39Z",
+      "license": ""
+    },
+    {
+      "name": "AxisCore",
+      "description": "Flutter MVP app shell for a 90-day training product: feature-first architecture, Riverpod, GoRouter, local persistence and widget tests.",
+      "url": "https://github.com/Saurabh-7973/AxisCore",
+      "homepage": "",
+      "language": "Dart",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "dart",
+        "mvp",
+        "flutter",
+        "feature-first",
+        "go-router",
+        "riverpod"
+      ],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2026-05-07T14:46:21Z",
+      "license": ""
+    },
+    {
+      "name": "UnsecuredAPIKeys.Lite",
+      "description": "The code base behind the [Former] UnsecuredAPIKeys.com",
+      "url": "https://github.com/Saurabh-7973/UnsecuredAPIKeys.Lite",
+      "homepage": "",
+      "language": "C#",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": true,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2025-12-09T19:17:35Z",
+      "license": ""
+    },
+    {
+      "name": "cicd_test",
+      "description": "",
+      "url": "https://github.com/Saurabh-7973/cicd_test",
+      "homepage": "",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2024-07-05T17:06:39Z",
+      "license": ""
+    },
+    {
+      "name": "git_tutorial",
+      "description": "",
+      "url": "https://github.com/Saurabh-7973/git_tutorial",
+      "homepage": "",
+      "language": "",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "fork": false,
+      "archived": false,
+      "createdAt": null,
+      "pushedAt": "2024-06-14T18:21:58Z",
+      "license": ""
+    }
+  ],
+  "contributions": {
+    "total": 1856,
+    "days": [
+      [
+        "2025-11-30",
+        0
+      ],
+      [
+        "2025-12-01",
+        0
+      ],
+      [
+        "2025-12-02",
+        0
+      ],
+      [
+        "2025-12-03",
+        0
+      ],
+      [
+        "2025-12-04",
+        0
+      ],
+      [
+        "2025-12-05",
+        0
+      ],
+      [
+        "2025-12-06",
+        0
+      ],
+      [
+        "2025-12-07",
+        0
+      ],
+      [
+        "2025-12-08",
+        0
+      ],
+      [
+        "2025-12-09",
+        0
+      ],
+      [
+        "2025-12-10",
+        0
+      ],
+      [
+        "2025-12-11",
+        0
+      ],
+      [
+        "2025-12-12",
+        0
+      ],
+      [
+        "2025-12-13",
+        0
+      ],
+      [
+        "2025-12-14",
+        0
+      ],
+      [
+        "2025-12-15",
+        0
+      ],
+      [
+        "2025-12-16",
+        0
+      ],
+      [
+        "2025-12-17",
+        0
+      ],
+      [
+        "2025-12-18",
+        0
+      ],
+      [
+        "2025-12-19",
+        0
+      ],
+      [
+        "2025-12-20",
+        0
+      ],
+      [
+        "2025-12-21",
+        0
+      ],
+      [
+        "2025-12-22",
+        0
+      ],
+      [
+        "2025-12-23",
+        0
+      ],
+      [
+        "2025-12-24",
+        0
+      ],
+      [
+        "2025-12-25",
+        0
+      ],
+      [
+        "2025-12-26",
+        0
+      ],
+      [
+        "2025-12-27",
+        0
+      ],
+      [
+        "2025-12-28",
+        0
+      ],
+      [
+        "2025-12-29",
+        0
+      ],
+      [
+        "2025-12-30",
+        0
+      ],
+      [
+        "2025-12-31",
+        0
+      ],
+      [
+        "2026-01-01",
+        0
+      ],
+      [
+        "2026-01-02",
+        0
+      ],
+      [
+        "2026-01-03",
+        0
+      ],
+      [
+        "2026-01-04",
+        0
+      ],
+      [
+        "2026-01-05",
+        0
+      ],
+      [
+        "2026-01-06",
+        0
+      ],
+      [
+        "2026-01-07",
+        0
+      ],
+      [
+        "2026-01-08",
+        0
+      ],
+      [
+        "2026-01-09",
+        0
+      ],
+      [
+        "2026-01-10",
+        0
+      ],
+      [
+        "2026-01-11",
+        0
+      ],
+      [
+        "2026-01-12",
+        0
+      ],
+      [
+        "2026-01-13",
+        0
+      ],
+      [
+        "2026-01-14",
+        0
+      ],
+      [
+        "2026-01-15",
+        0
+      ],
+      [
+        "2026-01-16",
+        0
+      ],
+      [
+        "2026-01-17",
+        0
+      ],
+      [
+        "2026-01-18",
+        0
+      ],
+      [
+        "2026-01-19",
+        0
+      ],
+      [
+        "2026-01-20",
+        0
+      ],
+      [
+        "2026-01-21",
+        0
+      ],
+      [
+        "2026-01-22",
+        0
+      ],
+      [
+        "2026-01-23",
+        0
+      ],
+      [
+        "2026-01-24",
+        0
+      ],
+      [
+        "2026-01-25",
+        0
+      ],
+      [
+        "2026-01-26",
+        0
+      ],
+      [
+        "2026-01-27",
+        0
+      ],
+      [
+        "2026-01-28",
+        0
+      ],
+      [
+        "2026-01-29",
+        0
+      ],
+      [
+        "2026-01-30",
+        0
+      ],
+      [
+        "2026-01-31",
+        0
+      ],
+      [
+        "2026-02-01",
+        0
+      ],
+      [
+        "2026-02-02",
+        0
+      ],
+      [
+        "2026-02-03",
+        0
+      ],
+      [
+        "2026-02-04",
+        0
+      ],
+      [
+        "2026-02-05",
+        0
+      ],
+      [
+        "2026-02-06",
+        0
+      ],
+      [
+        "2026-02-07",
+        0
+      ],
+      [
+        "2026-02-08",
+        0
+      ],
+      [
+        "2026-02-09",
+        0
+      ],
+      [
+        "2026-02-10",
+        0
+      ],
+      [
+        "2026-02-11",
+        0
+      ],
+      [
+        "2026-02-12",
+        0
+      ],
+      [
+        "2026-02-13",
+        0
+      ],
+      [
+        "2026-02-14",
+        0
+      ],
+      [
+        "2026-02-15",
+        0
+      ],
+      [
+        "2026-02-16",
+        0
+      ],
+      [
+        "2026-02-17",
+        0
+      ],
+      [
+        "2026-02-18",
+        0
+      ],
+      [
+        "2026-02-19",
+        0
+      ],
+      [
+        "2026-02-20",
+        0
+      ],
+      [
+        "2026-02-21",
+        0
+      ],
+      [
+        "2026-02-22",
+        0
+      ],
+      [
+        "2026-02-23",
+        0
+      ],
+      [
+        "2026-02-24",
+        0
+      ],
+      [
+        "2026-02-25",
+        0
+      ],
+      [
+        "2026-02-26",
+        0
+      ],
+      [
+        "2026-02-27",
+        0
+      ],
+      [
+        "2026-02-28",
+        0
+      ],
+      [
+        "2026-03-01",
+        0
+      ],
+      [
+        "2026-03-02",
+        0
+      ],
+      [
+        "2026-03-03",
+        0
+      ],
+      [
+        "2026-03-04",
+        0
+      ],
+      [
+        "2026-03-05",
+        0
+      ],
+      [
+        "2026-03-06",
+        0
+      ],
+      [
+        "2026-03-07",
+        0
+      ],
+      [
+        "2026-03-08",
+        0
+      ],
+      [
+        "2026-03-09",
+        0
+      ],
+      [
+        "2026-03-10",
+        0
+      ],
+      [
+        "2026-03-11",
+        0
+      ],
+      [
+        "2026-03-12",
+        0
+      ],
+      [
+        "2026-03-13",
+        0
+      ],
+      [
+        "2026-03-14",
+        0
+      ],
+      [
+        "2026-03-15",
+        0
+      ],
+      [
+        "2026-03-16",
+        0
+      ],
+      [
+        "2026-03-17",
+        0
+      ],
+      [
+        "2026-03-18",
+        0
+      ],
+      [
+        "2026-03-19",
+        0
+      ],
+      [
+        "2026-03-20",
+        0
+      ],
+      [
+        "2026-03-21",
+        0
+      ],
+      [
+        "2026-03-22",
+        0
+      ],
+      [
+        "2026-03-23",
+        0
+      ],
+      [
+        "2026-03-24",
+        0
+      ],
+      [
+        "2026-03-25",
+        0
+      ],
+      [
+        "2026-03-26",
+        0
+      ],
+      [
+        "2026-03-27",
+        0
+      ],
+      [
+        "2026-03-28",
+        0
+      ],
+      [
+        "2026-03-29",
+        0
+      ],
+      [
+        "2026-03-30",
+        0
+      ],
+      [
+        "2026-03-31",
+        0
+      ],
+      [
+        "2026-04-01",
+        0
+      ],
+      [
+        "2026-04-02",
+        0
+      ],
+      [
+        "2026-04-03",
+        0
+      ],
+      [
+        "2026-04-04",
+        0
+      ],
+      [
+        "2026-04-05",
+        0
+      ],
+      [
+        "2026-04-06",
+        0
+      ],
+      [
+        "2026-04-07",
+        0
+      ],
+      [
+        "2026-04-08",
+        0
+      ],
+      [
+        "2026-04-09",
+        0
+      ],
+      [
+        "2026-04-10",
+        0
+      ],
+      [
+        "2026-04-11",
+        0
+      ],
+      [
+        "2026-04-12",
+        0
+      ],
+      [
+        "2026-04-13",
+        0
+      ],
+      [
+        "2026-04-14",
+        0
+      ],
+      [
+        "2026-04-15",
+        0
+      ],
+      [
+        "2026-04-16",
+        0
+      ],
+      [
+        "2026-04-17",
+        0
+      ],
+      [
+        "2026-04-18",
+        0
+      ],
+      [
+        "2026-04-19",
+        0
+      ],
+      [
+        "2026-04-20",
+        0
+      ],
+      [
+        "2026-04-21",
+        0
+      ],
+      [
+        "2026-04-22",
+        0
+      ],
+      [
+        "2026-04-23",
+        0
+      ],
+      [
+        "2026-04-24",
+        0
+      ],
+      [
+        "2026-04-25",
+        11
+      ],
+      [
+        "2026-04-26",
+        9
+      ],
+      [
+        "2026-04-27",
+        1
+      ],
+      [
+        "2026-04-28",
+        0
+      ],
+      [
+        "2026-04-29",
+        0
+      ],
+      [
+        "2026-04-30",
+        0
+      ],
+      [
+        "2026-05-01",
+        4
+      ],
+      [
+        "2026-05-02",
+        8
+      ],
+      [
+        "2026-05-03",
+        2
+      ],
+      [
+        "2026-05-04",
+        0
+      ],
+      [
+        "2026-05-05",
+        4
+      ],
+      [
+        "2026-05-06",
+        2
+      ],
+      [
+        "2026-05-07",
+        19
+      ],
+      [
+        "2026-05-08",
+        0
+      ],
+      [
+        "2026-05-09",
+        4
+      ],
+      [
+        "2026-05-10",
+        0
+      ],
+      [
+        "2026-05-11",
+        0
+      ],
+      [
+        "2026-05-12",
+        10
+      ],
+      [
+        "2026-05-13",
+        5
+      ],
+      [
+        "2026-05-14",
+        2
+      ],
+      [
+        "2026-05-15",
+        16
+      ],
+      [
+        "2026-05-16",
+        0
+      ],
+      [
+        "2026-05-17",
+        36
+      ],
+      [
+        "2026-05-18",
+        3
+      ],
+      [
+        "2026-05-19",
+        8
+      ],
+      [
+        "2026-05-20",
+        20
+      ],
+      [
+        "2026-05-21",
+        0
+      ],
+      [
+        "2026-05-22",
+        11
+      ],
+      [
+        "2026-05-23",
+        21
+      ],
+      [
+        "2026-05-24",
+        14
+      ],
+      [
+        "2026-05-25",
+        1
+      ],
+      [
+        "2026-05-26",
+        0
+      ],
+      [
+        "2026-05-27",
+        40
+      ],
+      [
+        "2026-05-28",
+        10
+      ],
+      [
+        "2026-05-29",
+        8
+      ],
+      [
+        "2026-05-30",
+        4
+      ],
+      [
+        "2026-05-31",
+        5
+      ],
+      [
+        "2026-06-01",
+        2
+      ],
+      [
+        "2026-06-02",
+        20
+      ],
+      [
+        "2026-06-03",
+        6
+      ],
+      [
+        "2026-06-04",
+        0
+      ],
+      [
+        "2026-06-05",
+        1
+      ],
+      [
+        "2026-06-06",
+        64
+      ],
+      [
+        "2026-06-07",
+        0
+      ],
+      [
+        "2026-06-08",
+        8
+      ],
+      [
+        "2026-06-09",
+        6
+      ],
+      [
+        "2026-06-10",
+        9
+      ],
+      [
+        "2026-06-11",
+        0
+      ],
+      [
+        "2026-06-12",
+        0
+      ],
+      [
+        "2026-06-13",
+        10
+      ],
+      [
+        "2026-06-14",
+        7
+      ],
+      [
+        "2026-06-15",
+        7
+      ],
+      [
+        "2026-06-16",
+        8
+      ],
+      [
+        "2026-06-17",
+        0
+      ],
+      [
+        "2026-06-18",
+        0
+      ],
+      [
+        "2026-06-19",
+        0
+      ],
+      [
+        "2026-06-20",
+        0
+      ],
+      [
+        "2026-06-21",
+        0
+      ],
+      [
+        "2026-06-22",
+        0
+      ],
+      [
+        "2026-06-23",
+        0
+      ],
+      [
+        "2026-06-24",
+        0
+      ],
+      [
+        "2026-06-25",
+        0
+      ],
+      [
+        "2026-06-26",
+        0
+      ],
+      [
+        "2026-06-27",
+        3
+      ],
+      [
+        "2026-06-28",
+        2
+      ],
+      [
+        "2026-06-29",
+        0
+      ],
+      [
+        "2026-06-30",
+        0
+      ],
+      [
+        "2026-07-01",
+        0
+      ],
+      [
+        "2026-07-02",
+        0
+      ],
+      [
+        "2026-07-03",
+        0
+      ],
+      [
+        "2026-07-04",
+        2
+      ],
+      [
+        "2026-07-05",
+        10
+      ],
+      [
+        "2026-07-06",
+        5
+      ],
+      [
+        "2026-07-07",
+        11
+      ],
+      [
+        "2026-07-08",
+        0
+      ],
+      [
+        "2026-07-09",
+        0
+      ],
+      [
+        "2026-07-10",
+        0
+      ],
+      [
+        "2026-07-11",
+        0
+      ],
+      [
+        "2026-07-12",
+        5
+      ],
+      [
+        "2026-07-13",
+        0
+      ],
+      [
+        "2026-07-14",
+        4
+      ],
+      [
+        "2026-07-15",
+        0
+      ],
+      [
+        "2026-07-16",
+        0
+      ],
+      [
+        "2026-07-17",
+        0
+      ],
+      [
+        "2026-07-18",
+        0
+      ],
+      [
+        "2026-07-19",
+        0
+      ],
+      [
+        "2026-07-20",
+        0
+      ],
+      [
+        "2026-07-21",
+        0
+      ],
+      [
+        "2026-07-22",
+        0
+      ],
+      [
+        "2026-07-23",
+        0
+      ],
+      [
+        "2026-07-24",
+        0
+      ],
+      [
+        "2026-07-25",
+        0
+      ],
+      [
+        "2026-07-26",
+        0
+      ],
+      [
+        "2026-07-27",
+        0
+      ],
+      [
+        "2026-07-28",
+        0
+      ],
+      [
+        "2026-07-29",
+        0
+      ],
+      [
+        "2026-07-30",
+        0
+      ],
+      [
+        "2026-07-31",
+        0
+      ],
+      [
+        "2026-08-01",
+        0
+      ],
+      [
+        "2026-08-02",
+        0
+      ],
+      [
+        "2026-08-03",
+        0
+      ],
+      [
+        "2026-08-04",
+        0
+      ],
+      [
+        "2026-08-05",
+        0
+      ],
+      [
+        "2026-08-06",
+        0
+      ],
+      [
+        "2026-08-07",
+        0
+      ],
+      [
+        "2026-08-08",
+        0
+      ],
+      [
+        "2026-08-09",
+        10
+      ],
+      [
+        "2026-08-10",
+        7
+      ],
+      [
+        "2026-08-11",
+        0
+      ],
+      [
+        "2026-08-12",
+        5
+      ],
+      [
+        "2026-08-13",
+        0
+      ],
+      [
+        "2026-08-14",
+        9
+      ],
+      [
+        "2026-08-15",
+        6
+      ],
+      [
+        "2026-08-16",
+        7
+      ],
+      [
+        "2026-08-17",
+        10
+      ],
+      [
+        "2026-08-18",
+        1
+      ],
+      [
+        "2026-08-19",
+        0
+      ],
+      [
+        "2026-08-20",
+        0
+      ],
+      [
+        "2026-08-21",
+        3
+      ],
+      [
+        "2026-08-22",
+        7
+      ],
+      [
+        "2026-08-23",
+        0
+      ],
+      [
+        "2026-08-24",
+        0
+      ],
+      [
+        "2026-08-25",
+        3
+      ],
+      [
+        "2026-08-26",
+        2
+      ],
+      [
+        "2026-08-27",
+        0
+      ],
+      [
+        "2026-08-28",
+        5
+      ],
+      [
+        "2026-08-29",
+        2
+      ],
+      [
+        "2026-08-30",
+        1
+      ],
+      [
+        "2026-08-31",
+        0
+      ],
+      [
+        "2026-09-01",
+        0
+      ],
+      [
+        "2026-09-02",
+        1
+      ],
+      [
+        "2026-09-03",
+        2
+      ],
+      [
+        "2026-09-04",
+        32
+      ],
+      [
+        "2026-09-05",
+        3
+      ],
+      [
+        "2026-09-06",
+        2
+      ],
+      [
+        "2026-09-07",
+        0
+      ],
+      [
+        "2026-09-08",
+        4
+      ],
+      [
+        "2026-09-09",
+        27
+      ],
+      [
+        "2026-09-10",
+        7
+      ],
+      [
+        "2026-09-11",
+        3
+      ],
+      [
+        "2026-09-12",
+        0
+      ],
+      [
+        "2026-09-13",
+        24
+      ],
+      [
+        "2026-09-14",
+        1
+      ],
+      [
+        "2026-09-15",
+        0
+      ],
+      [
+        "2026-09-16",
+        0
+      ],
+      [
+        "2026-09-17",
+        0
+      ],
+      [
+        "2026-09-18",
+        1
+      ],
+      [
+        "2026-09-19",
+        11
+      ],
+      [
+        "2026-09-20",
+        0
+      ],
+      [
+        "2026-09-21",
+        0
+      ],
+      [
+        "2026-09-22",
+        0
+      ],
+      [
+        "2026-09-23",
+        0
+      ],
+      [
+        "2026-09-24",
+        0
+      ],
+      [
+        "2026-09-25",
+        5
+      ],
+      [
+        "2026-09-26",
+        67
+      ],
+      [
+        "2026-09-27",
+        95
+      ],
+      [
+        "2026-09-28",
+        41
+      ],
+      [
+        "2026-09-29",
+        28
+      ],
+      [
+        "2026-09-30",
+        2
+      ],
+      [
+        "2026-10-01",
+        0
+      ],
+      [
+        "2026-10-02",
+        0
+      ],
+      [
+        "2026-10-03",
+        0
+      ],
+      [
+        "2026-10-04",
+        0
+      ],
+      [
+        "2026-10-05",
+        12
+      ],
+      [
+        "2026-10-06",
+        7
+      ],
+      [
+        "2026-10-07",
+        3
+      ],
+      [
+        "2026-10-08",
+        0
+      ],
+      [
+        "2026-10-09",
+        0
+      ],
+      [
+        "2026-10-10",
+        20
+      ],
+      [
+        "2026-10-11",
+        83
+      ],
+      [
+        "2026-10-12",
+        30
+      ],
+      [
+        "2026-10-13",
+        0
+      ],
+      [
+        "2026-10-14",
+        1
+      ],
+      [
+        "2026-10-15",
+        2
+      ],
+      [
+        "2026-10-16",
+        0
+      ],
+      [
+        "2026-10-17",
+        49
+      ],
+      [
+        "2026-10-18",
+        79
+      ],
+      [
+        "2026-10-19",
+        27
+      ],
+      [
+        "2026-10-20",
+        104
+      ],
+      [
+        "2026-10-21",
+        50
+      ],
+      [
+        "2026-10-22",
+        0
+      ],
+      [
+        "2026-10-23",
+        17
+      ],
+      [
+        "2026-10-24",
+        34
+      ],
+      [
+        "2026-10-25",
+        89
+      ],
+      [
+        "2026-10-26",
+        5
+      ],
+      [
+        "2026-10-27",
+        4
+      ],
+      [
+        "2026-10-28",
+        0
+      ],
+      [
+        "2026-10-29",
+        7
+      ],
+      [
+        "2026-10-30",
+        0
+      ],
+      [
+        "2026-10-31",
+        21
+      ],
+      [
+        "2026-11-01",
+        56
+      ],
+      [
+        "2026-11-02",
+        54
+      ],
+      [
+        "2026-11-03",
+        23
+      ],
+      [
+        "2026-11-04",
+        18
+      ],
+      [
+        "2026-11-05",
+        0
+      ],
+      [
+        "2026-11-06",
+        0
+      ],
+      [
+        "2026-11-07",
+        0
+      ],
+      [
+        "2026-11-08",
+        14
+      ],
+      [
+        "2026-11-09",
+        2
+      ],
+      [
+        "2026-11-10",
+        12
+      ],
+      [
+        "2026-11-11",
+        2
+      ],
+      [
+        "2026-11-12",
+        0
+      ],
+      [
+        "2026-11-13",
+        0
+      ],
+      [
+        "2026-11-14",
+        4
+      ],
+      [
+        "2026-11-15",
+        11
+      ],
+      [
+        "2026-11-16",
+        1
+      ],
+      [
+        "2026-11-17",
+        108
+      ],
+      [
+        "2026-11-18",
+        0
+      ],
+      [
+        "2026-11-19",
+        0
+      ],
+      [
+        "2026-11-20",
+        0
+      ],
+      [
+        "2026-11-21",
+        0
+      ],
+      [
+        "2026-11-22",
+        0
+      ],
+      [
+        "2026-11-23",
+        0
+      ],
+      [
+        "2026-11-24",
+        0
+      ],
+      [
+        "2026-11-25",
+        0
+      ],
+      [
+        "2026-11-26",
+        0
+      ],
+      [
+        "2026-11-27",
+        0
+      ],
+      [
+        "2026-11-28",
+        0
+      ],
+      [
+        "2026-11-29",
+        0
+      ],
+      [
+        "2026-11-30",
+        0
+      ],
+      [
+        "2026-12-01",
+        4
+      ],
+      [
+        "2026-12-02",
+        1
+      ]
+    ]
+  },
+  "packages": [
+    {
+      "name": "guidester",
+      "url": "https://pub.dev/packages/guidester",
+      "version": "0.6.1",
+      "published": "2026-10-24T09:06:03.390579Z",
+      "description": "In-app tester feedback for Flutter, self-hosted. Testers tap anywhere, type, and send; comments land on your dashboard with a screenshot, screen name and device context.",
+      "homepage": "https://saurabhupadhyay.in/guidester",
+      "repository": "https://github.com/Saurabh-7973/guidester/tree/main/packages/guidester",
+      "points": 140,
+      "maxPoints": 160,
+      "likes": 0,
+      "downloads30": 175,
+      "platforms": [
+        "Android",
+        "iOS",
+        "web",
+        "macOS",
+        "Windows",
+        "Linux"
+      ],
+      "license": "MIT",
+      "isFlutter": true,
+      "versions": [
+        {
+          "version": "0.5.0",
+          "published": "2026-09-27T04:49:47.001603Z"
+        },
+        {
+          "version": "0.5.1",
+          "published": "2026-09-27T05:04:24.064262Z"
+        },
+        {
+          "version": "0.5.2",
+          "published": "2026-09-27T06:11:25.014514Z"
+        },
+        {
+          "version": "0.5.3",
+          "published": "2026-09-27T06:46:50.436736Z"
+        },
+        {
+          "version": "0.5.4",
+          "published": "2026-09-27T08:39:05.570772Z"
+        },
+        {
+          "version": "0.5.5",
+          "published": "2026-09-27T09:37:45.254969Z"
+        },
+        {
+          "version": "0.5.6",
+          "published": "2026-09-27T14:01:52.972040Z"
+        },
+        {
+          "version": "0.5.7",
+          "published": "2026-09-28T01:46:06.552834Z"
+        },
+        {
+          "version": "0.5.8",
+          "published": "2026-09-29T04:11:55.104171Z"
+        },
+        {
+          "version": "0.6.0",
+          "published": "2026-09-29T09:03:21.536286Z"
+        },
+        {
+          "version": "0.6.1",
+          "published": "2026-10-24T09:06:03.390579Z"
+        }
+      ]
+    }
+  ],
+  "apps": {
+    "in.getsnapdrop.app": {
+      "id": "in.getsnapdrop.app",
+      "title": "Snapdrop: Phone to Figma",
+      "summary": "",
+      "installs": "1,000+",
+      "minInstalls": 1000,
+      "score": null,
+      "ratings": null,
+      "updated": "2026-10-05",
+      "released": "",
+      "version": "",
+      "genre": "",
+      "icon": "https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI",
+      "url": "https://play.google.com/store/apps/details?id=in.getsnapdrop.app",
+      "developer": ""
+    },
+    "com.Saurabh7973.sanatan_guide": {
+      "id": "com.Saurabh7973.sanatan_guide",
+      "title": "Sanatan Guide: Gita & Vedas",
+      "summary": "",
+      "installs": "100+",
+      "minInstalls": 100,
+      "score": null,
+      "ratings": null,
+      "updated": "2026-06-21",
+      "released": "",
+      "version": "",
+      "genre": "",
+      "icon": "https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg",
+      "url": "https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide",
+      "developer": ""
+    },
+    "com.saurabh7973.sahaj": {
+      "id": "com.saurabh7973.sahaj",
+      "title": "Sahaj: Kegel Exercises for Men",
+      "summary": "",
+      "installs": "100+",
+      "minInstalls": 100,
+      "score": null,
+      "ratings": null,
+      "updated": "2026-10-06",
+      "released": "",
+      "version": "",
+      "genre": "",
+      "icon": "https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix",
+      "url": "https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj",
+      "developer": ""
+    },
+    "com.bigul.invest": {
+      "id": "com.bigul.invest",
+      "title": "Bigul: Stocks, Algos, Options",
+      "summary": "",
+      "installs": "500,000+",
+      "minInstalls": 500000,
+      "score": 4.2,
+      "ratings": 1639,
+      "updated": "2026-11-30",
+      "released": "",
+      "version": "",
+      "genre": "",
+      "icon": "https://play-lh.googleusercontent.com/9PVGrfmhIgLXed-6QDaxj9ZKk2DYlBPG1NDKyHtG2NvRrqefwBgc4E4pgLe-dTuzhL_lR_WA9H5cSC4SIoez",
+      "url": "https://play.google.com/store/apps/details?id=com.bigul.invest",
+      "developer": ""
+    }
+  },
+  "developerAppIds": [
+    "com.saurabh7973.sahaj",
+    "com.Saurabh7973.sanatan_guide",
+    "in.getsnapdrop.app"
+  ],
+  "posts": [
+    {
+      "title": "The Claude Code Regression Rerouted My Flutter Workflow. The 4-Tool AI Stack I Use Now.",
+      "url": "https://medium.com/@Saurabh7973/the-claude-code-regression-rerouted-my-flutter-workflow-the-4-tool-ai-stack-i-use-now-37e837fddc2d",
+      "date": "2026-05-17",
+      "categories": [
+        "flutter",
+        "cursor",
+        "ai",
+        "developer-tools",
+        "claude"
+      ]
+    },
+    {
+      "title": "Switching From My First Real Job",
+      "url": "https://medium.com/@Saurabh7973/switching-from-my-first-real-job-e06abd39584d",
+      "date": "2025-08-01",
+      "categories": [
+        "carrer",
+        "negotiation",
+        "job-search",
+        "job-hunting",
+        "jobs"
+      ]
+    },
+    {
+      "title": "Alumni Talk: The Journey from Seats to Stage",
+      "url": "https://medium.com/@Saurabh7973/alumni-talk-the-journey-from-seats-to-stage-923a4b0d3f89",
+      "date": "2025-04-16",
+      "categories": [
+        "resume",
+        "speech",
+        "github",
+        "journey",
+        "linkedin"
+      ]
+    },
+    {
+      "title": "The Hidden Vulnerability: Security Practices Every Flutter Developer Must Know",
+      "url": "https://medium.com/@Saurabh7973/the-hidden-vulnerability-security-practices-every-flutter-developer-must-know-5dff2e9eadac",
+      "date": "2025-03-31",
+      "categories": [
+        "flutter",
+        "flutterdev",
+        "flutter-security",
+        "flutter-app-security",
+        "mobile-app-security"
+      ]
+    },
+    {
+      "title": "A Loss is a Loss No Matter What!",
+      "url": "https://medium.com/@Saurabh7973/a-loss-is-a-loss-no-matter-what-09a8cfcece3b",
+      "date": "2025-01-16",
+      "categories": [
+        "loss",
+        "friendship",
+        "death",
+        "emotions",
+        "love"
+      ]
+    },
+    {
+      "title": "Happy Are You?",
+      "url": "https://medium.com/@Saurabh7973/happy-are-you-ff742dc2181a",
+      "date": "2025-01-12",
+      "categories": [
+        "love",
+        "happiness",
+        "sacrifice",
+        "care",
+        "happy"
+      ]
+    },
+    {
+      "title": "Throne: Does It Really Hold the Power?",
+      "url": "https://medium.com/@Saurabh7973/throne-does-it-really-hold-the-power-00980ba1c247",
+      "date": "2025-01-08",
+      "categories": [
+        "society",
+        "desire",
+        "power",
+        "struggle",
+        "happiness"
+      ]
+    },
+    {
+      "title": "The Story about Skies and Growth",
+      "url": "https://medium.com/@Saurabh7973/the-story-about-skies-and-growth-d88150309e8b",
+      "date": "2025-01-07",
+      "categories": [
+        "sky",
+        "spring",
+        "winter",
+        "rain",
+        "summer"
+      ]
+    },
+    {
+      "title": "Why I chose to walk away from social media platforms",
+      "url": "https://medium.com/@Saurabh7973/why-i-chose-to-walk-away-from-social-media-platforms-6ae876a0ae69",
+      "date": "2024-12-19",
+      "categories": [
+        "mentalhealthawarenessweek",
+        "social-media",
+        "digital-detox",
+        "digital-minimalism",
+        "mindful-living"
+      ]
+    },
+    {
+      "title": "3 Frustrating Issues Every Medium User Needs to Know About",
+      "url": "https://medium.com/@Saurabh7973/3-frustrating-issues-every-medium-user-needs-to-know-about-cbb457e1d78a",
+      "date": "2024-11-21",
+      "categories": [
+        "medium",
+        "user-experience",
+        "publications-on-medium",
+        "publication",
+        "spam"
+      ]
+    }
+  ]
+}
