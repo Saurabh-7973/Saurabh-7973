@@ -17,6 +17,7 @@
     "fast-xml-parser": "5.12.1",
     "google-play-scraper": "10.1.4",
     "opentype.js": "2.0.0",
+    "playwright-core": "1.65.2",
     "yaml": "2.9.1"
   },
   "license": "MIT",

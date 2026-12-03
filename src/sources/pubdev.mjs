@@ -39,6 +39,7 @@ export async function fetchPackage(name) {
     license: (tags.find((t) => t.startsWith('license:') && !['license:fsf-libre', 'license:osi-approved'].includes(t)) ?? '')
       .replace('license:', '').toUpperCase(),
     isFlutter: tags.includes('sdk:flutter'),
+    publisher: (tags.find((t) => t.startsWith('publisher:')) ?? '').slice('publisher:'.length),
     versions: (pkg.versions ?? []).map((v) => ({ version: v.version, published: v.published })),
   };
 }

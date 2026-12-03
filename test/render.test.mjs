@@ -72,3 +72,14 @@ test('model exposes counts the banner uses', () => {
   assert.equal(model.counts.packages, 1);
   assert.equal(model.tiles.length, 3);
 });
+
+test('resume page is one self-contained, current document', async () => {
+  const { renderResumeHtml } = await import('../src/render/resume-pdf.mjs');
+  const doc = renderResumeHtml(model, join(ROOT, 'assets/fonts'));
+  assert.match(doc, /<h1>Saurabh Upadhyay<\/h1>/);
+  assert.match(doc, /Bonanza Portfolio Ltd/);
+  assert.match(doc, /500K\+ installs/);
+  assert.doesNotMatch(doc, /PPFAS/, 'future role leaked into the résumé');
+  assert.doesNotMatch(doc, /undefined|NaN|\{\{/);
+  assert.match(doc, /data:font\/ttf;base64,/);
+});

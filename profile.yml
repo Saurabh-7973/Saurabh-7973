@@ -40,11 +40,13 @@ person:
     - { label: Website, url: "https://saurabhupadhyay.in" }
     - { label: LinkedIn, url: "https://www.linkedin.com/in/saurabh7973/", network: LinkedIn, username: saurabh7973 }
     - { label: Email, url: "mailto:hello@saurabhupadhyay.in" }
+    - { label: Resume (PDF), url: "./resume.pdf" }
     - { label: Google Play, url: "https://play.google.com/store/apps/developer?id=Saurabh-7973", network: Google Play, username: Saurabh-7973 }
     - { label: pub.dev, url: "https://pub.dev/publishers/saurabhupadhyay.in/packages", network: pub.dev, username: saurabhupadhyay.in }
     - { label: Medium, url: "https://medium.com/@Saurabh7973", network: Medium, username: Saurabh7973 }
     - { label: YouTube, url: "https://www.youtube.com/@Saurabh_7973", network: YouTube, username: Saurabh_7973, readme: false }
     - { label: X, url: "https://x.com/Saurabh7973", network: X, username: Saurabh7973, readme: false }
+    - { label: DEV, url: "https://dev.to/saurabh7973", network: DEV, username: saurabh7973, readme: false }
 
 # What the footer says about new roles. Pick one: open | selective | closed
 availability:
@@ -108,8 +110,9 @@ experience:
       Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second
       broker's trading app. Bonanza then hired me in-house.
     highlights:
-      - Built trading flows for Bigul as Bonanza's vendor engineer
+      - Built Bigul's trading flows for Bonanza Portfolio as part of the vendor team
       - Worked on a second broker's trading app in Flutter
+      - Bonanza then hired me in-house
 
   - company: Kanalytics
     position: Mobile Developer Intern
@@ -167,6 +170,10 @@ play:
       url: https://saurabhupadhyay.in/qso-ready
       stack: [Flutter]
 
+# Shown on resume.pdf when filled in, e.g.
+#   - { degree: "B.E. in Computer Engineering", institution: "Your college", end: 2023 }
+education: []
+
 # Packages on pub.dev under this verified publisher — found automatically.
 pubdev:
   publisher: saurabhupadhyay.in
@@ -211,6 +218,7 @@ repos:
     card: "A no-JavaScript site with Lighthouse, axe and link checks in CI."                 # social preview line
     why: Plain HTML and CSS with no JavaScript; Playwright checks every page for sideways scroll at 360, 390 and 1280 px and runs axe, Lighthouse and a link check on each push.
     stack: [HTML, CSS, Playwright, Lighthouse CI, Cloudflare]
+    resume: false                        # keep resume.pdf to one page
   - name: algo-trader
     title: algo-trader
     card: "A daily NSE trading pipeline on GitHub Actions, with GTT orders and Telegram alerts."                 # social preview line
@@ -221,7 +229,7 @@ writing:
   feed: https://medium.com/feed/@Saurabh7973
   profile: https://medium.com/@Saurabh7973
   all: https://saurabhupadhyay.in/writing
-  followers: 241            # update by hand now and then
+  followers: 241            # fallback; the build reads the live count from Medium
   posts: 19
   latest_count: 3
   # Only posts tagged with at least one of these topics show up (Medium tags,

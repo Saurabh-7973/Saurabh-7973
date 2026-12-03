@@ -46,6 +46,11 @@
         "network": "X",
         "username": "Saurabh7973",
         "url": "https://x.com/Saurabh7973"
+      },
+      {
+        "network": "DEV",
+        "username": "saurabh7973",
+        "url": "https://dev.to/saurabh7973"
       }
     ]
   },
@@ -73,8 +78,9 @@
       "endDate": "2025-07",
       "summary": "Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second broker's trading app. Bonanza then hired me in-house.",
       "highlights": [
-        "Built trading flows for Bigul as Bonanza's vendor engineer",
-        "Worked on a second broker's trading app in Flutter"
+        "Built Bigul's trading flows for Bonanza Portfolio as part of the vendor team",
+        "Worked on a second broker's trading app in Flutter",
+        "Bonanza then hired me in-house"
       ]
     },
     {

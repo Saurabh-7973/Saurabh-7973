@@ -21,3 +21,13 @@ export function parseFeed(xml) {
 export async function fetchFeed(url) {
   return parseFeed(await request(url, { as: 'text', headers: { accept: 'application/rss+xml, application/xml' } }));
 }
+
+/** Follower count from a public Medium profile page ("241 followers"). */
+export async function fetchMediumFollowers(profileUrl) {
+  const page = await request(profileUrl, { as: 'text', headers: { accept: 'text/html' } });
+  const m = page.match(/([\d.,]+)\s*(K|M)?\s+[Ff]ollowers/);
+  if (!m) throw new Error('no follower count on the profile page');
+  const n = Number(m[1].replace(/,/g, '')) * (m[2] === 'K' ? 1000 : m[2] === 'M' ? 1e6 : 1);
+  if (!Number.isFinite(n) || n <= 0) throw new Error(`odd follower count "${m[0]}"`);
+  return Math.round(n);
+}

@@ -20,10 +20,11 @@ import { replaceBlocks } from './lib/markers.mjs';
 import { fetchRepos, fetchContributions } from './sources/github.mjs';
 import { fetchPublisher } from './sources/pubdev.mjs';
 import { fetchApps, fetchDeveloperAppIds } from './sources/play.mjs';
-import { fetchFeed } from './sources/feed.mjs';
+import { fetchFeed, fetchMediumFollowers } from './sources/feed.mjs';
 import { renderBlocks } from './render/readme.mjs';
 import { renderBanner } from './render/banner.mjs';
 import { renderResume, renderLlms, renderRecruiters } from './render/documents.mjs';
+import { renderResumeHtml, writeResumePdf } from './render/resume-pdf.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = new Map(process.argv.slice(2).map((a) => {
@@ -81,7 +82,11 @@ export async function collect(cfg, cache, { offline }) {
     })
     : [];
 
-  return { repos, contributions, packages, developerAppIds, apps, posts };
+  const mediumFollowers = cfg.writing?.profile
+    ? await cache.use('writing.followers', () => fetchMediumFollowers(cfg.writing.profile), { offline })
+    : undefined;
+
+  return { repos, contributions, packages, developerAppIds, apps, posts, mediumFollowers };
 }
 
 export function render(cfg, live, today, root = ROOT) {
@@ -98,7 +103,7 @@ export function render(cfg, live, today, root = ROOT) {
   files['resume.json'] = renderResume(model);
   files['llms.txt'] = renderLlms(model);
   files['RECRUITERS.md'] = renderRecruiters(model);
-  return { model, files };
+  return { model, files, resumeHtml: renderResumeHtml(model, fonts) };
 }
 
 async function main() {
@@ -108,7 +113,7 @@ async function main() {
 
   const cache = new SourceCache(join(ROOT, 'data/cache.json'));
   const live = await collect(cfg, cache, { offline });
-  const { model, files } = render(cfg, live, today);
+  const { model, files, resumeHtml } = render(cfg, live, today);
 
   for (const [rel, content] of Object.entries(files)) {
     const abs = join(ROOT, rel);
@@ -116,6 +121,14 @@ async function main() {
     writeFileSync(abs, content);
   }
   if (!offline) cache.save();
+
+  // resume.pdf: printed with the runner's Chrome; skipped (not failed) without one.
+  const pdf = await writeResumePdf(resumeHtml, join(ROOT, 'resume.pdf')).catch((err) => ({ ok: false, reason: err.message }));
+  cache.report.push({
+    key: 'resume.pdf',
+    status: pdf.ok ? `built, ${pdf.pages} page${pdf.pages === 1 ? '' : 's'}` : 'skipped',
+    error: pdf.ok ? (pdf.pages > 1 ? 'runs past one page — trim profile.yml' : undefined) : pdf.reason,
+  });
 
   const width = Math.max(...cache.report.map((r) => r.key.length));
   console.log(`Profile built for ${today}${offline ? ' (offline)' : ''}`);

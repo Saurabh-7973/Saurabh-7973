@@ -10,7 +10,7 @@
 <!-- profile:intro -->
 I'm Saurabh, a mobile engineer in Mumbai. By day I build **Bigul**, Bonanza Portfolio's stock-trading app (500K+ installs on Google Play), in Flutter: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
-[Website](https://saurabhupadhyay.in) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) · [Email](mailto:hello@saurabhupadhyay.in) · [Google Play](https://play.google.com/store/apps/developer?id=Saurabh-7973) · [pub.dev](https://pub.dev/publishers/saurabhupadhyay.in/packages) · [Medium](https://medium.com/@Saurabh7973)
+[Website](https://saurabhupadhyay.in) · [LinkedIn](https://www.linkedin.com/in/saurabh7973/) · [Email](mailto:hello@saurabhupadhyay.in) · [Resume (PDF)](./resume.pdf) · [Google Play](https://play.google.com/store/apps/developer?id=Saurabh-7973) · [pub.dev](https://pub.dev/publishers/saurabhupadhyay.in/packages) · [Medium](https://medium.com/@Saurabh7973)
 <!-- /profile:intro -->
 
 ### Apps I've shipped
@@ -129,5 +129,5 @@ Built Bigul for Bonanza Portfolio as part of the vendor team, plus a second brok
 <!-- profile:footer -->
 **Not looking right now, but always glad to talk about mobile engineering in fintech.** [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in)
 
-<sub>For recruiters and AI agents: [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 3 Dec 2026.</sub>
+<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 3 Dec 2026.</sub>
 <!-- /profile:footer -->

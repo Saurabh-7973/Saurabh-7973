@@ -53,6 +53,7 @@ Availability: Not looking right now, but always glad to talk about mobile engine
 
 ## Machine-readable
 
+- [resume.pdf](https://github.com/Saurabh-7973/Saurabh-7973/blob/main/resume.pdf): one-page résumé, rebuilt daily
 - [resume.json](https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/resume.json): JSON Resume 1.0.0
 - [RECRUITERS.md](https://github.com/Saurabh-7973/Saurabh-7973/blob/main/RECRUITERS.md): one-page brief
 - [profile.yml](https://github.com/Saurabh-7973/Saurabh-7973/blob/main/profile.yml): the source all of this is built from

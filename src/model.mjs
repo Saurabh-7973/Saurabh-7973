@@ -28,7 +28,7 @@ export function buildModel(cfg, live, today) {
   const workApps = buildWorkApps(roles, L.apps);
   const packages = buildPackages(cfg.pubdev, L.packages);
   const repos = buildRepos(cfg.repos ?? [], L.repos);
-  const writing = buildWriting(cfg.writing ?? {}, L.posts);
+  const writing = buildWriting({ ...(cfg.writing ?? {}), followers: live.mediumFollowers ?? cfg.writing?.followers }, L.posts);
   const contributions = buildContributions(L.contributions);
 
   const vars = {
@@ -89,6 +89,7 @@ export function buildModel(cfg, live, today) {
     tiles,
     log,
     skills: cfg.skills ?? [],
+    education: cfg.education ?? [],
     counts: { apps: apps.length, packages: packages.length, products: apps.length + packages.length },
     vars,
   };
@@ -210,6 +211,7 @@ export function buildPackages(pubdev = {}, livePackages = []) {
       downloads30: live.downloads30 ?? null,
       platforms: live.platforms ?? [],
       license: live.license ?? '',
+      publisher: live.publisher ?? '',
       source: o.source ?? live.repository ?? '',
       try: o.try ?? '',
       dashboard: o.dashboard ?? '',
@@ -242,6 +244,7 @@ export function buildRepos(list, liveRepos) {
         pushedAt: live?.pushedAt ? toDay(live.pushedAt) : '',
         createdAt: live?.createdAt ? toDay(live.createdAt) : '',
         license: live?.license ?? '',
+        resume: r.resume !== false,
       };
     })
     .filter(Boolean);

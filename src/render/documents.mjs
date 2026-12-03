@@ -148,6 +148,7 @@ export function renderLlms(m) {
   out.push('');
 
   out.push('## Machine-readable', '');
+  out.push(`- [resume.pdf](https://github.com/${p.github}/${p.github}/blob/main/resume.pdf): one-page résumé, rebuilt daily`);
   out.push(`- [resume.json](${RAW(p.github)}/resume.json): JSON Resume 1.0.0`);
   out.push(`- [RECRUITERS.md](https://github.com/${p.github}/${p.github}/blob/main/RECRUITERS.md): one-page brief`);
   out.push(`- [profile.yml](https://github.com/${p.github}/${p.github}/blob/main/profile.yml): the source all of this is built from`);
@@ -163,7 +164,7 @@ export function renderRecruiters(m) {
   const bigul = m.workApps[0];
   const lines = [];
   lines.push(`# ${p.name} — recruiter brief`, '');
-  lines.push(`<sub>Generated from [profile.yml](./profile.yml) and live data on ${longDay(m.today)}. Machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>`, '');
+  lines.push(`<sub>Generated from [profile.yml](./profile.yml) and live data on ${longDay(m.today)}. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>`, '');
   lines.push(`**TL;DR** — ${m.intro}`, '');
   lines.push('| | |', '|:--|:--|');
   lines.push(`| **Role now** | ${cur ? `${cur.position}, ${cur.company}${cur.product ? ` (${cur.product})` : ''}` : '—'} |`);

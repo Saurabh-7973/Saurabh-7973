@@ -157,7 +157,11 @@ export function renderBanner(model, themeName, fontsDir, layout = 'wide') {
   return [
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-labelledby="title desc">`,
     `<title id="title">${title}</title><desc id="desc">${desc}</desc>`,
-    '<style>@media (prefers-reduced-motion: reduce){.pulse{display:none}}</style>',
+    '<style>.draw{stroke-dasharray:1;animation:draw 1.9s cubic-bezier(.2,.7,.2,1) .25s both}'
+      + '.fade{animation:fade .9s ease-out 1.5s both}'
+      + '@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}'
+      + '@keyframes fade{from{opacity:0}to{opacity:1}}'
+      + '@media (prefers-reduced-motion: reduce){.pulse{display:none}.draw,.fade{animation:none}}</style>',
     '<defs>',
     `<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="${T.dot}" opacity="${T.dotOpacity}"/></pattern>`,
     `<radialGradient id="fade" cx="${tall ? '70%' : '78%'}" cy="18%" r="75%"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>`,
@@ -194,10 +198,10 @@ function chart(series, box, T) {
   }).join('');
   return [
     grid,
-    `<path d="${area}" fill="url(#area)"/>`,
-    `<path d="${line}" fill="none" stroke="${T.accent}" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>`,
-    `<circle cx="${round(ex)}" cy="${round(ey)}" r="8" fill="${T.accent}" opacity="0.18"/>`,
-    `<circle cx="${round(ex)}" cy="${round(ey)}" r="3.5" fill="${T.accent}" stroke="${T.page}" stroke-width="1.5"/>`,
+    `<path class="fade" d="${area}" fill="url(#area)"/>`,
+    `<path class="draw" pathLength="1" d="${line}" fill="none" stroke="${T.accent}" stroke-width="2.25" stroke-linejoin="round" stroke-linecap="round"/>`,
+    `<g class="fade"><circle cx="${round(ex)}" cy="${round(ey)}" r="8" fill="${T.accent}" opacity="0.18"/>`,
+    `<circle cx="${round(ex)}" cy="${round(ey)}" r="3.5" fill="${T.accent}" stroke="${T.page}" stroke-width="1.5"/></g>`,
   ].join('');
 }
 

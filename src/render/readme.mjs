@@ -80,6 +80,7 @@ function oss(m) {
       p.points !== null && p.maxPoints && p.points >= (p.showPointsFrom ?? 0) ? `\`${p.points}/${p.maxPoints} pub points\`` : '',
       p.downloads30 >= 50 ? `\`${p.downloads30.toLocaleString('en-US')} downloads / 30 days\`` : '',
       p.likes > 0 ? `\`${p.likes} likes\`` : '',
+      p.publisher ? '`verified publisher`' : '',
       p.license ? `\`${p.license}\`` : '',
     ].filter(Boolean).join(' ');
     const platforms = p.platforms.length ? `${p.platforms.join(' · ')}` : '';
@@ -172,7 +173,7 @@ function footer(m) {
   if (m.availability.text) lines.push(`**${md(m.availability.text)}** [${p.email}](mailto:${p.email})`);
   lines.push(
     '',
-    `<sub>For recruiters and AI agents: [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). `
+    `<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). `
       + `This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). `
       + `Last run ${longDay(m.today)}.</sub>`,
   );
