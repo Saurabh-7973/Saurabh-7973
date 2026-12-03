@@ -15,19 +15,19 @@ I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, 
 ### Apps I've shipped
 
 <!-- profile:products -->
-<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://play-lh.googleusercontent.com/z41GI8kN3A6Sx_BgMz4PLyQKM83tFXVhzVcv27Y0SlrjlAhMaPIXGZmNPiowaca1rR42HIp0M_wpcfq4pE2AnuI=s128-rw" align="left" width="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
+<a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/icons/in.getsnapdrop.app.svg" align="left" width="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
 Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.<br>
 <sub>Android app + Figma plugin over a Socket.IO relay · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://play-lh.googleusercontent.com/czut8Z9iscvbh-TKKb2Dby9KE-HNnCpaAlNquKWbevk1t42VOIjMp4j6BKTgkA-znwnvSZcMa82bitBL7mCdwg=s128-rw" align="left" width="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
+<a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/icons/com.Saurabh7973.sanatan_guide.svg" align="left" width="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
 The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.<br>
 <sub>Offline SQLite; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
 
 <br clear="left">
 
-<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://play-lh.googleusercontent.com/eKE2hJ2-CnJSAfj6agdZ99xW0TphyxQHY70HrLPTLjSHbH2jWoEHQM8h-mWpBBVgKKPqYT7WyiCHD8RU01Ix=s128-rw" align="left" width="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
+<a href="https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/icons/com.saurabh7973.sahaj.svg" align="left" width="64" alt="Sahaj icon"></a> **[Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)** — in-app purchase<br>
 Guided men's wellness training, unlocked once — no subscription, nothing on a server.<br>
 <sub>Play Billing + RevenueCat; data stays on the phone · Flutter · in_app_purchase · RevenueCat</sub>
 
