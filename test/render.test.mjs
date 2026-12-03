@@ -82,9 +82,20 @@ test('an app without an icon file falls back to the Play image, still without a 
 test('experience lists jobs first with their highlights as bullets, side work after', () => {
   const block = files['README.md'].split('<!-- profile:experience -->')[1].split('<!-- /profile:experience -->')[0];
   const heads = [...block.matchAll(/^\*\*([^*]+)\*\* · /gm)].map((x) => x[1]);
-  assert.deepEqual(heads, ['Flutter Developer', 'Junior Flutter Developer', 'Independent developer']);
-  assert.match(block, /^- Audited four trading modules/m);
-  assert.match(block, /Earlier: Mobile Developer Intern, Kanalytics/);
+  assert.deepEqual(heads, ['Flutter Developer', 'Junior Flutter Developer', 'Mobile Developer Intern', 'Independent developer']);
+  assert.match(block, /^- Unified the equity and F&O order pads/m);
+  assert.doesNotMatch(block, /object Object|\{\{/);
+});
+
+test('education shows on the README and in every recruiter document', () => {
+  const block = files['README.md'].split('<!-- profile:education -->')[1].split('<!-- /profile:education -->')[0];
+  assert.match(block, /\*\*MCA\*\* · University of Mumbai · 2023 · 8\.90 CGPA/);
+  assert.match(block, /1st place for a published research paper/);
+  const resume = JSON.parse(files['resume.json']);
+  assert.deepEqual(resume.education.map((e) => [e.studyType, e.area, e.endDate]), [["Master's", 'Computer Applications', '2023'], ["Bachelor's", 'Information Technology', '2021']]);
+  assert.equal(resume.awards[0].awarder, 'VJTI, Mumbai');
+  assert.match(files['llms.txt'], /## Education\n\n- MCA \(Computer Applications\), University of Mumbai, 2023, 8\.90 CGPA/);
+  assert.match(files['RECRUITERS.md'], /\| \*\*Experience\*\* \| 3\+ years of professional Flutter/);
 });
 
 test('resume.json follows JSON Resume and carries the work history', () => {

@@ -17,13 +17,13 @@ I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, 
 <!-- profile:products -->
 <a href="https://play.google.com/store/apps/details?id=in.getsnapdrop.app"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/icons/in.getsnapdrop.app.svg" align="left" width="64" alt="Snapdrop icon"></a> **[Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)** — **1K+ installs** · 7 languages<br>
 Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.<br>
-<sub>Android app + Figma plugin over a Socket.IO relay · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
+<sub>Android app + Figma plugin over a Socket.IO relay; QR pairing ties the phone to the plugin session, 10 MB/s transfers · Flutter · Socket.IO · Node.js · Firebase · [Source](https://github.com/Saurabh-7973/snapdrop) · [Demo](https://youtu.be/75HMiw8DooA)</sub>
 
 <br clear="left">
 
 <a href="https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide"><img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/icons/com.Saurabh7973.sanatan_guide.svg" align="left" width="64" alt="Sanatan Guide icon"></a> **[Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide)** — 32 texts · 133,613 verses<br>
 The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.<br>
-<sub>Offline SQLite; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
+<sub>Python parsers with Indic transliteration build its offline SQLite from public-domain sources; Gemini Q&A behind a circuit breaker · Flutter · Riverpod · Drift · Python · Gemini API · [Source](https://github.com/Saurabh-7973/sanatan_guide)</sub>
 
 <br clear="left">
 
@@ -61,32 +61,45 @@ Worth reading in the code:
 
 <!-- profile:experience -->
 **Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) · Aug 2025 – now<br>
-In-house on Bigul, Bonanza's stock-trading app, after two years building it from the vendor side.<br>
+Hired in-house after two years building Bigul on the vendor side: the group's investment super-app, and Bigul's core trading modules.<br>
 <sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
 
-- Order entry for equity, F&O, currency and commodity — order pad with inline validation, order book, positions and price alerts
-- Audited four trading modules against BA specs and sprint plans (106 sections) and traced a cluster of blocked alert features to one missing backend integration
-- Fixed the F&O bracket-order stop-loss spread (safer defaults, 5% stop-loss and 8% target) and USDINR currency-derivative order bugs
-- Option chain with Greeks through the optiongreek SDK
-- Moved the app to a dark-first design-token system
-- Now on Bonanza's new in-house investing app, in Flutter
+- Building the group's investment super-app in Flutter: mutual funds, SIPs, IPOs, equity and basket orders, research
+- Build and maintain Bigul's core trading modules — order pad, order book, position book, alerts — with Riverpod and MobX
+- Unified the equity and F&O order pads into one segment-driven architecture, removing duplicate logic across segments
+- Built an inline validation layer for the equity order pad that stops invalid orders before they reach the API
+- Audited 106 feature sections across four modules against BA and design specs to set release priorities, and traced a cluster of blocked alerts to one missing backend integration
+- Led the app-wide move to a dark-mode-first design-token system
+- Integrated option-chain Greeks through the optiongreek SDK; fixed the bracket-order stop-loss spread and USDINR currency-derivative order bugs
 
 **Junior Flutter Developer** · Intellect Software Solutions · Sep 2023 – Jul 2025<br>
-Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
+On the vendor team that built Bigul, Bonanza Portfolio's retail trading app (now 500K+ installs), and on a second broker's app.
 
-- Built trading flows for Bigul, Bonanza Portfolio's app (now 500K+ installs)
+- Built Bigul for Bonanza as their vendor partner — order placement, basket trading, IPOs, MTF and partial orders
+- Cut API latency by 30% with leaner REST usage; built a modular portfolio system behind a 25% rise in daily active users
+- Integrated Razorpay, Firebase Crashlytics and Analytics, CleverTap, AppsFlyer and fl_chart
 - Worked on a second broker's trading app in Flutter
-- Bonanza hired me in-house in August 2025
+- Hired directly by Bonanza in August 2025 to carry on with the platform in-house
+
+**Mobile Developer Intern** · Kanalytics · Jan 2023 – Jun 2023
+
+- Migrated the app from Cordova to Capacitor, added six modules including voice commands, and cut load time by 20%
 
 **Independent developer** · [saurabhupadhyay.in](https://saurabhupadhyay.in) · Apr 2024 – now<br>
 My own products, alongside the day job: design, code, release and support.
 
-- Shipped three Android apps to Google Play solo (Snapdrop, Sanatan Guide and Sahaj), through closed testing, policy reviews and releases
+- Shipped three Android apps to Google Play solo (Snapdrop, Sanatan Guide and Sahaj) — each through Play's 14-day, 12-tester closed test, policy review and release
 - Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
 - Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
-
-<sub>Earlier: Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)</sub>
 <!-- /profile:experience -->
+
+### Education
+
+<!-- profile:education -->
+**MCA** · University of Mumbai · 2023 · 8.90 CGPA<br>
+**B.Sc. IT** · University of Mumbai · 2021 · 8.48 CGPA<br>
+1st place for a published research paper on advanced Android app development · VJTI, Mumbai
+<!-- /profile:education -->
 
 ### How I work
 
@@ -133,10 +146,11 @@ My own products, alongside the day job: design, code, release and support.
 ### Toolbox
 
 <!-- profile:toolbox -->
-- **Mobile** — Flutter · Dart · Riverpod · MobX · Drift · GoRouter · React Native · Expo · TypeScript
-- **Fintech** — Order entry for equity, F&O, currency and commodity · Option-chain Greeks · Returns and XIRR · Broker APIs (Angel One SmartAPI, Zerodha Kite Connect) · Google Play Billing · RevenueCat
-- **Backend** — Supabase (Postgres, row-level security, Edge Functions) · Firebase · Node.js · Socket.IO · SQLite
-- **Shipping** — Google Play Console (closed testing, staged rollouts, policy reviews) · GitHub Actions · App Store Optimization · Localization (7 languages)
+- **Mobile** — Flutter · Dart · Riverpod · BLoC · Provider · MobX · Drift · GoRouter · MVVM · Clean Architecture · React Native · Expo · TypeScript · Java · Ionic / Capacitor
+- **Fintech** — Equity, F&O, currency and commodity order entry · IPO, MTF, basket and partial orders · Option-chain Greeks · Returns and XIRR · Angel One and Zerodha broker APIs · Razorpay · Google Play Billing · RevenueCat
+- **Backend** — Supabase (Postgres, row-level security, Edge Functions) · Firebase · Node.js · Socket.IO · SQLite · Python
+- **Integrations** — Firebase Crashlytics and Analytics · CleverTap · AppsFlyer · fl_chart
+- **Shipping** — Google Play Console (closed testing, staged rollouts, policy reviews) · GitHub Actions · App Store Optimization · Localization (7 languages) · Figma
 - **Quality** — Widget and golden tests · Jest · Playwright · Lighthouse CI · axe (WCAG 2.2 AA) · Mutation-tested SQL suites
 - **AI-assisted engineering** — Claude Code · Cursor · Gemini API
 <!-- /profile:toolbox -->

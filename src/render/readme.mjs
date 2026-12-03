@@ -16,6 +16,7 @@ export function renderBlocks(model) {
     oss: oss(model),
     code: code(model),
     experience: experience(model),
+    education: education(model),
     log: log(model),
     writing: writing(model),
     toolbox: toolbox(model),
@@ -127,6 +128,12 @@ function code(m) {
     ]);
     return `- **[${md(r.title)}](${r.url})** — ${md(r.why)}${meta ? `<br><sub>${meta}</sub>` : ''}`;
   }).join('\n');
+}
+
+function education(m) {
+  const rows = (m.education ?? []).map((e) => `**${md(e.degree)}** · ${dots([md(e.institution ?? ''), e.end ? String(e.end) : '', e.score ? md(e.score) : ''])}`);
+  const awards = (m.awards ?? []).map((a) => `${md(a.title)}${a.awarder ? ` · ${md(a.awarder)}` : ''}`);
+  return [...rows, ...awards].join('<br>\n');
 }
 
 function experience(m) {

@@ -25,7 +25,7 @@ const font = (dir, file) => `data:font/ttf;base64,${readFileSync(join(dir, file)
 const bare = (url) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
 const strong = (text) => html(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 
-export function renderResumeHtml(m, fontsDir) {
+export function renderResumeHtml(m, fontsDir, { writing: withWriting = true } = {}) {
   const p = m.person;
   const linkedin = p.links.find((l) => l.label === 'LinkedIn')?.url;
   const contact = [
@@ -59,8 +59,9 @@ export function renderResumeHtml(m, fontsDir) {
   const pkgs = m.packages.map((pk) => `<li><b><a href="${pk.url}">${html(pk.name)}</a></b> — ${html(pk.title || pk.blurb)} <em>${html(dots([pk.version ? `v${pk.version} on pub.dev` : '', pk.platforms.length ? `${pk.platforms.length} platforms` : '', pk.license], ' · '))}</em><br><span class="stack">Flutter · Dart · Supabase · Postgres row-level security · Deno</span></li>`).join('');
   const code = m.repos.filter((r) => r.resume !== false && !m.apps.some((a) => a.source === r.url)).map((r) => `<li><b><a href="${r.url}">${html(r.title)}</a></b> — ${html(r.why)}</li>`).join('');
   const skills = m.skills.map((s) => `<tr><th>${html(s.name)}</th><td>${html(s.keywords.join(' · '))}</td></tr>`).join('');
-  const writing = m.writing.selected.slice(0, 2).map((w) => `<li><a href="${w.url}">${html(w.title.replace(/\.$/, ''))}</a> <time>${monthYear(w.date)}</time></li>`).join('');
-  const education = (m.education ?? []).map((e) => `<li><b>${html(e.degree ?? '')}</b>${e.institution ? ` · ${html(e.institution)}` : ''}${e.end ? ` <time>${html(String(e.end))}</time>` : ''}</li>`).join('');
+  const writing = !withWriting ? '' : m.writing.selected.slice(0, 2).map((w) => `<li><a href="${w.url}">${html(w.title.replace(/\.$/, ''))}</a> <time>${monthYear(w.date)}</time></li>`).join('');
+  const education = (m.education ?? []).map((e) => `<li><b>${html(e.degree ?? '')}</b>${e.institution ? ` · ${html(e.institution)}` : ''}${e.score ? ` · ${html(e.score)}` : ''}${e.end ? ` <time>${html(String(e.end))}</time>` : ''}</li>`).join('')
+    + (m.awards ?? []).map((a) => `<li class="award">${html(a.title)}${a.awarder ? ` · ${html(a.awarder)}` : ''}</li>`).join('');
 
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${html(p.name)} — Résumé</title>
 <style>
@@ -98,6 +99,7 @@ li.metric{color:#2F59ED}
 em{font-style:normal;color:#2F59ED}
 .stack{font:7.2pt Mono,monospace;color:#71717a}
 table{border-collapse:collapse;width:100%}
+.edu{display:grid;grid-template-columns:1fr 1fr;column-gap:12pt}.edu .award{grid-column:1/-1}
 th{font:600 8.4pt Text,sans-serif;text-align:left;vertical-align:top;padding:1.2pt 10pt 1.2pt 0;white-space:nowrap;width:1%}
 td{padding:1.2pt 0;color:#27272a}
 footer{margin-top:9pt;padding-top:5pt;border-top:.6pt solid #e4e4e7;font:7pt Mono,monospace;color:#a1a1aa}
@@ -116,7 +118,7 @@ ${roles}
 ${code ? `<h2>Code worth reading</h2><ul class="list">${code}</ul>` : ''}
 <h2>Skills</h2>
 <table>${skills}</table>
-${education ? `<h2>Education</h2><ul class="list">${education}</ul>` : ''}
+${education ? `<h2>Education</h2><ul class="list edu">${education}</ul>` : ''}
 ${writing ? `<h2>Writing</h2><ul class="list">${writing}</ul>` : ''}
 <footer>Live version: github.com/${html(p.github)} · rebuilt from live data on ${longDay(m.today)}</footer>
 </body></html>`;

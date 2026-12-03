@@ -25,3 +25,9 @@ test('headline_accent must be the end of the headline', () => {
   cfg.person.headline_accent = 'nope';
   assert.throws(() => validate(cfg), /headline_accent/);
 });
+
+test('a highlight YAML read as a map is caught before it prints as [object Object]', () => {
+  const cfg = structuredClone(config());
+  cfg.experience[1].highlights = [{ 'Building the app in Flutter': 'mutual funds, SIPs' }];
+  assert.throws(() => validate(cfg), /highlights\[0\] is not plain text/);
+});

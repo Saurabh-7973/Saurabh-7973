@@ -33,6 +33,7 @@ person:
   timezone: Asia/Kolkata
   email: hello@saurabhupadhyay.in
   website: https://saurabhupadhyay.in
+  experience_since: 2023-09           # first Flutter job; "3+ years" is counted from here
   languages:
     - { language: English, fluency: Professional working proficiency }
     - { language: Hindi, fluency: Native speaker }
@@ -88,17 +89,18 @@ experience:
     start: 2025-08
     end: 2027-02-05
     summary: >-
-      In-house on Bigul, Bonanza's stock-trading app, after two years building it
-      from the vendor side.
+      Hired in-house after two years building Bigul on the vendor side: the group's
+      investment super-app, and Bigul's core trading modules.
     # Most important first: resume.pdf shows the first resume_highlights of them.
     resume_highlights: 4
     highlights:
-      - Order entry for equity, F&O, currency and commodity — order pad with inline validation, order book, positions and price alerts
-      - Audited four trading modules against BA specs and sprint plans (106 sections) and traced a cluster of blocked alert features to one missing backend integration
-      - Fixed the F&O bracket-order stop-loss spread (safer defaults, 5% stop-loss and 8% target) and USDINR currency-derivative order bugs
-      - Option chain with Greeks through the optiongreek SDK
-      - Moved the app to a dark-first design-token system
-      - Now on Bonanza's new in-house investing app, in Flutter
+      - "Building the group's investment super-app in Flutter: mutual funds, SIPs, IPOs, equity and basket orders, research"
+      - Build and maintain Bigul's core trading modules — order pad, order book, position book, alerts — with Riverpod and MobX
+      - Unified the equity and F&O order pads into one segment-driven architecture, removing duplicate logic across segments
+      - Built an inline validation layer for the equity order pad that stops invalid orders before they reach the API
+      - Audited 106 feature sections across four modules against BA and design specs to set release priorities, and traced a cluster of blocked alerts to one missing backend integration
+      - Led the app-wide move to a dark-mode-first design-token system
+      - Integrated option-chain Greeks through the optiongreek SDK; fixed the bracket-order stop-loss spread and USDINR currency-derivative order bugs
     intro: >-
       I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**,
       Bonanza Portfolio's Flutter stock-trading app ({{installs:com.bigul.invest}}
@@ -111,12 +113,17 @@ experience:
     location: Borivali, Mumbai
     start: 2023-09
     end: 2025-07
+    client: Bonanza Portfolio Ltd (Bigul)
     summary: >-
-      Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
+      On the vendor team that built Bigul, Bonanza Portfolio's retail trading app
+      (now {{installs:com.bigul.invest}} installs), and on a second broker's app.
+    resume_highlights: 2                 # the integrations are in Skills
     highlights:
-      - Built trading flows for Bigul, Bonanza Portfolio's app (now {{installs:com.bigul.invest}} installs)
+      - Built Bigul for Bonanza as their vendor partner — order placement, basket trading, IPOs, MTF and partial orders
+      - Cut API latency by 30% with leaner REST usage; built a modular portfolio system behind a 25% rise in daily active users
+      - Integrated Razorpay, Firebase Crashlytics and Analytics, CleverTap, AppsFlyer and fl_chart
       - Worked on a second broker's trading app in Flutter
-      - Bonanza hired me in-house in August 2025
+      - Hired directly by Bonanza in August 2025 to carry on with the platform in-house
 
   # Side work, listed after the jobs. Products themselves are under play/pubdev.
   - company: saurabhupadhyay.in
@@ -128,7 +135,7 @@ experience:
     summary: >-
       My own products, alongside the day job: design, code, release and support.
     highlights:
-      - Shipped {{apps_words}} Android {{apps_noun}} to Google Play solo ({{app_names}}), through closed testing, policy reviews and releases
+      - Shipped {{apps_words}} Android {{apps_noun}} to Google Play solo ({{app_names}}) — each through Play's 14-day, 12-tester closed test, policy review and release
       - Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
       - Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
 
@@ -136,8 +143,10 @@ experience:
     position: Mobile Developer Intern
     start: 2023-01
     end: 2023-06
-    summary: ""                          # add a line about what you built there
-    highlights: []
+    location: Mumbai
+    summary: ""
+    highlights:
+      - Migrated the app from Cordova to Capacitor, added six modules including voice commands, and cut load time by 20%
 
 # Apps on Google Play. Installs, rating, update date and icon are live.
 # Any app on the developer page that isn't listed here is added automatically
@@ -153,7 +162,7 @@ play:
       short: Snapdrop
       tagline: Phone photos straight into Figma — scan the plugin's QR code, pick up to ten.
       proof: [7 languages]
-      detail: Android app + Figma plugin over a Socket.IO relay
+      detail: Android app + Figma plugin over a Socket.IO relay; QR pairing ties the phone to the plugin session, 10 MB/s transfers
       stack: [Flutter, Socket.IO, Node.js, Firebase]
       source: https://github.com/Saurabh-7973/snapdrop
       demo: https://youtu.be/75HMiw8DooA
@@ -162,8 +171,8 @@ play:
       short: Sanatan Guide
       tagline: The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads.
       proof: ["32 texts", "133,613 verses"]
-      detail: Offline SQLite; Gemini Q&A behind a circuit breaker
-      stack: [Flutter, Riverpod, Drift, Gemini API]
+      detail: Python parsers with Indic transliteration build its offline SQLite from public-domain sources; Gemini Q&A behind a circuit breaker
+      stack: [Flutter, Riverpod, Drift, Python, Gemini API]
       source: https://github.com/Saurabh-7973/sanatan_guide
     - id: com.saurabh7973.sahaj
       name: Sahaj
@@ -188,9 +197,24 @@ play:
       url: https://saurabhupadhyay.in/qso-ready
       stack: [Flutter]
 
-# Shown on resume.pdf when filled in, e.g.
-#   - { degree: "B.E. in Computer Engineering", institution: "Your college", end: 2023 }
-education: []
+# On the README, resume.pdf, resume.json, llms.txt and RECRUITERS.md.
+education:
+  - degree: MCA
+    area: Computer Applications
+    study_type: Master's
+    institution: University of Mumbai
+    end: 2023
+    score: 8.90 CGPA
+  - degree: B.Sc. IT
+    area: Information Technology
+    study_type: Bachelor's
+    institution: University of Mumbai
+    end: 2021
+    score: 8.48 CGPA
+
+awards:
+  - title: 1st place for a published research paper on advanced Android app development
+    awarder: VJTI, Mumbai
 
 # Packages on pub.dev under this verified publisher — found automatically.
 pubdev:
@@ -281,13 +305,15 @@ log:
 
 skills:
   - name: Mobile
-    keywords: [Flutter, Dart, Riverpod, MobX, Drift, GoRouter, React Native, Expo, TypeScript]
+    keywords: [Flutter, Dart, Riverpod, BLoC, Provider, MobX, Drift, GoRouter, MVVM, Clean Architecture, React Native, Expo, TypeScript, Java, Ionic / Capacitor]
   - name: Fintech
     keywords:
-      - Order entry for equity, F&O, currency and commodity
+      - Equity, F&O, currency and commodity order entry
+      - IPO, MTF, basket and partial orders
       - Option-chain Greeks
       - Returns and XIRR
-      - Broker APIs (Angel One SmartAPI, Zerodha Kite Connect)
+      - Angel One and Zerodha broker APIs
+      - Razorpay
       - Google Play Billing
       - RevenueCat
   - name: Backend
@@ -297,12 +323,16 @@ skills:
       - Node.js
       - Socket.IO
       - SQLite
+      - Python
+  - name: Integrations
+    keywords: [Firebase Crashlytics and Analytics, CleverTap, AppsFlyer, fl_chart]
   - name: Shipping
     keywords:
       - Google Play Console (closed testing, staged rollouts, policy reviews)
       - GitHub Actions
       - App Store Optimization
       - Localization (7 languages)
+      - Figma
   - name: Quality
     keywords:
       - Widget and golden tests

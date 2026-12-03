@@ -36,6 +36,9 @@ export function validate(cfg) {
   (cfg.experience ?? []).forEach((r, i) => {
     need(isStr(r.company), `experience[${i}].company is required`);
     need(isStr(r.position), `experience[${i}].position is required`);
+    // An unquoted "Building X: a, b" in YAML turns into a map and prints as [object Object].
+    (r.highlights ?? []).forEach((h, j) => need(typeof h === 'string', `experience[${i}].highlights[${j}] is not plain text — put it in quotes (a ": " inside makes YAML read it as a map)`));
+    for (const k of ['summary', 'intro']) if (r[k] != null) need(typeof r[k] === 'string', `experience[${i}].${k} must be text`);
     try {
       need(toDay(r.start), `experience[${i}].start is required`);
       if (r.end) toDay(r.end);

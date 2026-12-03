@@ -10,15 +10,39 @@ Availability: Not looking right now, but always glad to talk about mobile engine
 
 ## Experience
 
-- Flutter Developer, Bonanza Portfolio Ltd (Aug 2025 – now): In-house on Bigul, Bonanza's stock-trading app, after two years building it from the vendor side. Bigul: Stocks, Algos, Options has 500K+ installs on Google Play (4.2★).
-- Junior Flutter Developer, Intellect Software Solutions (Sep 2023 – Jul 2025): Vendor-side Flutter engineer for Bonanza Portfolio and a second broker.
+- Flutter Developer, Bonanza Portfolio Ltd (Aug 2025 – now): Hired in-house after two years building Bigul on the vendor side: the group's investment super-app, and Bigul's core trading modules. Bigul: Stocks, Algos, Options has 500K+ installs on Google Play (4.2★).
+  - Building the group's investment super-app in Flutter: mutual funds, SIPs, IPOs, equity and basket orders, research
+  - Build and maintain Bigul's core trading modules — order pad, order book, position book, alerts — with Riverpod and MobX
+  - Unified the equity and F&O order pads into one segment-driven architecture, removing duplicate logic across segments
+  - Built an inline validation layer for the equity order pad that stops invalid orders before they reach the API
+  - Audited 106 feature sections across four modules against BA and design specs to set release priorities, and traced a cluster of blocked alerts to one missing backend integration
+  - Led the app-wide move to a dark-mode-first design-token system
+  - Integrated option-chain Greeks through the optiongreek SDK; fixed the bracket-order stop-loss spread and USDINR currency-derivative order bugs
+- Junior Flutter Developer, Intellect Software Solutions (Sep 2023 – Jul 2025): On the vendor team that built Bigul, Bonanza Portfolio's retail trading app (now 500K+ installs), and on a second broker's app.
+  - Built Bigul for Bonanza as their vendor partner — order placement, basket trading, IPOs, MTF and partial orders
+  - Cut API latency by 30% with leaner REST usage; built a modular portfolio system behind a 25% rise in daily active users
+  - Integrated Razorpay, Firebase Crashlytics and Analytics, CleverTap, AppsFlyer and fl_chart
+  - Worked on a second broker's trading app in Flutter
+  - Hired directly by Bonanza in August 2025 to carry on with the platform in-house
 - Mobile Developer Intern, Kanalytics (Jan 2023 – Jun 2023)
+  - Migrated the app from Cordova to Capacitor, added six modules including voice commands, and cut load time by 20%
 - Independent developer, saurabhupadhyay.in (Apr 2024 – now): My own products, alongside the day job: design, code, release and support.
+  - Shipped three Android apps to Google Play solo (Snapdrop, Sanatan Guide and Sahaj) — each through Play's 14-day, 12-tester closed test, policy review and release
+  - Published guidester on pub.dev — a Flutter SDK, a Flutter web dashboard and a Supabase backend with mutation-tested row-level security
+  - Run an AI-assisted studio on Claude Code — idea validation and research, a design system, then unattended builds through to a Play release
+
+3+ years of professional Flutter work, all of it on broking and investing apps.
+
+## Education
+
+- MCA (Computer Applications), University of Mumbai, 2023, 8.90 CGPA
+- B.Sc. IT (Information Technology), University of Mumbai, 2021, 8.48 CGPA
+- Award: 1st place for a published research paper on advanced Android app development (VJTI, Mumbai)
 
 ## Apps on Google Play (sole developer)
 
-- [Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app): Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. (1K+ installs; 7 languages) Android app + Figma plugin over a Socket.IO relay. Built with Flutter, Socket.IO, Node.js, Firebase. Source: https://github.com/Saurabh-7973/snapdrop
-- [Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide): The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. (32 texts; 133,613 verses) Offline SQLite; Gemini Q&A behind a circuit breaker. Built with Flutter, Riverpod, Drift, Gemini API. Source: https://github.com/Saurabh-7973/sanatan_guide
+- [Snapdrop: Phone to Figma](https://play.google.com/store/apps/details?id=in.getsnapdrop.app): Phone photos straight into Figma — scan the plugin's QR code, pick up to ten. (1K+ installs; 7 languages) Android app + Figma plugin over a Socket.IO relay; QR pairing ties the phone to the plugin session, 10 MB/s transfers. Built with Flutter, Socket.IO, Node.js, Firebase. Source: https://github.com/Saurabh-7973/snapdrop
+- [Sanatan Guide](https://play.google.com/store/apps/details?id=com.Saurabh7973.sanatan_guide): The Gita, the four Vedas and the Upanishads in one offline reader — no account, no ads. (32 texts; 133,613 verses) Python parsers with Indic transliteration build its offline SQLite from public-domain sources; Gemini Q&A behind a circuit breaker. Built with Flutter, Riverpod, Drift, Python, Gemini API. Source: https://github.com/Saurabh-7973/sanatan_guide
 - [Sahaj](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj): Guided men's wellness training, unlocked once — no subscription, nothing on a server. (in-app purchase) Play Billing + RevenueCat; data stays on the phone. Built with Flutter, in_app_purchase, RevenueCat.
 - Dhara Kosh (in closed testing): IPC→BNS converter and the new criminal-law bare acts, offline, in English and Hindi. https://saurabhupadhyay.in/dhara-kosh
 - QSO Ready (testing next): US ham-radio licence prep with a Koch-method Morse trainer. https://saurabhupadhyay.in/qso-ready
@@ -37,10 +61,11 @@ Availability: Not looking right now, but always glad to talk about mobile engine
 
 ## Skills
 
-- Mobile: Flutter, Dart, Riverpod, MobX, Drift, GoRouter, React Native, Expo, TypeScript
-- Fintech: Order entry for equity, F&O, currency and commodity, Option-chain Greeks, Returns and XIRR, Broker APIs (Angel One SmartAPI, Zerodha Kite Connect), Google Play Billing, RevenueCat
-- Backend: Supabase (Postgres, row-level security, Edge Functions), Firebase, Node.js, Socket.IO, SQLite
-- Shipping: Google Play Console (closed testing, staged rollouts, policy reviews), GitHub Actions, App Store Optimization, Localization (7 languages)
+- Mobile: Flutter, Dart, Riverpod, BLoC, Provider, MobX, Drift, GoRouter, MVVM, Clean Architecture, React Native, Expo, TypeScript, Java, Ionic / Capacitor
+- Fintech: Equity, F&O, currency and commodity order entry, IPO, MTF, basket and partial orders, Option-chain Greeks, Returns and XIRR, Angel One and Zerodha broker APIs, Razorpay, Google Play Billing, RevenueCat
+- Backend: Supabase (Postgres, row-level security, Edge Functions), Firebase, Node.js, Socket.IO, SQLite, Python
+- Integrations: Firebase Crashlytics and Analytics, CleverTap, AppsFlyer, fl_chart
+- Shipping: Google Play Console (closed testing, staged rollouts, policy reviews), GitHub Actions, App Store Optimization, Localization (7 languages), Figma
 - Quality: Widget and golden tests, Jest, Playwright, Lighthouse CI, axe (WCAG 2.2 AA), Mutation-tested SQL suites
 - AI-assisted engineering: Claude Code, Cursor, Gemini API
 

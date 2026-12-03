@@ -136,10 +136,17 @@ async function main() {
   if (!offline) cache.save();
 
   // resume.pdf: printed with the runner's Chrome; skipped (not failed) without one.
-  const pdf = await writeResumePdf(resumeHtml, join(ROOT, 'resume.pdf')).catch((err) => ({ ok: false, reason: err.message }));
+  // Writing is the first thing to go when the page runs over.
+  const print = (doc) => writeResumePdf(doc, join(ROOT, 'resume.pdf')).catch((err) => ({ ok: false, reason: err.message }));
+  let pdf = await print(resumeHtml);
+  let trimmed = false;
+  if (pdf.ok && pdf.pages > 1) {
+    pdf = await print(renderResumeHtml(model, join(ROOT, 'assets/fonts'), { writing: false }));
+    trimmed = true;
+  }
   cache.report.push({
     key: 'resume.pdf',
-    status: pdf.ok ? `built, ${pdf.pages} page${pdf.pages === 1 ? '' : 's'}` : 'skipped',
+    status: pdf.ok ? `built, ${pdf.pages} page${pdf.pages === 1 ? '' : 's'}${trimmed ? ' (without Writing)' : ''}` : 'skipped',
     error: pdf.ok ? (pdf.pages > 1 ? 'runs past one page — trim profile.yml' : undefined) : pdf.reason,
   });
 

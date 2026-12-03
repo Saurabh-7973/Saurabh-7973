@@ -44,6 +44,14 @@ export function renderResume(m) {
         highlights,
       });
     }),
+    education: (m.education ?? []).map((e) => clean({
+      institution: e.institution,
+      area: e.area,
+      studyType: e.study_type,
+      endDate: e.end ? String(e.end) : undefined,
+      score: e.score,
+    })),
+    awards: (m.awards ?? []).map((a) => clean({ title: a.title, awarder: a.awarder, date: a.date ? String(a.date) : undefined })),
     projects: [
       ...m.apps.map((a) => clean({
         name: a.name,
@@ -118,8 +126,16 @@ export function renderLlms(m) {
     const appBit = app?.installs ? ` ${app.name} has ${app.installs} installs on Google Play${app.rating ? ` (${app.rating}★)` : ''}.` : '';
     const summary = plain(r.summary ?? '');
     out.push(`- ${r.position}, ${r.company} (${r.period})${summary ? `: ${summary}` : ''}${appBit}`);
+    for (const h of r.highlights ?? []) out.push(`  - ${plain(h)}`);
   }
   out.push('');
+  if (m.experienceYears) out.push(`${m.experienceYears}+ years of professional Flutter work, all of it on broking and investing apps.`, '');
+  if ((m.education ?? []).length || (m.awards ?? []).length) {
+    out.push('## Education', '');
+    for (const e of m.education ?? []) out.push(`- ${dots([`${e.degree}${e.area ? ` (${e.area})` : ''}`, e.institution, e.end ? String(e.end) : '', e.score], ', ')}`);
+    for (const a of m.awards ?? []) out.push(`- Award: ${a.title}${a.awarder ? ` (${a.awarder})` : ''}`);
+    out.push('');
+  }
 
   out.push('## Apps on Google Play (sole developer)', '');
   for (const a of m.apps) {
@@ -176,6 +192,8 @@ export function renderRecruiters(m) {
   lines.push(`| **Domain** | Stock broking and investing apps: order entry, positions, alerts, option chains, mutual-fund returns |`);
   if (bigul?.installs) lines.push(`| **Scale** | ${bigul.name}: ${bigul.installs} installs${bigul.rating ? `, ${bigul.rating}★` : ''} on Google Play |`);
   lines.push(`| **Shipped solo** | ${m.counts.apps} ${m.vars.apps_noun} on Google Play, ${m.counts.packages} ${m.vars.packages_noun} on pub.dev |`);
+  if (m.experienceYears) lines.push(`| **Experience** | ${m.experienceYears}+ years of professional Flutter, all on broking and investing apps |`);
+  if (m.education?.length) lines.push(`| **Education** | ${m.education.map((e) => `${e.degree}, ${e.institution} (${e.end})`).join(' · ')} |`);
   if (m.availability.text) lines.push(`| **Availability** | ${m.availability.text} |`);
   lines.push(`| **Contact** | [${p.email}](mailto:${p.email}) · [LinkedIn](${p.links.find((l) => l.label === 'LinkedIn')?.url ?? ''}) · [${p.website.replace('https://', '')}](${p.website}) |`);
   lines.push('');
@@ -184,6 +202,12 @@ export function renderRecruiters(m) {
     lines.push(`**${r.position}** · ${r.company} · ${r.period}${r.location ? ` · ${r.location}` : ''}  `);
     lines.push(`${plain(r.summary ?? '')}`);
     for (const h of r.highlights ?? []) lines.push(`- ${h}`);
+    lines.push('');
+  }
+  if ((m.education ?? []).length || (m.awards ?? []).length) {
+    lines.push('## Education', '');
+    for (const e of m.education ?? []) lines.push(`- **${e.degree}**${e.area ? ` (${e.area})` : ''} · ${dots([e.institution, e.end ? String(e.end) : '', e.score])}`);
+    for (const a of m.awards ?? []) lines.push(`- ${a.title}${a.awarder ? ` · ${a.awarder}` : ''}`);
     lines.push('');
   }
   lines.push('## Proof of work', '');

@@ -101,6 +101,8 @@ export function buildModel(cfg, live, today) {
     log,
     skills: cfg.skills ?? [],
     education: cfg.education ?? [],
+    awards: cfg.awards ?? [],
+    experienceYears: yearsSince(cfg.person.experience_since, today),
     counts: { apps: apps.length, packages: packages.length, products: apps.length + packages.length },
     vars,
   };
@@ -386,4 +388,13 @@ export function fillVars(text, vars, apps) {
 export function listWords(items) {
   const xs = items.filter(Boolean);
   return xs.length > 1 ? `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}` : (xs[0] ?? '');
+}
+
+/** Whole years from "YYYY-MM" to today ("2023-09", "2026-12-03" -> 3); null without a start. */
+export function yearsSince(start, today) {
+  const m = String(start ?? '').match(/^(\d{4})-(\d{2})/);
+  if (!m) return null;
+  const [y, mo] = [Number(m[1]), Number(m[2])];
+  const [ty, tm] = String(today).split('-').map(Number);
+  return Math.floor(((ty - y) * 12 + (tm - mo)) / 12);
 }
