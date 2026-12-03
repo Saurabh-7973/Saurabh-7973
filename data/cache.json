@@ -1,7 +1,7 @@
 {
   "github.contributions": {
     "value": {
-      "total": 1859,
+      "total": 1860,
       "days": [
         [
           "2025-11-30",
@@ -1477,11 +1477,11 @@
         ],
         [
           "2026-12-03",
-          2
+          3
         ]
       ]
     },
-    "fetchedAt": "2026-12-03T01:26:17.908Z"
+    "fetchedAt": "2026-12-03T05:24:37.752Z"
   },
   "github.repos": {
     "value": [
@@ -1497,7 +1497,7 @@
         "fork": false,
         "archived": false,
         "createdAt": "2024-05-13T04:32:37Z",
-        "pushedAt": "2026-12-03T01:26:06Z",
+        "pushedAt": "2026-12-03T05:24:26Z",
         "license": ""
       },
       {
@@ -1768,7 +1768,7 @@
         "license": ""
       }
     ],
-    "fetchedAt": "2026-12-03T01:26:17.473Z"
+    "fetchedAt": "2026-12-03T05:24:37.417Z"
   },
   "play.apps": {
     "value": {
@@ -1827,7 +1827,7 @@
         "installs": "500,000+",
         "minInstalls": 500000,
         "score": 4.2,
-        "ratings": 1640,
+        "ratings": 1641,
         "updated": "2026-11-30",
         "released": "Jun 25, 2023",
         "version": "1.2.27",
@@ -1837,7 +1837,7 @@
         "developer": "Bigul Inc."
       }
     },
-    "fetchedAt": "2026-12-03T01:26:19.779Z"
+    "fetchedAt": "2026-12-03T05:24:38.655Z"
   },
   "play.developer": {
     "value": [
@@ -1845,7 +1845,7 @@
       "com.Saurabh7973.sanatan_guide",
       "in.getsnapdrop.app"
     ],
-    "fetchedAt": "2026-12-03T01:26:18.510Z"
+    "fetchedAt": "2026-12-03T05:24:38.135Z"
   },
   "pubdev.packages": {
     "value": [
@@ -1871,6 +1871,7 @@
         ],
         "license": "MIT",
         "isFlutter": true,
+        "publisher": "saurabhupadhyay.in",
         "versions": [
           {
             "version": "0.5.0",
@@ -1919,7 +1920,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-03T01:26:18.315Z"
+    "fetchedAt": "2026-12-03T05:24:37.915Z"
   },
   "writing.posts": {
     "value": [
@@ -2044,6 +2045,6 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-03T01:26:19.899Z"
+    "fetchedAt": "2026-12-03T05:24:39.011Z"
   }
 }

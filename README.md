@@ -3,7 +3,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark-phone.svg">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light-phone.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-dark.svg">
-  <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,859 GitHub contributions in the last 12 months.">
+  <img src="https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/assets/banner-light.svg" width="100%" alt="Saurabh Upadhyay — Mobile engineer for money apps. Flutter, React Native, TypeScript, Supabase. 500K+ installs on Bigul (the trading app I build at work); 4 products shipped solo (3 on Google Play · 1 on pub.dev); 241 followers on Medium (19 articles on building apps). 1,860 GitHub contributions in the last 12 months.">
 </picture>
 <!-- /profile:banner -->
 
@@ -45,7 +45,7 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 <!-- profile:oss -->
 **[guidester](https://pub.dev/packages/guidester)** — **In-app tester feedback for Flutter, self-hosted.** Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend.
 
-`v0.6.1` `175 downloads / 30 days` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
+`v0.6.1` `175 downloads / 30 days` `verified publisher` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
 
 **[Try it in your browser](https://saurabh-7973.github.io/guidester/)** · [Dashboard demo](https://saurabh-7973.github.io/guidester/dashboard/) · [Source](https://github.com/Saurabh-7973/guidester) · [pub.dev](https://pub.dev/packages/guidester)
 
