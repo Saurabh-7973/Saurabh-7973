@@ -44,7 +44,7 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 <!-- profile:oss -->
 **[guidester](https://pub.dev/packages/guidester)** — **In-app tester feedback for Flutter, self-hosted.** Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend.
 
-`v0.6.1` `175 downloads / 30 days` `verified publisher` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
+`v0.6.1` `134 downloads / 30 days` `verified publisher` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
 
 **[Try it in your browser](https://saurabh-7973.github.io/guidester/)** · [Dashboard demo](https://saurabh-7973.github.io/guidester/dashboard/) · [Source](https://github.com/Saurabh-7973/guidester) · [pub.dev](https://pub.dev/packages/guidester)
 
@@ -160,5 +160,5 @@ My own products, alongside the day job: design, code, release and support.
 <!-- profile:footer -->
 **Not looking right now, but always glad to talk about mobile engineering in fintech.** [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in)
 
-<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 3 Dec 2026.</sub>
+<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 4 Dec 2026.</sub>
 <!-- /profile:footer -->

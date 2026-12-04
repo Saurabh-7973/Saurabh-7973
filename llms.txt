@@ -4,7 +4,7 @@
 
 Also written as Saurabh Rajkamal Upadhyay. GitHub: Saurabh-7973. Based in Mumbai, India (Asia/Kolkata). Contact: hello@saurabhupadhyay.in. Site: https://saurabhupadhyay.in.
 
-Facts as of 3 Dec 2026, rebuilt daily from live sources.
+Facts as of 4 Dec 2026, rebuilt daily from live sources.
 
 Availability: Not looking right now, but always glad to talk about mobile engineering in fintech.
 
