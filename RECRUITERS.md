@@ -1,6 +1,6 @@
 # Saurabh Upadhyay — recruiter brief
 
-<sub>Generated from [profile.yml](./profile.yml) and live data on 4 Dec 2026. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
+<sub>Generated from [profile.yml](./profile.yml) and live data on 5 Dec 2026. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
 
 **TL;DR** — I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, Bonanza Portfolio's Flutter stock-trading app (500K+ installs on Google Play) — first on the vendor team, in-house since 2025: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
