@@ -4,34 +4,6 @@
       "total": 1861,
       "days": [
         [
-          "2025-12-07",
-          0
-        ],
-        [
-          "2025-12-08",
-          0
-        ],
-        [
-          "2025-12-09",
-          0
-        ],
-        [
-          "2025-12-10",
-          0
-        ],
-        [
-          "2025-12-11",
-          0
-        ],
-        [
-          "2025-12-12",
-          0
-        ],
-        [
-          "2025-12-13",
-          0
-        ],
-        [
           "2025-12-14",
           0
         ],
@@ -1486,10 +1458,14 @@
         [
           "2026-12-12",
           0
+        ],
+        [
+          "2026-12-13",
+          0
         ]
       ]
     },
-    "fetchedAt": "2026-12-12T15:42:16.086Z"
+    "fetchedAt": "2026-12-13T14:34:48.604Z"
   },
   "github.repos": {
     "value": [
@@ -1505,7 +1481,7 @@
         "fork": false,
         "archived": false,
         "createdAt": "2024-05-13T04:32:37Z",
-        "pushedAt": "2026-12-11T16:36:26Z",
+        "pushedAt": "2026-12-12T15:42:27Z",
         "license": ""
       },
       {
@@ -1776,7 +1752,7 @@
         "license": ""
       }
     ],
-    "fetchedAt": "2026-12-12T15:42:15.772Z"
+    "fetchedAt": "2026-12-13T14:34:48.206Z"
   },
   "play.apps": {
     "value": {
@@ -1834,8 +1810,8 @@
         "summary": "A powerful trading app for traders who like to win! #JeetKaBigulBajao",
         "installs": "500,000+",
         "minInstalls": 500000,
-        "score": 4.2,
-        "ratings": 1646,
+        "score": 4.1,
+        "ratings": 1651,
         "updated": "2026-12-07",
         "released": "Jun 25, 2023",
         "version": "1.2.31",
@@ -1845,7 +1821,7 @@
         "developer": "Bigul Inc."
       }
     },
-    "fetchedAt": "2026-12-12T15:42:22.263Z"
+    "fetchedAt": "2026-12-13T14:34:49.619Z"
   },
   "play.developer": {
     "value": [
@@ -1853,7 +1829,7 @@
       "com.Saurabh7973.sanatan_guide",
       "in.getsnapdrop.app"
     ],
-    "fetchedAt": "2026-12-12T15:42:16.470Z"
+    "fetchedAt": "2026-12-13T14:34:49.063Z"
   },
   "pubdev.packages": {
     "value": [
@@ -1928,7 +1904,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T15:42:16.252Z"
+    "fetchedAt": "2026-12-13T14:34:48.854Z"
   },
   "writing.posts": {
     "value": [
@@ -2053,6 +2029,6 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-12T15:42:22.516Z"
+    "fetchedAt": "2026-12-13T14:34:50.087Z"
   }
 }

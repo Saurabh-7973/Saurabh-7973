@@ -1,6 +1,6 @@
 # Saurabh Upadhyay — recruiter brief
 
-<sub>Generated from [profile.yml](./profile.yml) and live data on 12 Dec 2026. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
+<sub>Generated from [profile.yml](./profile.yml) and live data on 13 Dec 2026. One-page PDF: [resume.pdf](./resume.pdf) · machine-readable: [resume.json](./resume.json) · [llms.txt](./llms.txt)</sub>
 
 **TL;DR** — I'm Saurabh, a mobile engineer in Mumbai. For three years I've built **Bigul**, Bonanza Portfolio's Flutter stock-trading app (500K+ installs on Google Play) — first on the vendor team, in-house since 2025: order entry for equity, F&O, currency and commodity, positions, alerts and option-chain Greeks. On my own time I ship complete products, solo — three Android apps on Google Play and one Flutter package on pub.dev: design, code, release and support.
 
@@ -10,7 +10,7 @@
 | **Based in** | Mumbai, India · IST (UTC+5:30) |
 | **Primary stack** | Flutter, Dart, Riverpod, MobX · React Native, TypeScript |
 | **Domain** | Stock broking and investing apps: order entry, positions, alerts, option chains, mutual-fund returns |
-| **Scale** | Bigul: Stocks, Algos, Options: 500K+ installs, 4.2★ on Google Play |
+| **Scale** | Bigul: Stocks, Algos, Options: 500K+ installs, 4.1★ on Google Play |
 | **Shipped solo** | 3 apps on Google Play, 1 package on pub.dev |
 | **Experience** | 3+ years of professional Flutter, all on broking and investing apps |
 | **Education** | MCA, University of Mumbai (2023) · B.Sc. IT, University of Mumbai (2021) |

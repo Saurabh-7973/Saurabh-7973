@@ -70,7 +70,7 @@
         "Audited 106 feature sections across four modules against BA and design specs to set release priorities, and traced a cluster of blocked alerts to one missing backend integration",
         "Led the app-wide move to a dark-mode-first design-token system",
         "Integrated option-chain Greeks through the optiongreek SDK; fixed the bracket-order stop-loss spread and USDINR currency-derivative order bugs",
-        "Bigul: Stocks, Algos, Options: 500K+ installs, 4.2★ on Google Play"
+        "Bigul: Stocks, Algos, Options: 500K+ installs, 4.1★ on Google Play"
       ]
     },
     {
@@ -384,6 +384,6 @@
   "meta": {
     "canonical": "https://raw.githubusercontent.com/Saurabh-7973/Saurabh-7973/main/resume.json",
     "version": "v1.0.0",
-    "lastModified": "2026-12-12T00:00:00+05:30"
+    "lastModified": "2026-12-13T00:00:00+05:30"
   }
 }

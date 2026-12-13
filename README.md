@@ -62,7 +62,7 @@ Worth reading in the code:
 <!-- profile:experience -->
 **Flutter Developer** · [Bonanza Portfolio Ltd](https://www.bonanzaonline.com) · Aug 2025 – now<br>
 Hired in-house after two years building Bigul on the vendor side: the group's investment super-app, and Bigul's core trading modules.<br>
-<sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.2 · 1.6K ratings</sub>
+<sub>[Bigul: Stocks, Algos, Options](https://play.google.com/store/apps/details?id=com.bigul.invest) on Google Play — 500K+ installs · ★ 4.1 · 1.7K ratings</sub>
 
 - Building the group's investment super-app in Flutter: mutual funds, SIPs, IPOs, equity and basket orders, research
 - Build and maintain Bigul's core trading modules — order pad, order book, position book, alerts — with Riverpod and MobX
@@ -160,5 +160,5 @@ My own products, alongside the day job: design, code, release and support.
 <!-- profile:footer -->
 **Not looking right now, but always glad to talk about mobile engineering in fintech.** [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in)
 
-<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 12 Dec 2026.</sub>
+<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 13 Dec 2026.</sub>
 <!-- /profile:footer -->
