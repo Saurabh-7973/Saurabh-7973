@@ -1474,10 +1474,14 @@
         [
           "2026-12-30",
           16
+        ],
+        [
+          "2026-12-31",
+          0
         ]
       ]
     },
-    "fetchedAt": "2026-12-30T08:03:19.835Z"
+    "fetchedAt": "2026-12-31T08:03:38.984Z"
   },
   "github.repos": {
     "value": [
@@ -1493,7 +1497,7 @@
         "fork": false,
         "archived": false,
         "createdAt": "2024-05-13T04:32:37Z",
-        "pushedAt": "2026-12-29T08:29:01Z",
+        "pushedAt": "2026-12-30T08:03:25Z",
         "license": ""
       },
       {
@@ -1764,7 +1768,7 @@
         "license": ""
       }
     ],
-    "fetchedAt": "2026-12-30T08:03:19.473Z"
+    "fetchedAt": "2026-12-31T08:03:38.498Z"
   },
   "play.apps": {
     "value": {
@@ -1822,8 +1826,8 @@
         "summary": "A powerful trading app for traders who like to win! #JeetKaBigulBajao",
         "installs": "500,000+",
         "minInstalls": 500000,
-        "score": 4.1,
-        "ratings": 1666,
+        "score": 4,
+        "ratings": 1669,
         "updated": "2026-12-14",
         "released": "Jun 25, 2023",
         "version": "1.2.32",
@@ -1833,7 +1837,7 @@
         "developer": "Bigul Inc."
       }
     },
-    "fetchedAt": "2026-12-30T08:03:21.008Z"
+    "fetchedAt": "2026-12-31T08:03:40.021Z"
   },
   "play.developer": {
     "value": [
@@ -1841,7 +1845,7 @@
       "com.Saurabh7973.sanatan_guide",
       "in.getsnapdrop.app"
     ],
-    "fetchedAt": "2026-12-30T08:03:20.463Z"
+    "fetchedAt": "2026-12-31T08:03:39.478Z"
   },
   "pubdev.packages": {
     "value": [
@@ -1856,7 +1860,7 @@
         "points": 140,
         "maxPoints": 160,
         "likes": 0,
-        "downloads30": 180,
+        "downloads30": 181,
         "platforms": [
           "Android",
           "iOS",
@@ -1916,7 +1920,7 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T08:03:20.255Z"
+    "fetchedAt": "2026-12-31T08:03:39.257Z"
   },
   "writing.posts": {
     "value": [
@@ -2041,6 +2045,6 @@
         ]
       }
     ],
-    "fetchedAt": "2026-12-30T08:03:21.615Z"
+    "fetchedAt": "2026-12-31T08:03:40.527Z"
   }
 }
