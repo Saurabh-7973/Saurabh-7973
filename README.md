@@ -44,7 +44,7 @@ Guided men's wellness training, unlocked once — no subscription, nothing on a 
 <!-- profile:oss -->
 **[guidester](https://pub.dev/packages/guidester)** — **In-app tester feedback for Flutter, self-hosted.** Testers tap the spot that's wrong and type; the comment reaches your dashboard with a screenshot, the screen, the device, the build and the errors the app threw. Ships with a Flutter web dashboard and a one-command Supabase backend.
 
-`v0.6.1` `181 downloads / 30 days` `verified publisher` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
+`v0.6.1` `180 downloads / 30 days` `verified publisher` `MIT`&nbsp;&nbsp;Android · iOS · web · macOS · Windows · Linux
 
 **[Try it in your browser](https://saurabh-7973.github.io/guidester/)** · [Dashboard demo](https://saurabh-7973.github.io/guidester/dashboard/) · [Source](https://github.com/Saurabh-7973/guidester) · [pub.dev](https://pub.dev/packages/guidester)
 
@@ -122,12 +122,12 @@ My own products, alongside the day job: design, code, release and support.
 ### Shipping log
 
 <!-- profile:log -->
-- `Nov 15` [Product page up for **QSO Ready**, ham-radio licence prep](https://saurabhupadhyay.in/qso-ready)
-- `Oct 29` [Product page up for **Dhara Kosh**, the IPC→BNS converter](https://saurabhupadhyay.in/dhara-kosh)
-- `Oct 24` [Published **guidester 0.6.1** to pub.dev](https://pub.dev/packages/guidester/changelog)
-- `Oct 12` [New repo: **Mutual Fund Explorer**](https://github.com/Saurabh-7973/mutual-fund-explorer)
-- `Oct 6` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
-- `Oct 5` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)
+- `Nov 15, 2026` [Product page up for **QSO Ready**, ham-radio licence prep](https://saurabhupadhyay.in/qso-ready)
+- `Oct 29, 2026` [Product page up for **Dhara Kosh**, the IPC→BNS converter](https://saurabhupadhyay.in/dhara-kosh)
+- `Oct 24, 2026` [Published **guidester 0.6.1** to pub.dev](https://pub.dev/packages/guidester/changelog)
+- `Oct 12, 2026` [New repo: **Mutual Fund Explorer**](https://github.com/Saurabh-7973/mutual-fund-explorer)
+- `Oct 6, 2026` [Shipped an update to **Sahaj** on Google Play](https://play.google.com/store/apps/details?id=com.saurabh7973.sahaj)
+- `Oct 5, 2026` [Shipped an update to **Snapdrop** on Google Play](https://play.google.com/store/apps/details?id=in.getsnapdrop.app)
 <!-- /profile:log -->
 
 ### Writing
@@ -160,5 +160,5 @@ My own products, alongside the day job: design, code, release and support.
 <!-- profile:footer -->
 **Not looking right now, but always glad to talk about mobile engineering in fintech.** [hello@saurabhupadhyay.in](mailto:hello@saurabhupadhyay.in)
 
-<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 31 Dec 2026.</sub>
+<sub>For recruiters and AI agents: [resume.pdf](./resume.pdf) · [resume.json](./resume.json) · [llms.txt](./llms.txt) · [RECRUITERS.md](./RECRUITERS.md). This page rebuilds itself every morning from live Google Play, pub.dev, GitHub and Medium data — [how it works](./docs/HOW-IT-UPDATES.md). Last run 1 Jan 2027.</sub>
 <!-- /profile:footer -->
